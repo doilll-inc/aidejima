@@ -3,8 +3,8 @@
   "status": "published",
   "priority": 2,
   "created": "2026-09-30",
-  "updated": "2026-11-12",
-  "last_reviewed": "2026-11-12",
+  "updated": "2026-12-06",
+  "last_reviewed": "2026-12-06",
   "title": "AI文字起こし・議事録ツールのおすすめと料金比較",
   "short_name": "文字起こし",
   "seo": {
@@ -18,7 +18,7 @@
       "Whisper"
     ]
   },
-  "intro": "会議の議事録を日本語で手軽に作るなら **Notta**、機密を扱う会社の会議なら全プランでAI学習なしの **Rimo Voice**、文字起こしの精度で選ぶなら **ElevenLabs Scribe v3** が出発点です。Artificial Analysis の誤り率（AA-WER）では Scribe v3 が1.9%、Microsoft の MAI-Transcribe-2 が2.0%で、Open ASR Leaderboard の多言語部門は Azure Speech が1位、Scribe v2 が2位です（2026年11月12日確認）。ただしどちらも英語・欧州言語などでの評価で、日本語の精度を比べた継続運営の公開評価は見つけられませんでした。",
+  "intro": "会議の議事録を日本語で手軽に作るなら **Notta**、機密を扱う会社の会議なら全プランでAI学習なしの **Rimo Voice**、文字起こしの精度で選ぶなら **ElevenLabs Scribe v3** が出発点です。Artificial Analysis の誤り率（AA-WER）では Scribe v3 と Microsoft の新モデル MAI-Transcribe-2.5 がともに1.95%で、Open ASR Leaderboard の多言語部門は Azure Speech が1位です（2026年12月6日確認）。ただしどちらも英語・欧州言語などでの評価で、日本語の精度を比べた継続運営の公開評価は見つけられませんでした。",
   "scope": "会議に参加して記録・要約するツール、音声ファイルを文字にするサービス、開発者向けの音声認識APIを比べる。読み上げは「音声合成」ガイドで扱う。",
   "audience": [
     "ビジネスパーソン全般",
@@ -51,28 +51,35 @@
         "azure-speech-stt",
         "gemini-transcribe"
       ],
-      "answer": "ElevenLabs の Scribe v3（2026年11月10日公開）は Artificial Analysis の誤り率が1.9%で、表の製品では最も低く、MAI-Transcribe-2（2.0%）が続きます。Open ASR Leaderboard の多言語部門では Microsoft の Azure Speech が1位（3.47）、Scribe v2 が2位（3.57）で、Scribe v3 はまだ載っていません。公式は Scribe v2 の日本語の誤り率を5%以下と公表しています。",
+      "answer": "Artificial Analysis の誤り率では ElevenLabs の Scribe v3 と Microsoft の MAI-Transcribe-2.5（2026年12月3日公開・プレビュー）が1.95%で並び、表の製品で最も低い値です。Scribe v3 は正式版で、公式が日本語の誤り率を5%以下と公表している Scribe v2 の後継のため首位にしました。Open ASR Leaderboard の多言語部門は Azure Speech が1位（3.27）です。",
       "evidence": [
         {
           "kind": "third_party",
           "name": "Artificial Analysis Speech to Text",
           "url": "https://artificialanalysis.ai/speech-to-text",
-          "date": "2026-11-12",
-          "note": "Scribe v3 1.9%（2位）、MAI-Transcribe-2 2.0%（3位）、Scribe v2 2.2%、Gemini 3.5 Transcribe 2.6%（2026-11-12時点・英語）"
+          "date": "2026-12-06",
+          "note": "MAI-Transcribe-2.5 1.95%（2位）、Scribe v3 1.95%（3位）、MAI-Transcribe-2 2.04%、Scribe v2 2.18%、Gemini 3.5 Transcribe 2.60%（2026-12-06時点・英語）"
         },
         {
           "kind": "third_party",
           "name": "Open ASR Leaderboard",
           "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
-          "date": "2026-11-12",
-          "note": "多言語部門 1位 microsoft/azure-speech-09-2026 3.47、2位 elevenlabs/scribe_v2 3.57（2026-11-10更新）。日本語は対象外"
+          "date": "2026-12-06",
+          "note": "多言語部門 1位 microsoft/azure-speech-09-2026 3.27。elevenlabs/scribe_v2 は8言語中7言語の結果のため順位なし（2026-12-04更新）。日本語は対象外"
         },
         {
           "kind": "official",
           "name": "ElevenLabs Transcription",
           "url": "https://elevenlabs.io/docs/overview/capabilities/speech-to-text",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "Scribe v2 の言語別誤り率で Japanese は Excellent（≤ 5% WER）。Scribe v3 は FLEURS で Scribe v2 より誤り27%減"
+        },
+        {
+          "kind": "official",
+          "name": "MAI-Transcribe-2.5 発表",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+          "date": "2026-12-06",
+          "note": "公開プレビュー。FLEURS（64言語平均）で誤り率4.5%・1位と公表"
         }
       ]
     },
@@ -83,21 +90,28 @@
       "runner_up": [
         "elevenlabs-scribe"
       ],
-      "answer": "Azure の MAI-Transcribe-2 は1時間$0.10（1,000分あたり約$1.67）で、Artificial Analysis の誤り率は2.0%。Scribe v3（1時間$0.20、誤り率1.9%）の約半額です。ただし Azure の料金はプロモーション価格で、2026年11月12日時点では料金ページの金額表示を確認できませんでした。",
+      "answer": "Azure の MAI-Transcribe-2.5 は1時間$0.10（1,000分あたり約$1.67）で、Artificial Analysis の誤り率は1.95%。同じ誤り率の Scribe v3（1時間$0.20）の半額です。ただし公開プレビューで、提供リージョンに日本は含まれません。",
       "evidence": [
         {
           "kind": "official",
-          "name": "Azure Speech 料金",
-          "url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
-          "date": "2026-10-01",
-          "note": "MAI Transcribe-2: $0.10 per hour（East US・Japan East）"
+          "name": "MAI-Transcribe-2.5 発表",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+          "date": "2026-12-06",
+          "note": "MAI-Transcribe-2.5: $0.10 per hour of audio（公開プレビュー）"
+        },
+        {
+          "kind": "official",
+          "name": "MAI-Transcribe（Azure Speech ドキュメント）",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+          "date": "2026-12-06",
+          "note": "提供リージョンは centralindia・eastus・southeastasia など9か所で日本は含まれない"
         },
         {
           "kind": "third_party",
           "name": "Artificial Analysis Speech to Text",
           "url": "https://artificialanalysis.ai/speech-to-text",
-          "date": "2026-11-12",
-          "note": "MAI-Transcribe-2 2.0%・$1.67/1,000分、Scribe v3 1.9%・$3.33/1,000分（2026-11-12時点）"
+          "date": "2026-12-06",
+          "note": "MAI-Transcribe-2.5 1.95%・$1.67/1,000分、Scribe v3 1.95%・$3.33/1,000分（2026-12-06時点）"
         }
       ]
     },
@@ -114,21 +128,21 @@
           "kind": "official",
           "name": "Otter.ai Pricing",
           "url": "https://otter.ai/pricing",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "Basic（Free）：300 monthly transcription minutes。対応言語に Japanese"
         },
         {
           "kind": "official",
           "name": "Otter.ai Privacy & Security",
           "url": "https://otter.ai/privacy-security",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "匿名化したデータでモデルを学習"
         },
         {
           "kind": "official",
           "name": "Notta 料金プラン",
           "url": "https://www.notta.ai/pricing",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "フリー：文字起こし月120分、1回につき3分まで"
         }
       ]
@@ -146,14 +160,14 @@
           "kind": "official",
           "name": "Notta 料金プラン",
           "url": "https://www.notta.ai/pricing",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "プレミアム ￥1,185/月（12ヶ月分一括払い・税込）、単語登録200語、Zoom・Teams・Google Meet・Webex"
         },
         {
           "kind": "official",
           "name": "Rimo 料金プラン",
           "url": "https://rimo.app/about/voice/plans",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "プロ ¥4,950/月（月払い・税込）。トップページに単語登録、60以上の言語"
         },
         {
@@ -178,14 +192,14 @@
           "kind": "official",
           "name": "Rimo Voice",
           "url": "https://rimo.app/",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "全プランに「AI学習なし」、日本国内でのデータ保管、ISO27001・ISO27017"
         },
         {
           "kind": "official",
           "name": "Google Workspace の生成 AI に関するプライバシー ハブ",
           "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=ja",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "コンテンツは許可なく生成AIモデルのトレーニングに使用されない"
         },
         {
@@ -205,28 +219,35 @@
         "azure-speech-stt",
         "gemini-transcribe"
       ],
-      "answer": "Scribe v3 は1時間$0.20で、話者分離（最大32人）、専門用語の指定（最大1,000語、1時間$0.05の追加料金）に対応します。大量に処理して単価を下げたいなら Azure の MAI-Transcribe-2（1時間$0.10）、無料枠で試すなら Gemini 3.5 Transcribe です。",
+      "answer": "Scribe v3 は1時間$0.20で、話者分離（最大32人）、専門用語の指定（最大1,000語、1時間$0.05の追加料金）に対応します。単価を下げたいなら Azure の MAI-Transcribe-2.5（1時間$0.10、専門用語は最大10,000語、プレビュー）、無料枠で試すなら Gemini 3.5 Transcribe です。",
       "evidence": [
         {
           "kind": "official",
           "name": "ElevenLabs Models",
           "url": "https://elevenlabs.io/docs/overview/models",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "Scribe v3：Keyterm prompting up to 1000 terms、Speaker diarization 32 speakers"
         },
         {
           "kind": "official",
           "name": "ElevenLabs API Pricing",
           "url": "https://elevenlabs.io/pricing/api",
-          "date": "2026-11-12",
+          "date": "2026-12-06",
           "note": "Scribe v3 $0.20 Price per hour、Keyterm prompting $0.05（バッチ）"
         },
         {
           "kind": "third_party",
           "name": "Artificial Analysis Speech to Text",
           "url": "https://artificialanalysis.ai/speech-to-text",
-          "date": "2026-11-12",
-          "note": "Scribe v3 1.9%（2026-11-12時点）"
+          "date": "2026-12-06",
+          "note": "Scribe v3 1.95%、MAI-Transcribe-2.5 1.95%（2026-12-06時点）"
+        },
+        {
+          "kind": "official",
+          "name": "MAI-Transcribe（Azure Speech ドキュメント）",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+          "date": "2026-12-06",
+          "note": "キーワード指定は MAI-Transcribe-2.5 が最大10,000語、MAI-Transcribe-2 が最大200語"
         }
       ]
     }
@@ -265,7 +286,7 @@
           "available": true,
           "detail": "文字起こし月120分（1回3分まで）、ファイルインポート月50個、AI要約月10回",
           "source_url": "https://www.notta.ai/pricing",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "plans": [
           {
@@ -276,7 +297,7 @@
             "as_shown": "￥1,185 円/月（総額 ￥14,220（税込）・12ヶ月分一括払い）",
             "detail": "文字起こし月1,800分（1回5時間まで）、AI要約月100回、翻訳、データのダウンロード",
             "source_url": "https://www.notta.ai/pricing",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           },
           {
             "name": "ビジネス",
@@ -286,7 +307,7 @@
             "as_shown": "￥2,508 円/月（総額 ￥30,096（税込）・12ヶ月分一括払い）",
             "detail": "文字起こし時間無制限、Web会議の録画、CRM・Zapier連携",
             "source_url": "https://www.notta.ai/pricing",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           },
           {
             "name": "ビジネス Plus",
@@ -296,7 +317,7 @@
             "as_shown": "月額：9,000円／月、年額：64,800円／年（いずれも税抜・1アカウントあたり）",
             "detail": "ビジネスの機能に加え、AI学習なし、Notta Brain（月8,000クレジット／アカウント）。2026年7月27日発表",
             "source_url": "https://www.notta.ai/news/info/notta-business-plus",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           },
           {
             "name": "エンタープライズ",
@@ -316,7 +337,7 @@
         "output": "yes",
         "note": "料金ページ・ヘルプが日本語。Zoom・Teams・Google Meet・Webex の会議の文字起こしに対応",
         "source_url": "https://www.notta.ai/pricing",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "data_policy": {
         "training_default": "opt_out_available",
@@ -328,7 +349,7 @@
         "value": "yes",
         "note": "日本向けに円建て・税込で表示",
         "source_url": "https://www.notta.ai/pricing",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "checked": "2026-10-01",
       "retired_note": ""
@@ -364,7 +385,7 @@
           "available": false,
           "detail": "クレジットカード登録なしで各プランを試せる無料トライアルあり（期間の記載なし）",
           "source_url": "https://rimo.app/about/voice/plans",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "plans": [
           {
@@ -375,7 +396,7 @@
             "as_shown": "¥1,650/ 月 月払い（税込）",
             "detail": "文字起こし向け（月2,100分）。話者分離、データ保管30日、AI学習なし",
             "source_url": "https://rimo.app/about/voice/plans",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           },
           {
             "name": "プロ",
@@ -385,7 +406,7 @@
             "as_shown": "¥ 4,950 / 月 月払い（税込）",
             "detail": "Botによる無制限録画、文字起こし時間無制限、AI要約、AI学習なし",
             "source_url": "https://rimo.app/about/voice/plans",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           },
           {
             "name": "チーム",
@@ -395,7 +416,7 @@
             "as_shown": "¥ 6,600 / 月 月払い（税込）",
             "detail": "チームメンバーの招待・管理、チームフォルダでの共同作業",
             "source_url": "https://rimo.app/about/voice/plans",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           },
           {
             "name": "法人",
@@ -404,7 +425,7 @@
             "as_shown": "お見積り",
             "detail": "11アカウントから。IPアドレス制限・SSO、請求書対応",
             "source_url": "https://rimo.app/about/voice/plans",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           }
         ],
         "jpy_official": true,
@@ -415,21 +436,21 @@
         "output": "yes",
         "note": "日本語のサービス。60以上の言語に対応し、単語登録で専門用語に対応",
         "source_url": "https://rimo.app/",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "料金表の全プランに「AI学習なし」と記載。データは日本国内で保管",
         "source_url": "https://rimo.app/",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "availability_japan": {
         "value": "yes",
         "note": "料金プランのページに円建て・税込の料金を表示",
         "source_url": "https://rimo.app/about/voice/plans",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "retired_note": ""
     },
     {
@@ -464,7 +485,7 @@
           "available": false,
           "detail": "対象の Google Workspace エディションか Google AI プランが必要",
           "source_url": "https://support.google.com/meet/answer/14754931?hl=ja",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "plans": [
           {
@@ -496,13 +517,13 @@
         "output": "yes",
         "note": "自動メモ生成の対応言語に日本語。決定事項などのセクション機能は日本語ではベータ版ユーザー向け",
         "source_url": "https://support.google.com/meet/answer/14754931?hl=ja",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "プロンプト・Workspace のコンテンツ・生成された回答を、許可なく生成AIモデルの学習に使わず、人もレビューしない",
         "source_url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=ja",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "availability_japan": {
         "value": "yes",
@@ -546,7 +567,7 @@
           "available": true,
           "detail": "Basic：文字起こし月300分、1会話30分まで、音声・動画ファイルの取り込みは通算3件",
           "source_url": "https://otter.ai/pricing",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "plans": [
           {
@@ -557,7 +578,7 @@
             "as_shown": "$16.99 /user/month（Annual: $8.33 /user/month）。50%オフの表示（月払い$8.49・年払い$4.17）はインド発行のクレジットカードのみ有効と注記",
             "detail": "アプリ内録音1,200分、1会議90分まで、ファイル取り込み月10件",
             "source_url": "https://otter.ai/pricing",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           },
           {
             "name": "Business",
@@ -567,7 +588,7 @@
             "as_shown": "$30 /user/month（Annual: $19.99 /user/month）",
             "detail": "会議・録音無制限、ファイル取り込み月6,000分、1会議4時間まで、3会議に同時参加",
             "source_url": "https://otter.ai/pricing",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           },
           {
             "name": "Enterprise",
@@ -576,7 +597,7 @@
             "as_shown": "Schedule a demo（要問い合わせ）",
             "detail": "SSO・SCIM、Otter API",
             "source_url": "https://otter.ai/pricing",
-            "checked": "2026-11-12"
+            "checked": "2026-12-06"
           }
         ],
         "jpy_official": false,
@@ -585,17 +606,17 @@
       "japanese": {
         "ui": "unknown",
         "output": "yes",
-        "note": "料金ページの比較表に「AI transcription in English, Spanish, French, German, Japanese, and Chinese」。画面の日本語対応の記載は見つけられず",
+        "note": "料金ページの比較表で、AIによる文字起こしは日本語を含む17言語（英語・フランス語・スペイン語・日本語・中国語・ドイツ語・韓国語など）に対応。画面の日本語対応の記載は見つけられず",
         "source_url": "https://otter.ai/pricing",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "data_policy": {
         "training_default": "used",
         "note": "独自の方法で個人を特定できないよう匿名化したうえで、録音と文字起こしをモデルの学習に使う（自動処理で人は確認しない）。拒否する設定の記載は見つけられず",
         "source_url": "https://otter.ai/privacy-security",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "retired_note": ""
     },
     {
@@ -614,7 +635,7 @@
         "name": "Scribe v3（リアルタイム用は Scribe v3 Live）",
         "released": "2026-11-10",
         "source_url": "https://elevenlabs.io/blog/scribe-v3",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "access": [
         "web",
@@ -635,7 +656,7 @@
           "available": true,
           "detail": "無料プランの月10,000クレジットで使える（文字起こしは1分330クレジット）",
           "source_url": "https://elevenlabs.io/pricing",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "plans": [],
         "usage": {
@@ -645,7 +666,7 @@
           "as_shown": "Scribe v3: $0.20 Price per hour",
           "detail": "API。Scribe v2・Scribe v2 Medical も$0.20/時間、リアルタイム版の Scribe v3 Live・Scribe v2 Realtime は$0.22/時間。専門用語の指定（Keyterm prompting）はバッチで1時間$0.05の追加料金",
           "source_url": "https://elevenlabs.io/pricing/api",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "jpy_official": false,
         "note": "Web画面で使う場合は有料プラン（月$6の Starter から）のクレジットを読み上げなど全製品で共通に使う。料金は税抜。"
@@ -654,28 +675,28 @@
         "value": "conditional",
         "note": "有料プランはすべて商用ライセンス付き（ベータ機能を除く）。無料プランは商用利用不可",
         "source_url": "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "japanese": {
         "ui": "partial",
         "output": "yes",
         "note": "公式の言語別の誤り率で Scribe v2 の日本語は「Excellent（WER 5%以下）」。Scribe v3 は FLEURS で Scribe v2 より誤りが27%少ないとするが、日本語別の値は記載なし。公式サイトは日本語表示あり",
         "source_url": "https://elevenlabs.io/docs/overview/capabilities/speech-to-text",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "既定では提供データを音声モデルの改善に使う。設定の「Improve the models for everyone」をオフにすれば以後は使われない。Enterprise は既定で使わない",
         "source_url": "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "availability_japan": {
         "value": "yes",
         "note": "アクセス制限の対象国に日本は含まれない",
         "source_url": "https://elevenlabs.io/docs/help-center/legal/do-you-restrict-access-to-the-service-and-platform-for-any-specific-countries",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "retired_note": ""
     },
     {
@@ -692,64 +713,64 @@
       ],
       "model_slugs": [],
       "latest": {
-        "name": "MAI-Transcribe-2-Streaming（公開プレビュー）",
-        "released": "2026-10-01",
-        "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming-realtime",
-        "checked": "2026-11-12"
+        "name": "MAI-Transcribe-2.5（公開プレビュー）",
+        "released": "2026-12-03",
+        "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+        "checked": "2026-12-06"
       },
       "access": [
         "api"
       ],
       "strengths": [
-        "MAI-Transcribe-2は1時間$0.10",
-        "AAの誤り率2.0%（MAI-Transcribe-2）",
+        "MAI-Transcribe-2.5は1時間$0.10",
+        "AAの誤り率1.95%（MAI-Transcribe-2.5）",
         "無料枠は毎月5時間"
       ],
       "weaknesses": [
         "APIで組み込む開発者向け",
-        "リージョンにより使えない（Central USはN/A）"
+        "MAI-Transcribeは日本のリージョンで使えない"
       ],
-      "editorial_take": "自社システムに日本語の文字起こしを安く組み込むなら有力。東日本リージョンでも MAI-Transcribe-2 の料金が表示される。",
+      "editorial_take": "自社システムに文字起こしを安く組み込むなら有力。新しい MAI-Transcribe-2.5 は公開プレビューで、提供リージョンに日本は含まれない。",
       "pricing": {
         "free": {
           "available": true,
           "detail": "Free (F0)：リアルタイム文字起こし月5時間まで無料",
           "source_url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "plans": [],
         "usage": {
           "unit": "1時間",
           "amount": 0.1,
           "currency": "USD",
-          "as_shown": "MAI Transcribe-2: $0.10 per hour",
-          "detail": "East US・Japan East の表示。リアルタイム$1/時間、Fast$0.36/時間、バッチ$0.18/時間",
-          "source_url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
-          "checked": "2026-10-01"
+          "as_shown": "MAI-Transcribe-2.5: $0.10 per hour of audio",
+          "detail": "2026年12月3日の公式発表の価格（公開プレビュー）。料金ページでは MAI Transcribe-2 の価格に「2026年12月31日までの期間限定プロモーション」と注記があるが、2026年12月6日時点では金額の表示を確認できなかった",
+          "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+          "checked": "2026-12-06"
         },
         "jpy_official": true,
-        "note": "料金ページで通貨に日本円も選べる。ここでは米ドル表示を記載。料金ページの注記では MAI Transcribe-2 の価格は2026年12月31日までの期間限定プロモーション。"
+        "note": "料金ページで通貨に日本円も選べる。ここでは米ドル表示を記載。MAI-Transcribe-2.5 は65言語、MAI-Transcribe-2 は60言語に対応（公式ドキュメント）。"
       },
       "japanese": {
         "ui": "partial",
         "output": "yes",
-        "note": "MAI-Transcribe-2 の対応言語に日本語（ja）。ドキュメントは日本語版あり",
+        "note": "MAI-Transcribe-2.5・MAI-Transcribe-2 の対応言語に日本語（ja）。ドキュメントは日本語版あり",
         "source_url": "https://learn.microsoft.com/ja-jp/azure/ai-services/speech-service/language-support?tabs=stt",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "リアルタイム文字起こしの音声はサーバーのメモリ上でだけ処理し保存しない。Microsoft は顧客が提供したデータを保持しない（バッチは顧客指定のストレージ）",
         "source_url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/speech-service/speech-to-text/data-privacy-security",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "availability_japan": {
         "value": "yes",
-        "note": "料金ページのリージョンに Japan East・Japan West",
+        "note": "料金ページのリージョンに Japan East・Japan West。ただし MAI-Transcribe-2・2.5 の提供リージョン（公式ドキュメント）に日本はなく、近いのは Southeast Asia・Central India",
         "source_url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
-      "checked": "2026-10-01",
+      "checked": "2026-12-06",
       "retired_note": ""
     },
     {
@@ -769,7 +790,7 @@
         "name": "Gemini 3.5 Transcribe",
         "released": "2026-08-26",
         "source_url": "https://aistudio.google.com/docs/changelog?hl=en",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "access": [
         "web",
@@ -790,7 +811,7 @@
           "available": true,
           "detail": "Standard の無料枠（Free Tier）は無料",
           "source_url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "plans": [],
         "usage": {
@@ -800,7 +821,7 @@
           "as_shown": "Input price $2.00 or $0.003/min (audio)／Output price $12.00 or $0.002/min (text)",
           "detail": "有料枠。入力と出力を合わせて1分約$0.005の見積もり（公式）",
           "source_url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "jpy_official": false,
         "note": "Live 版（gemini-3.5-transcribe-live）は合計で1分約$0.009の見積もり。"
@@ -809,28 +830,28 @@
         "value": "yes",
         "note": "Gemini API 追加利用規約で、生成されたコンテンツの所有権を Google は主張しないと記載",
         "source_url": "https://aistudio.google.com/docs/terms?hl=en",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "japanese": {
         "ui": "partial",
         "output": "yes",
         "note": "対応言語の表に日本語（ja-JP）。85以上のロケールに対応",
         "source_url": "https://aistudio.google.com/docs/transcribe?hl=ja",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "無料枠・Google AI Studio の入力と出力は製品改善に使われ、人が確認することもある。有料枠では改善に使わない",
         "source_url": "https://aistudio.google.com/docs/terms?hl=en",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "availability_japan": {
         "value": "yes",
         "note": "Gemini API の提供地域一覧に日本",
         "source_url": "https://aistudio.google.com/docs/available-regions?hl=en",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "retired_note": ""
     },
     {
@@ -899,12 +920,12 @@
       "model_slugs": [],
       "access": [],
       "editorial_take": "ファイルの文字起こしは1分$0.0045。AAの誤り率は3.3%。whisper-1 などの旧モデルは2027年2月26日に終了予定。",
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "retired_note": "",
       "latest": {
         "name": "GPT Transcribe",
         "source_url": "https://developers.openai.com/api/docs/models/gpt-transcribe",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       }
     },
     {
@@ -957,7 +978,7 @@
         "name": "Voxtral Small Transcribe 3・Voxtral Mini Transcribe 3（公開プレビュー）",
         "released": "2026-10-20",
         "source_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "access": [
         "api"
@@ -971,12 +992,12 @@
           "as_shown": "Voxtral Small Transcribe 3: $0.0040/min",
           "detail": "Voxtral Mini Transcribe 3（バッチ）は$0.0035/分、Voxtral Mini Transcribe Realtime 3 は$0.008/分",
           "source_url": "https://mistral.ai/news/voxtral-3/",
-          "checked": "2026-11-12"
+          "checked": "2026-12-06"
         },
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "retired_note": ""
     },
     {
@@ -988,7 +1009,7 @@
       "latest": {
         "name": "mlsubgen 0.6.2（ローカルで45言語の字幕を生成、Qwen3-ASRとWhisperを併用）",
         "source_url": "https://github.com/dodgypast/mlsubgen",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "tags": [
         "mlsubgen",
@@ -1003,7 +1024,7 @@
         "cli"
       ],
       "editorial_take": "個人が公開するOSS（Apache-2.0）。Linux と NVIDIA GPU（8GB以上）で動画の字幕を手元だけで作り、Qwen3-ASR と faster-whisper を併用。45言語に対応（うち8言語は既知の誤りありと明記）。",
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "retired_note": ""
     },
     {
@@ -1044,7 +1065,7 @@
         "name": "Bee Frontier（74.99ドル）・Bee Eclipse（99.99ドル）。会話を聞き取って要約する身に着ける機器",
         "released": "2026-10-15",
         "source_url": "https://bee.computer/products/frontier",
-        "checked": "2026-11-12"
+        "checked": "2026-12-06"
       },
       "tags": [
         "Bee",
@@ -1056,7 +1077,7 @@
       "model_slugs": [],
       "access": [],
       "editorial_take": "Amazon傘下の、会話を聞き取って要約する身に着ける機器。Bee Frontier は74.99ドルで amazon.com で販売。40以上の言語に対応とするが、日本語と日本での販売の記載は見つけられなかった。",
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "retired_note": ""
     }
   ],
@@ -1099,23 +1120,32 @@
       "operator": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/speech-to-text",
       "what": "単語の誤り率（低いほど良い）。AA-AgentTalk（50%）・VoxPopuli（25%）・Earnings22（25%）の英語音声約8時間で評価",
-      "snapshot": "1位 Fun-Realtime-ASR-preview（Alibaba Cloud）1.7%、2位 Scribe v3（ElevenLabs）1.9%、3位 MAI-Transcribe-2（Microsoft）2.0%、4位 Voxtral Small Transcribe 3（Mistral）2.1%、5位 Scribe v2 2.2%、6位 Voxtral Mini Transcribe 3 2.2%。Gemini 3.5 Transcribe 2.6%、Universal-3 Pro 3.1%、GPT Transcribe 3.3%、Nova-3 5.2%。1,000分あたり MAI-Transcribe-2 $1.67・Scribe v3 $3.33。最速は Parakeet TDT 0.6B V3（Together AI、655.5倍）（2026-11-12時点）",
-      "checked": "2026-11-12"
+      "snapshot": "1位 Fun-Realtime-ASR-preview 1.73%、2位 MAI-Transcribe-2.5（Microsoft）1.95%、3位 Scribe v3（ElevenLabs）1.95%（FAQの順位）。ほかに MAI-Transcribe-2 2.04%、Zoom Scribe V2.1 Pro 2.06%、Voxtral Small Transcribe 3 2.09%、Scribe v2 2.18%、Voxtral Mini Transcribe 3 2.22%、Gemini 3.5 Transcribe 2.60%、Universal-3 Pro 3.12%、GPT Transcribe 3.31%、Nova-3 5.18%。1,000分あたり MAI-Transcribe-2.5・MAI-Transcribe-2 $1.67、Scribe v3 $3.33。最速は Nova-3（Deepgram、716.6倍）（2026-12-06時点）",
+      "checked": "2026-12-06"
     },
     {
       "id": "open-asr",
       "name": "Open ASR Leaderboard",
       "operator": "Hugging Face（hf-audio）",
       "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
-      "what": "公開データセットでの平均単語誤り率。英語部門と、独・仏・伊・西・葡・ヒンディー・蘭の多言語部門（日本語は対象外）",
-      "snapshot": "英語：1位 zoom/scribe_v2.1_pro 4.87、2位 OtterAI/speech-v3.1 5.21、3位 microsoft/azure-speech-09-2026 5.55、6位 elevenlabs/scribe_v2 5.93。多言語：1位 microsoft/azure-speech-09-2026 3.47、2位 elevenlabs/scribe_v2 3.57、3位 openai/gpt-transcribe 4.36、5位 assemblyai/universal-3-5-pro 4.48。Scribe v3 は未掲載（2026-11-10更新・11-12確認）",
-      "checked": "2026-11-12"
+      "what": "公開データセットでの平均誤り率。英語部門と、中・独・仏・伊・西・葡・ヒンディー・蘭の8言語の多言語部門（日本語は対象外）",
+      "snapshot": "英語：1位 yoob/yoob-asr-pro-v1 4.47、2位 zoom/scribe_v2.1_pro 4.87、5位 OtterAI/speech-v3.1 5.21、9位 microsoft/azure-speech-09-2026 5.5、17位 elevenlabs/scribe_v2 5.93。多言語：1位 microsoft/azure-speech-09-2026 3.27、2位 eesi-ai/nur-v1 3.38、3位 yoob/yoob-asr-pro-v1 3.76、4位 openai/gpt-transcribe 4.2。elevenlabs/scribe_v2 は中国語の結果がなく（8言語中7言語）順位なし。Scribe v3・MAI-Transcribe-2.5 は未掲載（2026-12-04更新・12-06確認）",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "mai-transcribe-2-5",
+      "name": "MAI-Transcribe-2.5 発表（Microsoft）",
+      "operator": "Microsoft",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+      "what": "公式発表内の評価結果（FLEURS の平均単語誤り率など）",
+      "snapshot": "FLEURS（64言語平均）で単語誤り率4.5%・1位と公表。複雑な会議での話者の取り違えを MAI-Transcribe-2 比で66%削減（2026-12-03公開・12-06確認）",
+      "checked": "2026-12-06"
     }
   ],
   "faq": [
     {
       "q": "日本語の文字起こしが一番正確なのはどれですか？",
-      "a": "日本語の精度を比べた継続運営の公開評価は見つけられませんでした。Artificial Analysis は英語、Open ASR Leaderboard は英語と欧州言語・ヒンディー語での評価です。公式の公表値では、ElevenLabs が Scribe v2 の日本語の誤り率を5%以下としています（後継の Scribe v3 の日本語の値は未公表）。社名や製品名を含む同じ録音で、各サービスの誤りを数えて比べてください。"
+      "a": "日本語の精度を比べた継続運営の公開評価は見つけられませんでした。Artificial Analysis は英語、Open ASR Leaderboard は英語と中国語・欧州言語・ヒンディー語での評価です。公式の公表値では、ElevenLabs が Scribe v2 の日本語の誤り率を5%以下としています（後継の Scribe v3 の日本語の値は未公表）。社名や製品名を含む同じ録音で、各サービスの誤りを数えて比べてください。"
     },
     {
       "q": "会議の内容がAIの学習に使われないものは？",
@@ -1131,7 +1161,7 @@
     },
     {
       "q": "料金はどう比べればいいですか？",
-      "a": "会議ツールは1人あたりの月額（Notta プレミアムは年払いで月1,185円、Rimo Voice プロは月4,950円、いずれも税込）、APIは音声の長さ単位（Azure MAI-Transcribe-2 は1時間$0.10、ElevenLabs Scribe v3 は1時間$0.20、Gemini 3.5 Transcribe は1分約$0.005）です。月に何時間の会議を文字にするかで比べてください。"
+      "a": "会議ツールは1人あたりの月額（Notta プレミアムは年払いで月1,185円、Rimo Voice プロは月4,950円、いずれも税込）、APIは音声の長さ単位（Azure MAI-Transcribe-2.5 は1時間$0.10、ElevenLabs Scribe v3 は1時間$0.20、Gemini 3.5 Transcribe は1分約$0.005）です。月に何時間の会議を文字にするかで比べてください。"
     }
   ],
   "related": {
@@ -1221,6 +1251,21 @@
     {
       "date": "2026-11-12",
       "text": "Artificial Analysis と Open ASR Leaderboard の最新順位で「最高品質」「APIで組み込むなら」の答えの根拠を更新",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-06",
+      "text": "Microsoft の新モデル MAI-Transcribe-2.5（公開プレビュー、1時間$0.10）を Azure Speech の行に反映し、提供リージョンに日本が含まれないことを注記",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-06",
+      "text": "Otter.ai の文字起こしの対応言語を17言語に更新",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-06",
+      "text": "Artificial Analysis と Open ASR Leaderboard の最新順位で「最高品質」「コスパ」「APIで組み込むなら」の答えの根拠を更新",
       "by": "reviewer"
     }
   ],
