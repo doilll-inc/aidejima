@@ -16,7 +16,7 @@
   {"as_shown": "$100 Per month", "guides": ["chat", "research", "writing", "slides"], "only": "m", "evidence": ["月払いのみ"]},
   {"as_shown": "$200 Per month", "guides": ["chat", "research", "writing", "slides"], "only": "m", "evidence": ["月払いのみ"]},
   {"as_shown": "$20 Per seat / month if billed annually. $25 if billed monthly.", "m": 25, "ym": 20, "min": 2, "max": 150, "evidence": ["2〜150人"]},
-  {"as_shown": "US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.", "guides": ["chat"], "ym": 20, "only": "y", "usage": true, "min": 20, "note": "シート料金に加えて API 料金での従量課金", "evidence": ["billed annually", "20 seat minimum", "従量課金"]},
+  {"as_shown": "US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.", "guides": ["chat"], "ym": 20, "only": "y", "usage": true, "min": 20, "note": "シート料金に加えて API 料金での従量課金", "evidence": ["billed annually", "20 seat minimum", "従量課金"]},
   {"as_shown": "US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.", "guides": ["coding"], "ym": 20, "only": "y", "usage": true, "min": 20, "note": "利用料はモデルと作業内容に応じて別途", "evidence": ["billed annually", "20 seat minimum", "利用料はモデルと作業内容に応じて別途"]},
   {"as_shown": "最小構成価格: ￥14,500 JPY/月（AI Pro の 5 倍）／￥32,000 JPY /月（AI Pro の 20 倍）", "from": true, "evidence": ["最小構成価格"]},
   {"as_shown": "最小構成価格: ￥14,500 JPY/月", "from": true, "evidence": ["最小構成価格"]},
