@@ -3,12 +3,12 @@
   "status": "published",
   "priority": 1,
   "created": "2026-09-30",
-  "updated": "2026-11-26",
-  "last_reviewed": "2026-11-26",
+  "updated": "2026-12-14",
+  "last_reviewed": "2026-12-14",
   "title": "コーディングAIのおすすめと料金比較（エージェント・IDE・CLI）",
   "short_name": "コーディング",
   "seo": {
-    "description": "Claude Code・Codex・GitHub Copilot・Cursor など主要なコーディングAIを、公式ページで確かめた料金、無料版の範囲、コードが学習に使われるか、対応環境で比較。公開評価にもとづく目的別のおすすめも掲載。",
+    "description": "Claude Code・Codex・GitHub Copilot・Grok Build（旧 Cursor）など主要なコーディングAIを、公式ページで確かめた料金、無料版の範囲、コードが学習に使われるか、対応環境で比較。公開評価にもとづく目的別のおすすめも掲載。",
     "keywords": [
       "コーディングAI",
       "AIエージェント",
@@ -20,7 +20,7 @@
       "Cursor"
     ]
   },
-  "intro": "品質で選ぶなら、Terminal-Bench 4.1 で1位の **GitHub Copilot**（Copilot Fusion）か、Code Arena の WebDev 部門で1・2位の Claude モデルを使う **Claude Code**、費用を抑えるなら月10ドルの GitHub Copilot Pro、無料で始めるなら **Google Antigravity** が出発点です（2026年11月26日確認）。",
+  "intro": "品質で選ぶなら、Terminal-Bench 4.1 で1位の **GitHub Copilot**（Copilot Fusion）か、同2位で Code Arena の WebDev 部門1位の GPT-6.3 Astra を使う **Codex**、費用を抑えるなら月10ドルの GitHub Copilot Pro、無料で始めるなら **Google Antigravity** が出発点です（2026年12月14日確認）。",
   "scope": "コードを書く・直す・調べるAIを、自律的に作業するエージェント（CLI・クラウド）、IDE・エディタの補完、ブラウザで完結するアプリ生成の3つに分けて比べる。モデルそのもののAPI料金は「AI API」ガイドで扱う。",
   "audience": [
     "開発者",
@@ -50,51 +50,65 @@
       "question": "最高品質で選ぶなら",
       "pick": "github-copilot",
       "runner_up": [
-        "claude-code",
-        "antigravity"
+        "codex",
+        "claude-code"
       ],
-      "answer": "第三者の Terminal-Bench 4.1 で、GitHub Copilot の Copilot Fusion（max）が71.2%で1位、Claude Code と Opus 5.5・Fable 5.2 の組み合わせが65.8%で2位です（2026年11月26日確認）。Fusion はモデルを自動で選んで組み合わせる機能で全プランで使えます。Webアプリ作りを比べる Code Arena の WebDev 部門では Claude Fable 5.2 が1822で1位、Opus 5.5 が1820で2位です。",
+      "answer": "第三者の Terminal-Bench 4.1 で、GitHub Copilot の Copilot Fusion（max）が71.2%で1位、Codex と GPT-6.3 Astra の組み合わせが68.2%で2位、Claude Code と Opus 5.5・Fable 5.2 が65.8%で3位です（2026年12月14日確認）。Fusion の Max は Pro+（月$39）以上で使えます。Webアプリ作りを比べる Code Arena の WebDev 部門では GPT-6.3 Astra が1951で1位、Claude Opus 5.5 が1818で2位です。",
       "evidence": [
         {
           "kind": "third_party",
           "name": "Terminal-Bench 4.1",
           "url": "https://www.tbench.ai/",
-          "date": "2026-11-26",
-          "note": "1位 Copilot Fusion（max）＋GitHub Copilot 71.2%±2.9、2位 Opus 5.5（max）・Fable 5.2（max）＋Claude Code 65.8%、4位 Gemini 4 Carbon（high）＋Antigravity CLI 64.5%、6位 GPT-6.2 Astra（max）＋Codex 62.1%（2026-11-26時点）"
+          "date": "2026-12-14",
+          "note": "1位 Copilot Fusion（max）＋GitHub Copilot 71.2%±2.9、2位 GPT-6.3 Astra（max）＋Codex 68.2%、3位 Opus 5.5（max）・Fable 5.2（max）＋Claude Code 65.8%、5位 Gemini 4 Carbon（high）＋Antigravity CLI 64.5%（2026-12-14時点）"
         },
         {
           "kind": "third_party",
           "name": "Code Arena（WebDev）",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "date": "2026-11-26",
-          "note": "1位 Claude Fable 5.2（xHigh）1822、2位 Claude Opus 5.5（Max）1820、4位 Gemini 4 Carbon（High）1769、7位 GPT-6.2 Astra（Max）1761（2026-11-23表示・2026-11-26時点）"
+          "date": "2026-12-14",
+          "note": "1位 GPT-6.3 Astra（Max）1951、2位 Claude Opus 5.5（Max）1818、3位 Claude Fable 5.2（xHigh）1817、7位 Gemini 4 Carbon（High）1759（2026-12-13表示・2026-12-14時点）"
+        },
+        {
+          "kind": "official",
+          "name": "GitHub Copilot Plans & pricing",
+          "url": "https://github.com/features/copilot/plans",
+          "date": "2026-12-14",
+          "note": "Free・Pro は Copilot Fusion Standard、Pro+・Max は Standard・High・Max"
         },
         {
           "kind": "official",
           "name": "Route and orchestrate models with GitHub Copilot Fusion（GitHub Changelog）",
-          "url": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/",
-          "date": "2026-11-26",
+          "url": "https://blog.github.com/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/",
+          "date": "2026-12-14",
           "note": "Copilot Fusion は一般提供で全 Copilot プランで使える。使ったモデルごとに標準料金で課金、有料プランは期間限定で30%引き"
         },
         {
           "kind": "official",
           "name": "GitHub Copilot Fusion updates（GitHub Changelog）",
-          "url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
-          "date": "2026-11-26",
+          "url": "https://blog.github.com/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
+          "date": "2026-12-14",
           "note": "Copilot Fusion Max は Terminal-Bench 4.1 で71.2%（GitHub の記載）"
+        },
+        {
+          "kind": "official",
+          "name": "Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "date": "2026-12-14",
+          "note": "OpenAI 公表値で Terminal-Bench 4.1 は GPT-6.3 Astra 67.3%、Opus 5.5・Fable 5.2 65.8%。ChatGPT と Codex の Plus 以上に順次提供"
         },
         {
           "kind": "official",
           "name": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
           "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-          "date": "2026-11-26",
+          "date": "2026-12-14",
           "note": "Anthropic 公表値で FrontierSWE v2 は Fable 5.2 69.9%、GPT-6 Astra 65.5%、Opus 5.5 62.3%"
         },
         {
           "kind": "official",
           "name": "Google Antigravity Models",
           "url": "https://antigravity.google/docs/models",
-          "date": "2026-11-26",
+          "date": "2026-12-14",
           "note": "Gemini 4 Neon・Carbon は有料の Google AI Pro・Ultra・Enterprise で選べる"
         }
       ]
@@ -112,8 +126,8 @@
           "kind": "official",
           "name": "GitHub Copilot Plans & pricing",
           "url": "https://github.com/features/copilot/plans",
-          "date": "2026-11-02",
-          "note": "Pro $10 per month、$15 monthly total credits for Pro（$10 base + $5 flex）、Unlimited code completion"
+          "date": "2026-12-14",
+          "note": "Pro $10 per user / month、$15 monthly total credits for Pro（$10 base + $5 flex）、Unlimited code completion"
         },
         {
           "kind": "official",
@@ -131,20 +145,20 @@
       "runner_up": [
         "github-copilot"
       ],
-      "answer": "Google Antigravity は無料で Gemini 4 Hydrogen をエージェントで使えます（週ごとに回復する基本枠。Gemini 3.8 Flash や Claude 4.6 などは2026年11月30日に削除予定）。GitHub Copilot Free は月2,000回の補完に加え、チャットとエージェントを制限付きで使えます。",
+      "answer": "Google Antigravity は無料で Gemini 4 Hydrogen をエージェントで使えます（週ごとに回復する基本枠）。GitHub Copilot Free は月2,000回の補完に加え、チャットとエージェントを制限付きで使えます。",
       "evidence": [
         {
           "kind": "official",
           "name": "Google Antigravity Models",
           "url": "https://antigravity.google/docs/models",
-          "date": "2026-11-26",
-          "note": "Free & Google AI Plus の既定は Gemini 4 Hydrogen。Gemini 3.8 Flash・Claude 4.6・GPT-OSS-120b は Will be removed on November 30, 2026。料金ページでは $0/month、Baseline agent quota refreshed weekly"
+          "date": "2026-12-14",
+          "note": "Free & Google AI Plus で選べるのは Gemini 4 Hydrogen（既定）。料金ページでは $0/month、Baseline agent quota refreshed weekly"
         },
         {
           "kind": "official",
           "name": "GitHub Copilot Plans & pricing",
           "url": "https://github.com/features/copilot/plans",
-          "date": "2026-11-26",
+          "date": "2026-12-14",
           "note": "Free：2,000 completions per month、Limited chat and agent usage"
         }
       ]
@@ -157,34 +171,34 @@
         "cursor",
         "claude-code"
       ],
-      "answer": "GitHub Copilot Business（1ユーザー月$19）は学習利用の対象外で、知財免責と管理機能が付きます。Cursor の Teams はプライバシーモードが既定でオン、Claude Code の Team・Enterprise も学習に使いません。",
+      "answer": "GitHub Copilot Business（1ユーザー月$19）は学習利用の対象外で、知財免責と管理機能が付きます。Grok Build（旧 Cursor）の Teams はプライバシーモードが既定でオン、Claude Code の Team・Enterprise も学習に使いません。",
       "evidence": [
         {
           "kind": "official",
           "name": "GitHub Copilot plans（公式ドキュメント）",
           "url": "https://docs.github.com/en/copilot/get-started/plans",
-          "date": "2026-11-02",
+          "date": "2026-12-14",
           "note": "Copilot Business $19 USD per granted seat per month（1ユーザー月1,900 AI クレジット）"
         },
         {
           "kind": "official",
           "name": "GitHub Copilot インタラクションデータ利用ポリシーの更新",
           "url": "https://github.blog/jp/2026-03-26-updates-to-github-copilot-interaction-data-usage-policy/",
-          "date": "2026-11-02",
+          "date": "2026-12-14",
           "note": "Business・Enterprise のユーザーは学習利用の対象外"
         },
         {
           "kind": "official",
-          "name": "Cursor Privacy",
-          "url": "https://cursor.com/help/security-and-privacy/privacy",
-          "date": "2026-11-02",
+          "name": "Grok Build Privacy（旧 Cursor）",
+          "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy",
+          "date": "2026-12-14",
           "note": "Teams はプライバシーモードが既定でオン"
         },
         {
           "kind": "official",
           "name": "Claude Code Data usage",
           "url": "https://code.claude.com/docs/en/data-usage",
-          "date": "2026-11-02",
+          "date": "2026-12-14",
           "note": "Team・Enterprise・API は既存の方針（学習に使わない）"
         }
       ]
@@ -241,7 +255,7 @@
         "name": "Claude Fable 5.2",
         "released": "2026-11-09",
         "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "access": [
         "cli",
@@ -250,7 +264,7 @@
         "web"
       ],
       "strengths": [
-        "Code Arena WebDev で Claude が1・2位",
+        "Code Arena WebDev で Claude が2・3位",
         "ターミナル・VS Code・JetBrains・Web で動く",
         "Pro（年払いで月$17）から使える"
       ],
@@ -258,13 +272,13 @@
         "無料版では使えない",
         "チャットと同じ利用上限を共有する"
       ],
-      "editorial_take": "品質重視ならこれ。Code Arena の WebDev 部門で Fable 5.2 が1位・Opus 5.5 が2位、第三者の Terminal-Bench 4.1 では Opus 5.5・Fable 5.2 との組み合わせが65.8%で2位。",
+      "editorial_take": "品質重視ならこれ。第三者の Terminal-Bench 4.1 では Opus 5.5・Fable 5.2 との組み合わせが65.8%で3位、Code Arena の WebDev 部門では Opus 5.5 が2位・Fable 5.2 が3位。",
       "pricing": {
         "free": {
           "available": false,
           "detail": "無料版には含まれない（有料プランすべてに含まれる）",
           "source_url": "https://claude.com/pricing",
-          "checked": "2026-11-26"
+          "checked": "2026-12-14"
         },
         "plans": [
           {
@@ -273,9 +287,9 @@
             "currency": "USD",
             "per": "month",
             "as_shown": "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.",
-            "detail": "Claude Code を含む。チャットと利用上限を共有。Fable は週の上限の50%まで",
+            "detail": "Claude Code を含む。チャットと利用上限を共有。Fable は利用クレジットで支払う",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Max",
@@ -285,7 +299,7 @@
             "as_shown": "$100 Per month",
             "detail": "Pro の5倍の利用量（5時間ごと・週ごと）。Fable は週の上限の半分まで。API クレジット月$100分",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Ultra",
@@ -295,7 +309,7 @@
             "as_shown": "$200 Per month",
             "detail": "Max の全機能に加え、5時間ごとの上限なし（認証済みアカウント）・週あたり Pro の10倍。API クレジット月$200分",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Team（標準シート）",
@@ -303,19 +317,19 @@
             "currency": "USD",
             "per": "seat_month",
             "as_shown": "$20 Per seat / month if billed annually. $25 if billed monthly.",
-            "detail": "2〜150人。プレミアムシートは年払い $100・月払い $125",
+            "detail": "2〜150人。プレミアムシートは年払い $100・月払い $125。API クレジットはチームで月$500分まで",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Enterprise",
             "amount": 20,
             "currency": "USD",
             "per": "seat_month",
-            "as_shown": "US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.",
+            "as_shown": "US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.",
             "detail": "年払い・20シートから。利用料はモデルと作業内容に応じて別途",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           }
         ],
         "jpy_official": false,
@@ -326,27 +340,27 @@
         "output": "yes",
         "note": "設定 language に \"japanese\" などを指定すると、その言語で応答する。公式ドキュメントには日本語版もある（code.claude.com/docs/ja）",
         "source_url": "https://code.claude.com/docs/en/settings-reference",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "commercial_use": {
         "value": "yes",
         "note": "Pro・Max は消費者向け規約で出力の権利を利用者に譲渡。Team・Enterprise・API は商用規約",
         "source_url": "https://www.anthropic.com/legal/consumer-terms",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "Free・Pro・Max・Ultra は設定がオンのとき Claude Code の利用データも学習に使われ、オフにできる。Team・Enterprise・API は既存の方針どおり学習に使わない",
         "source_url": "https://code.claude.com/docs/en/data-usage",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "availability_japan": {
         "value": "yes",
         "note": "公式の提供国・地域一覧に日本",
         "source_url": "https://www.anthropic.com/supported-countries",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
-      "checked": "2026-11-26",
+      "checked": "2026-12-14",
       "retired_note": ""
     },
     {
@@ -359,7 +373,8 @@
       "segment": "agent",
       "tags": [
         "Codex",
-        "GPT-6.2"
+        "GPT-6.2",
+        "GPT-6.3 Astra"
       ],
       "model_slugs": [
         "gpt-6-1-sol",
@@ -367,10 +382,10 @@
         "gpt-6-luna"
       ],
       "latest": {
-        "name": "GPT-6.2 Astra・GPT-6.2 Sol（Plus 以上）",
-        "released": "2026-11-17",
-        "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-        "checked": "2026-11-26"
+        "name": "GPT-6.3 Astra（Plus 以上）",
+        "released": "2026-12-11",
+        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "checked": "2026-12-14"
       },
       "access": [
         "cli",
@@ -380,21 +395,21 @@
         "desktop"
       ],
       "strengths": [
-        "Terminal-Bench 4.1 で6位（GPT-6.2 Astra）",
+        "Terminal-Bench 4.1 で2位（GPT-6.3 Astra）",
         "ChatGPT Plus（月3,000円）に含まれる",
         "クラウドで PC を閉じても作業を続ける"
       ],
       "weaknesses": [
-        "Plus の GPT-6.2 Astra は5時間で6〜50回が目安",
+        "Plus の GPT-6.3 Astra は5時間で18〜150回が目安",
         "無料版は GPT-6 Luna のみ（順次提供）"
       ],
-      "editorial_take": "ChatGPT を契約しているなら追加料金なしで使える。第三者の Terminal-Bench 4.1 では GPT-6.2 Astra との組み合わせが62.1%で6位。",
+      "editorial_take": "ChatGPT を契約しているなら追加料金なしで使える。第三者の Terminal-Bench 4.1 では GPT-6.3 Astra との組み合わせが68.2%で2位、Code Arena の WebDev 部門では GPT-6.3 Astra が1位。",
       "pricing": {
         "free": {
           "available": true,
           "detail": "デスクトップアプリで GPT-6 Luna（標準速度、順次提供）",
           "source_url": "https://learn.chatgpt.com/docs/pricing",
-          "checked": "2026-11-26"
+          "checked": "2026-12-14"
         },
         "plans": [
           {
@@ -429,32 +444,32 @@
           }
         ],
         "jpy_official": true,
-        "note": "Plus の目安は5時間あたり GPT-6.2 Astra 6〜50回、GPT-6.2 Sol 17〜180回、GPT-6.1 Terra 35〜285回のローカルメッセージ。Pro は $100・$200・$500 の3段階で、現在5時間ごとの上限なし（Codex 料金ページ）。API キーでの従量課金でも使える。"
+        "note": "Plus の目安は5時間あたり GPT-6.3 Astra 18〜150回、GPT-6.2 Astra 6〜50回、GPT-6.2 Sol 17〜180回、GPT-6.1 Terra 35〜285回のローカルメッセージ。Pro は $100・$200・$500 の3段階で、現在5時間ごとの上限なし（Codex 料金ページ）。Codex には長時間の作業を続ける「persistent mode」がある（GPT-6.3 Astra の発表）。API キーでの従量課金でも使える。"
       },
       "japanese": {
         "ui": "unknown",
         "output": "unknown",
         "note": "Codex 単体の対応言語の記載は見つからず（ChatGPT の画面は日本語に対応）",
         "source_url": "https://learn.chatgpt.com/docs/pricing",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "commercial_use": {
         "value": "yes",
         "note": "利用規約で出力の権利は利用者に帰属。競合モデルの開発に使うことは禁止",
         "source_url": "https://openai.com/policies/terms-of-use/",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "個人プランは「すべての人のためにモデルを改善する」が Codex にも適用され、設定でオフにできる。Business・Enterprise・Edu は既定で学習に使わない",
         "source_url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "availability_japan": {
         "value": "yes",
         "note": "ChatGPT の公式の提供国一覧に日本",
         "source_url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "checked": "2026-10-01",
       "retired_note": ""
@@ -480,7 +495,7 @@
         "desktop"
       ],
       "strengths": [
-        "Terminal-Bench 4.1 で Copilot Fusion が1位",
+        "Terminal-Bench 4.1 で Copilot Fusion（Max）が1位",
         "Pro は月$10で補完が無制限",
         "Anthropic・OpenAI・Google などのモデルを選べる"
       ],
@@ -488,13 +503,13 @@
         "Chat の主な対応言語は英語（公式）",
         "Free・Pro・Pro+ は既定で学習に使われる"
       ],
-      "editorial_take": "費用を抑えて複数のモデルとエージェントを使い分けたいならこれ。モデルを自動で選んで組み合わせる Copilot Fusion は全プランで使える。会社で使うなら学習に使われない Business 以上。",
+      "editorial_take": "費用を抑えて複数のモデルとエージェントを使い分けたいならこれ。モデルを自動で選んで組み合わせる Copilot Fusion は全プランで使えるが、Terminal-Bench 4.1 で1位の Max は Pro+ 以上。会社で使うなら学習に使われない Business 以上。",
       "pricing": {
         "free": {
           "available": true,
-          "detail": "月2,000回のコード補完。チャットとエージェントは制限付き",
+          "detail": "月2,000回のコード補完。チャットとエージェントは制限付き。Copilot Fusion は Standard のみ",
           "source_url": "https://github.com/features/copilot/plans",
-          "checked": "2026-11-26"
+          "checked": "2026-12-14"
         },
         "plans": [
           {
@@ -503,9 +518,9 @@
             "currency": "USD",
             "per": "month",
             "as_shown": "$10 per month",
-            "detail": "補完無制限、AI クレジットは月$15分（基本$10＋変動枠$5）。Claude・Codex などへのタスク委任は対象外",
+            "detail": "補完無制限、AI クレジットは月$15分（基本$10＋変動枠$5）。Copilot Fusion は Standard のみ。料金ページの機能一覧には Claude Code・Codex の利用が載るが、比較表ではタスク委任は対象外",
             "source_url": "https://github.com/features/copilot/plans",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Pro+",
@@ -513,9 +528,9 @@
             "currency": "USD",
             "per": "month",
             "as_shown": "$39 per month",
-            "detail": "補完無制限、AI クレジットは月$70分（基本$39＋変動枠$31）、Claude・Codex などへのタスク委任（プレビュー）",
+            "detail": "補完無制限、AI クレジットは月$70分（基本$39＋変動枠$31）、Copilot Fusion の Standard・High・Max、Claude・Codex などへのタスク委任",
             "source_url": "https://github.com/features/copilot/plans",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Max",
@@ -523,9 +538,9 @@
             "currency": "USD",
             "per": "month",
             "as_shown": "$100 per month",
-            "detail": "補完無制限、AI クレジットは月$200分（基本$100＋変動枠$100）、Claude・Codex などへのタスク委任（プレビュー）",
+            "detail": "補完無制限、AI クレジットは月$200分（基本$100＋変動枠$100）、Copilot Fusion の Standard・High・Max、Claude・Codex などへのタスク委任",
             "source_url": "https://github.com/features/copilot/plans",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Business",
@@ -535,7 +550,7 @@
             "as_shown": "$19 USD per granted seat per month",
             "detail": "1ユーザーにつき月1,900 AI クレジット。学習に使われない。知財免責・管理機能",
             "source_url": "https://docs.github.com/en/copilot/get-started/plans",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Enterprise",
@@ -545,50 +560,51 @@
             "as_shown": "$39 USD per granted seat per month",
             "detail": "1ユーザーにつき月3,900 AI クレジット",
             "source_url": "https://docs.github.com/en/copilot/get-started/plans",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           }
         ],
         "jpy_official": false,
-        "note": "チャット・エージェント・コードレビューなどは GitHub AI クレジットを消費する。変動枠（flex allotment）は今後変わることがあると料金ページに記載。Claude や Codex などサードパーティーのエージェントへのタスク委任（プレビュー）は Pro+ 以上。Gemini 4 Argon は2026年10月13日から Pro+・Max・Business・Enterprise で利用可（GitHub Changelog）。Business・Enterprise の料金は公式ドキュメント。GitHub Enterprise の契約に Copilot を含める新しい形態（AI 利用は従量で予算から消費）も2026年10月28日から営業経由で始まった（GitHub Changelog）。モデルを自動で選び組み合わせる Copilot Fusion は2026年10月28日に一般提供（全プラン、使ったモデルごとの標準料金。有料プランは期間限定で30%引き。GitHub Changelog）。"
+        "note": "チャット・エージェント・コードレビューなどは GitHub AI クレジットを消費する。変動枠（flex allotment）は今後変わることがあると料金ページに記載。Claude や Codex などサードパーティーのエージェントへのタスク委任（プレビュー）は Pro+ 以上。Gemini 4 Argon は2026年10月13日から Pro+・Max・Business・Enterprise で利用可（GitHub Changelog）。Business・Enterprise の料金は公式ドキュメント。GitHub Enterprise の契約に Copilot を含める新しい形態（AI 利用は従量で予算から消費）も2026年10月28日から営業経由で始まった（GitHub Changelog）。モデルを自動で選び組み合わせる Copilot Fusion は2026年10月28日に一般提供（全プラン、使ったモデルごとの標準料金。有料プランは期間限定で30%引き。GitHub Changelog）。料金ページでは Free・Pro は Fusion Standard のみ、Pro+・Max は Standard・High・Max。GPT-6.3 Astra は2026年12月12日に Copilot で利用可能に（GitHub Changelog）。"
       },
       "japanese": {
         "ui": "partial",
         "output": "partial",
         "note": "Copilot Chat の主な対応言語は英語で、他の言語では性能が異なる場合がある（公式のアプリケーションカード）。料金ページとドキュメントは日本語あり",
         "source_url": "https://docs.github.com/en/copilot/responsible-use/chat",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "commercial_use": {
         "value": "yes",
         "note": "GitHub 利用規約 J.2 で、入力と出力（Output）の所有権を GitHub は主張しない。第三者のライセンスが必要かは利用者が判断する。法人の直接契約は GitHub Generative AI Services Terms",
         "source_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "2026年4月24日から Free・Pro・Pro+ の入力・出力・コード断片は、オプトアウトしない限り学習に使われる。Business・Enterprise と有料 Organization のリポジトリは対象外",
         "source_url": "https://github.blog/jp/2026-03-26-updates-to-github-copilot-interaction-data-usage-policy/",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "availability_japan": {
         "value": "yes",
         "note": "日本から料金ページを開くと日本語で表示され、各プランを申し込める（提供国一覧は見つからず）",
         "source_url": "https://github.com/features/copilot/plans",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
-      "checked": "2026-11-26",
+      "checked": "2026-12-14",
       "retired_note": ""
     },
     {
       "id": "cursor",
-      "name": "Cursor",
-      "vendor": "Anysphere",
-      "url": "https://cursor.com/",
+      "name": "Grok Build（旧 Cursor）",
+      "vendor": "Anysphere（SpaceX 傘下）",
+      "url": "https://grok.com/product/build",
       "status": "featured",
       "rank": 4,
       "segment": "ide",
       "tags": [
-        "Cursor"
+        "Cursor",
+        "Grok"
       ],
       "model_slugs": [],
       "access": [
@@ -599,19 +615,19 @@
       "strengths": [
         "エディタ内のエージェントとクラウドエージェント",
         "Teams はプライバシーモードが既定でオン",
-        "他社の最先端モデルも選べる（Premium 以上）"
+        "Grok に加え Anthropic・OpenAI などのモデルも選べる"
       ],
       "weaknesses": [
         "個人はプライバシーモードを自分でオンにする",
-        "他社モデルは API 定価で別料金（Plus は Grok のみ）"
+        "他社モデルは別料金（Premium 以上の料金欄に記載）"
       ],
-      "editorial_take": "エディタごと乗り換えて、補完からエージェントまで1か所で済ませたい人向け。",
+      "editorial_take": "2026年11月30日に Cursor から Grok Build に名前が変わった（IDE・エージェント・他社モデルの使い方は従来どおりと公式発表）。エディタごと乗り換えて、補完からエージェントまで1か所で済ませたい人向け。",
       "pricing": {
         "free": {
           "available": true,
-          "detail": "Free（$0）：エージェントとチャットは回数制限付き",
-          "source_url": "https://cursor.com/pricing",
-          "checked": "2026-11-26"
+          "detail": "Free（$0/month）：チャットと Grok Build のエージェントは回数制限付き",
+          "source_url": "https://grok.com/pricing",
+          "checked": "2026-12-14"
         },
         "plans": [
           {
@@ -619,40 +635,40 @@
             "amount": 8,
             "currency": "USD",
             "per": "month",
-            "as_shown": "$8/mo",
-            "detail": "Grok と共通の利用枠。使えるのは Grok のモデルのみ（Grok Chat・Imagine・Build、Grok API）",
-            "source_url": "https://cursor.com/pricing",
-            "checked": "2026-11-26"
+            "as_shown": "$8/month",
+            "detail": "Grok Chat・Grok Build・Grok API を共通の利用枠で",
+            "source_url": "https://grok.com/pricing",
+            "checked": "2026-12-14"
           },
           {
             "name": "Premium",
             "amount": 30,
             "currency": "USD",
             "per": "month",
-            "as_shown": "$30/mo",
-            "detail": "Plus の4倍の利用枠、クラウドエージェント・自動化、AIコードレビュー。他社モデルは API 定価で別料金",
-            "source_url": "https://cursor.com/pricing",
-            "checked": "2026-11-26"
+            "as_shown": "$30/month",
+            "detail": "Plus の4倍の利用枠、クラウドエージェント・自動化、AIコードレビュー。Grok Build の他社モデルは別料金",
+            "source_url": "https://grok.com/pricing",
+            "checked": "2026-12-14"
           },
           {
             "name": "Super",
             "amount": 100,
             "currency": "USD",
             "per": "month",
-            "as_shown": "$100/mo",
-            "detail": "Plus の15倍の利用枠、混雑時の優先利用",
-            "source_url": "https://cursor.com/pricing",
-            "checked": "2026-11-26"
+            "as_shown": "$100/month",
+            "detail": "Plus の15倍の利用枠、混雑時の優先利用。Grok Build の他社モデルは別料金",
+            "source_url": "https://grok.com/pricing",
+            "checked": "2026-12-14"
           },
           {
             "name": "Ultra",
             "amount": 200,
             "currency": "USD",
             "per": "month",
-            "as_shown": "$200/mo",
-            "detail": "Plus の50倍の利用枠、新製品・新モデルを最初に利用",
-            "source_url": "https://cursor.com/pricing",
-            "checked": "2026-11-26"
+            "as_shown": "$200/month",
+            "detail": "Plus の50倍の利用枠、新機能を最初に利用。Grok Build の他社モデルは別料金",
+            "source_url": "https://grok.com/pricing",
+            "checked": "2026-12-14"
           },
           {
             "name": "Teams",
@@ -668,42 +684,48 @@
             "name": "Enterprise",
             "currency": "USD",
             "per": "seat_month",
-            "as_shown": "Custom",
-            "detail": "利用枠の共有、請求書払い、SCIM、監査ログ、優先サポート",
-            "source_url": "https://cursor.com/pricing",
-            "checked": "2026-11-26"
+            "as_shown": "要問い合わせ",
+            "detail": "利用上限の個別設定、専用インフラ、SSO・SCIM、データ所在地、ボリューム価格",
+            "source_url": "https://grok.com/pricing",
+            "checked": "2026-12-14"
           }
         ],
         "jpy_official": false,
-        "note": "Grok・X Premium と共通の「X Subscription」（X Subscription Corp. が販売）。表示は税抜き。Claude など他社モデルは Premium 以上で API 定価の別料金（上限設定可）"
+        "note": "Grok Chat・Grok Build・Grok Bot と X の特典を1つの契約にまとめた料金。表示は税抜き。Premium・Super・Ultra の欄に「Grok Build の他社モデルは別料金」と記載。Teams の料金は現行の料金ページで読めず、旧 Cursor の料金ページの表示のまま（cursor.com/pricing は grok.com/pricing に転送）"
       },
       "japanese": {
         "ui": "unknown",
         "output": "unknown",
-        "note": "料金ページには日本語版がある。日本語のドキュメント（/ja/docs）は英語版に転送され、エディタ画面と応答の対応言語の記載は見つからず",
-        "source_url": "https://cursor.com/docs",
-        "checked": "2026-11-26"
+        "note": "日本語の料金ページ（cursor.com/ja/pricing）とドキュメントは英語の grok.com・docs.grok.com に転送され、画面と応答の対応言語の記載は見つからず",
+        "source_url": "https://docs.grok.com/build",
+        "checked": "2026-12-14"
       },
       "commercial_use": {
         "value": "yes",
-        "note": "利用規約5.3で、提案（Suggestions）の権利を利用者に譲渡",
+        "note": "利用規約5.3で、提案（Suggestions）の権利を利用者に譲渡（Anysphere の規約、2026年9月3日更新）",
         "source_url": "https://cursor.com/terms-of-service",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "data_policy": {
         "training_default": "opt_out_available",
-        "note": "プライバシーモードをオフにしているとコードやプロンプトが学習に使われることがある。設定でオンにすれば学習に使われない。Teams は既定でオン",
+        "note": "プライバシーモードをオフにしているとコードやプロンプトが学習に使われることがある。オンにすれば学習に使われない。Teams は既定でオン（Grok Build のヘルプ）",
         "source_url": "https://cursor.com/data-use",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "availability_japan": {
-        "value": "yes",
-        "note": "料金ページに日本語版があり、各プランを申し込める（提供国一覧は見つからず）",
-        "source_url": "https://cursor.com/ja/pricing",
-        "checked": "2026-11-26"
+        "value": "unknown",
+        "note": "提供国の一覧は見つからず。モデル提供元ごとの地域制限があり、地域で使えないモデルは表示されない（Grok Build のヘルプ）",
+        "source_url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/regions",
+        "checked": "2026-12-14"
       },
-      "checked": "2026-11-26",
-      "retired_note": ""
+      "checked": "2026-12-14",
+      "retired_note": "",
+      "latest": {
+        "name": "Cursor が Grok Build のデスクトップアプリに改称",
+        "released": "2026-11-30",
+        "source_url": "https://grok.com/news/cursor-is-now-grok-build",
+        "checked": "2026-12-14"
+      }
     },
     {
       "id": "antigravity",
@@ -722,7 +744,7 @@
         "name": "Gemini 4 Neon（有料の Google AI Pro・Ultra）",
         "released": "2026-11-18",
         "source_url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "access": [
         "desktop",
@@ -742,9 +764,9 @@
       "pricing": {
         "free": {
           "available": true,
-          "detail": "週ごとに回復する基本のエージェント枠で、既定モデルは Gemini 4 Hydrogen。Gemini 3.8 Flash・Claude Sonnet・Opus 4.6・GPT-OSS-120b も表示されているが、2026年11月30日に削除予定",
+          "detail": "週ごとに回復する基本のエージェント枠で、選べるモデルは Gemini 4 Hydrogen（モデル一覧）",
           "source_url": "https://antigravity.google/docs/models",
-          "checked": "2026-11-26"
+          "checked": "2026-12-14"
         },
         "plans": [
           {
@@ -752,9 +774,9 @@
             "currency": "JPY",
             "per": "month",
             "as_shown": "Google AI Pro プランに含まれる",
-            "detail": "5時間ごとに回復するエージェント枠と高い週上限、AI クレジットで超過分も使える。Gemini 4 Neon・Carbon（有料契約）、Claude Sonnet 5.5・Opus 5.5（試用中を除く）も選べる（モデル一覧）",
+            "detail": "5時間ごとに回復するエージェント枠と高い週上限、AI クレジットで超過分も使える。Gemini 4 Neon・Carbon、Orchestrator、Claude Sonnet 5.5・Opus 5.5（試用中を除く）も選べる（モデル一覧）",
             "source_url": "https://antigravity.google/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Google AI Ultra",
@@ -763,7 +785,7 @@
             "as_shown": "Google AI Ultra プランに含まれる",
             "detail": "最も多いエージェント枠と週上限。Gemini 4 Neon・Carbon、Orchestrator、Claude Sonnet 5.5・Opus 5.5 も選べる（料金ページ・モデル一覧）",
             "source_url": "https://antigravity.google/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Business（Google Cloud）",
@@ -773,38 +795,38 @@
             "as_shown": "Standard/Plus plans starting at $30 USD per seat per month",
             "detail": "対象の Gemini Enterprise 顧客向け。シート料$0の従量課金プランや API の従量課金もある。Standard は月$10・Plus は月$15分のシートクレジット。Google Cloud の規約、支出上限、管理機能",
             "source_url": "https://antigravity.google/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           }
         ],
         "jpy_official": false,
-        "note": "Google AI Pro は月2,900円、Ultra は月14,500円から（Google AI プランのページ。チャットAIガイド参照）。Gemini 4 Neon は2026年11月18日から有料の Google AI Pro・Ultra で使える（Antigravity ブログ）。Gemini 4 Argon と Gemini 3.8 Flash は2026年11月30日に削除予定（モデル一覧、2026年11月26日確認）。"
+        "note": "Google AI Pro は月2,900円、Ultra は月14,500円から（Google AI プランのページ。チャットAIガイド参照）。Gemini 4 Neon は2026年11月18日から有料の Google AI Pro・Ultra で使える（Antigravity ブログ）。無料版にあった Gemini 3.8 Flash・Claude 4.6 などは一覧から外れ、Gemini 4 Argon と Gemini 3.x は Enterprise のみ（モデル一覧、2026年12月14日確認）。"
       },
       "japanese": {
         "ui": "unknown",
         "output": "unknown",
         "note": "対応言語の記載は見つからず",
         "source_url": "https://antigravity.google/docs/faq/",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "commercial_use": {
         "value": "yes",
         "note": "個人向けは Google 利用規約などに基づく追加規約で提供。他社モデルを選んだ場合はそのモデルの規約が適用",
         "source_url": "https://antigravity.google/terms",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "操作データ（Interactions）は Google の製品と機械学習技術の改善に使われ、社員や委託先が見ることがある。設定で変更でき、削除も依頼できる",
         "source_url": "https://antigravity.google/terms",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "availability_japan": {
         "value": "yes",
         "note": "FAQ の提供国・地域一覧に日本（個人の Google アカウント）",
         "source_url": "https://antigravity.google/docs/faq/",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
-      "checked": "2026-11-26",
+      "checked": "2026-12-14",
       "retired_note": ""
     },
     {
@@ -837,7 +859,7 @@
           "available": true,
           "detail": "毎日5ビルドクレジット（月30まで）と月20 Cloud クレジット。アプリ内の AI 機能を試せる4クレジット",
           "source_url": "https://lovable.dev/pricing",
-          "checked": "2026-11-26"
+          "checked": "2026-12-14"
         },
         "plans": [
           {
@@ -848,7 +870,7 @@
             "as_shown": "$25 / month",
             "detail": "月100クレジット、ユーザー数無制限、クレジット繰り越し",
             "source_url": "https://lovable.dev/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Business",
@@ -858,7 +880,7 @@
             "as_shown": "$50 / month",
             "detail": "月100クレジット、Pro の全機能",
             "source_url": "https://lovable.dev/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Enterprise",
@@ -867,7 +889,7 @@
             "as_shown": "Platform fee・Volume based pricing（要問い合わせ）",
             "detail": "プラットフォーム料と利用量に応じた料金。GitHub Enterprise 連携など",
             "source_url": "https://lovable.dev/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           }
         ],
         "jpy_official": false,
@@ -878,27 +900,27 @@
         "output": "unknown",
         "note": "対応言語の記載は見つからず",
         "source_url": "https://lovable.dev/pricing",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "commercial_use": {
         "value": "yes",
         "note": "利用規約で、作ったアプリと AI 出力の所有権は利用者（基盤モデル側の権利を除く）。自社事業での公開・運用も許諾",
         "source_url": "https://lovable.dev/terms",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "利用規約で、顧客データを AI モデルの開発・学習に使えるとする。申し出ればプランにかかわらず無料で以後の利用を止める",
         "source_url": "https://lovable.dev/terms",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "availability_japan": {
         "value": "unknown",
         "note": "提供地域の記載は見つからず",
         "source_url": "https://lovable.dev/terms",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
-      "checked": "2026-11-26",
+      "checked": "2026-12-14",
       "retired_note": ""
     },
     {
@@ -918,26 +940,6 @@
         "desktop"
       ],
       "editorial_take": "クラウドか手元で動き、PR を出すまで作業する自律型エージェント。windsurf.com も現在は Devin Desktop のページになっている。",
-      "checked": "2026-11-02",
-      "retired_note": ""
-    },
-    {
-      "id": "grok-build",
-      "name": "Grok Build",
-      "vendor": "SpaceXAI",
-      "url": "https://x.ai/build",
-      "status": "listed",
-      "rank": 11,
-      "segment": "agent",
-      "tags": [
-        "Grok"
-      ],
-      "model_slugs": [],
-      "access": [
-        "cli",
-        "web"
-      ],
-      "editorial_take": "SpaceXAI のコーディングエージェント。Terminal-Bench 4.1 では Grok 4.7 との組み合わせが22位（38.8%）。",
       "checked": "2026-11-02",
       "retired_note": ""
     },
@@ -964,7 +966,7 @@
           "available": true,
           "detail": "コーディングのセッションは制限付き",
           "source_url": "https://mistral.ai/pricing",
-          "checked": "2026-11-26"
+          "checked": "2026-12-14"
         },
         "plans": [
           {
@@ -975,13 +977,13 @@
             "as_shown": "$14.99 /mo（Excluding taxes）",
             "detail": "CLI・IDE・Web で終日コーディング",
             "source_url": "https://mistral.ai/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           }
         ],
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-11-26",
+      "checked": "2026-12-14",
       "retired_note": ""
     },
     {
@@ -1070,7 +1072,7 @@
             "as_shown": "$20（$18 / month, billed annually）",
             "detail": "上位モデル向けに月$20分、Free Mode のチャット最大30時間",
             "source_url": "https://replit.com/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           },
           {
             "name": "Pro",
@@ -1080,13 +1082,13 @@
             "as_shown": "$100（$90 / month, billed annually）",
             "detail": "月$100分のクレジット（上位モデル向け）",
             "source_url": "https://replit.com/pricing",
-            "checked": "2026-11-26"
+            "checked": "2026-12-14"
           }
         ],
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-11-26",
+      "checked": "2026-12-14",
       "retired_note": ""
     },
     {
@@ -1136,10 +1138,10 @@
       "rank": 19,
       "segment": "agent",
       "latest": {
-        "name": "DeepSeek Harness v0.2.3-alpha.2（プレリリース・公開プレビュー）",
-        "released": "2026-11-22",
+        "name": "DeepSeek Harness v0.3.0-rc.2（プレリリース・公開プレビュー）",
+        "released": "2026-12-14",
         "source_url": "https://github.com/deepseek-ai/deepseek-harness/releases",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "tags": [
         "DeepSeek",
@@ -1150,7 +1152,7 @@
           "available": true,
           "detail": "MIT ライセンスのオープンソース（全世界で公開プレビュー）",
           "source_url": "https://www.deepseek.com/en/harness/",
-          "checked": "2026-11-26"
+          "checked": "2026-12-14"
         },
         "plans": [],
         "jpy_official": false,
@@ -1161,15 +1163,15 @@
         "output": "unknown",
         "note": "画面は英語と中国語（公式ページ）。応答の対応言語の記載は見つからず",
         "source_url": "https://www.deepseek.com/en/harness/",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
       "availability_japan": {
         "value": "yes",
         "note": "全世界で公開プレビュー（公式ページ）",
         "source_url": "https://www.deepseek.com/en/harness/",
-        "checked": "2026-11-26"
+        "checked": "2026-12-14"
       },
-      "checked": "2026-11-26",
+      "checked": "2026-12-14",
       "retired_note": ""
     }
   ],
@@ -1212,8 +1214,8 @@
       "operator": "Terminal-Bench",
       "url": "https://www.tbench.ai/",
       "what": "ターミナル上で実際の開発・運用タスクを解けた割合（モデルとエージェントの組み合わせで計測）",
-      "snapshot": "1位 Copilot Fusion（max）＋GitHub Copilot 71.2%±2.9、2位 Opus 5.5（max）＋Claude Code・Fable 5.2（max）＋Claude Code 65.8%、4位 Gemini 4 Carbon（high）＋Antigravity CLI 64.5%、5位 Sonnet 5.5（max）＋Claude Code 63.9%、6位 GPT-6.2 Astra（max）＋Codex 62.1%、8位 Gemini 4 Neon（xhigh）＋Antigravity CLI 61.2%。Gemini 4 Argon＋Antigravity CLI は14位 55.5%、Grok 4.7（xhigh）＋Grok Build は22位 38.8%（2026-11-26確認。4.0 の表は掲載されていない）",
-      "checked": "2026-11-26"
+      "snapshot": "1位 Copilot Fusion（max）＋GitHub Copilot 71.2%±2.9、2位 GPT-6.3 Astra（max）＋Codex 68.2%±2.1、3位 Opus 5.5（max）＋Claude Code・Fable 5.2（max）＋Claude Code 65.8%、5位 Gemini 4 Carbon（high）＋Antigravity CLI 64.5%、6位 Sonnet 5.5（max）＋Claude Code 63.9%、7位 GPT-6.2 Astra（max）＋Codex 62.1%、9位 Gemini 4 Neon（xhigh）＋Antigravity CLI 61.2%。Grok 4.7（xhigh）＋Grok Build は37位 38.8%（2026-12-14確認）",
+      "checked": "2026-12-14"
     },
     {
       "id": "arena-code-webdev",
@@ -1221,8 +1223,8 @@
       "operator": "LMArena",
       "url": "https://arena.ai/leaderboard/code/webdev",
       "what": "Webアプリ作成など、フロントエンド開発の出来を利用者が一対比較で投票したスコア",
-      "snapshot": "1位 Claude Fable 5.2（xHigh）1822、2位 Claude Opus 5.5（Max）1820、3位 Claude Sonnet 5.5（xHigh）1773、4位 Gemini 4 Carbon（High）1769、5位 Gemini 4 Neon（xHigh）1765、6位 GPT-6 Astra（Max）1764、7位 GPT-6.2 Astra（Max）1761、8位 GPT-6.2 Sol（Max）1755（2026-11-23表示・2026-11-26確認）",
-      "checked": "2026-11-26"
+      "snapshot": "1位 GPT-6.3 Astra（Max）1951、2位 Claude Opus 5.5（Max）1818、3位 Claude Fable 5.2（xHigh）1817、4位 GPT-6.2 Astra（Max）1774、5位 Claude Sonnet 5.5（xHigh）1771、6位 GPT-6 Astra（Max）1765、7位 Gemini 4 Carbon（High）1759、8位 Gemini 4 Neon（xHigh）1757（2026-12-13表示・2026-12-14確認）",
+      "checked": "2026-12-14"
     },
     {
       "id": "anthropic-opus-5-5",
@@ -1240,7 +1242,7 @@
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "what": "開発元が公表した評価結果",
       "snapshot": "FrontierSWE v2 で Fable 5.2 69.9%（GPT-6 Astra 65.5%、Opus 5.5 62.3%、Gemini 4 Carbon 61.2%）、FrontierCode 2.0 で Fable 5.2 49.1%（Opus 5.5 45.5%、GPT-6 Astra 42.8%）。2026年11月9日発表（Anthropic の公表値。第三者の再計測ではない）",
-      "checked": "2026-11-26"
+      "checked": "2026-12-14"
     },
     {
       "id": "google-gemini-4-argon-eval",
@@ -1257,35 +1259,44 @@
       "operator": "Google",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
       "what": "開発元が公表した評価結果と提供範囲",
-      "snapshot": "2026年10月28日発表。WebDev Arena で4位（1768）、Artificial Analysis Intelligence Index（v5.0）で1位（59）と Google が記載。発表では一部のサイバー防御者に先行提供で、開発者向けは時期未定と記載（2026-11-26確認。Antigravity のモデル一覧では有料の Google AI Pro・Ultra で選べる）",
-      "checked": "2026-11-26"
+      "snapshot": "2026年10月28日発表。WebDev Arena で4位（1768）、Artificial Analysis Intelligence Index（v5.0）で1位（59）と Google が記載。発表では一部のサイバー防御者に先行提供で、開発者向けは時期未定と記載（2026-12-14確認。Antigravity のモデル一覧では有料の Google AI Pro・Ultra で選べる）",
+      "checked": "2026-12-14"
     },
     {
       "id": "github-copilot-fusion",
       "name": "GitHub Copilot Fusion updates（GitHub Changelog）",
       "operator": "GitHub",
-      "url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
+      "url": "https://blog.github.com/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
       "what": "開発元が公表した評価結果と提供範囲",
-      "snapshot": "Copilot Fusion Max が Terminal-Bench 4.1 で解決率71.2%、Opus 5.5・Fable 5.2 を5.4ポイント上回ると GitHub が記載。Fusion Max に Claude Sonnet 5.5、High に GPT-6.1 Terra を追加（2026-11-17・2026-11-26確認）",
-      "checked": "2026-11-26"
+      "snapshot": "Copilot Fusion Max が Terminal-Bench 4.1 で解決率71.2%、Opus 5.5・Fable 5.2 を5.4ポイント上回ると GitHub が記載。Fusion Max に Claude Sonnet 5.5、High に GPT-6.1 Terra、Standard に MAI-Code-2 を追加（2026-11-17・2026-12-14確認）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "openai-gpt-6-3-astra",
+      "name": "Introducing GPT-6.3 Astra（OpenAI 公式発表）",
+      "operator": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "what": "開発元が公表した評価結果",
+      "snapshot": "Terminal-Bench 4.1 で GPT-6.3 Astra 67.3%（Opus 5.5・Fable 5.2 65.8%、Gemini 4 Neon 61.2%）、FrontierCode-AA 2.0 で 48.4%（Fable 5.2 48.8%、Opus 5.5 46.9%）。ChatGPT と Codex の Plus・Pro・Business・Edu・Enterprise に順次提供。2026年12月11日公開（OpenAI の公表値。第三者の再計測ではない）",
+      "checked": "2026-12-14"
     }
   ],
   "faq": [
     {
       "q": "エージェント型とIDE型はどう違いますか？",
-      "a": "エージェント型（Claude Code・Codex など）は、指示を受けてコードを書き、テストし、プルリクエストまで自律的に進めます。IDE型（Cursor・GitHub Copilot・Google Antigravity）はエディタの中で補完やチャットを使い、エージェント機能も組み込まれています。Lovable のようなブラウザ完結型は、環境構築なしでアプリを作って公開できます。"
+      "a": "エージェント型（Claude Code・Codex など）は、指示を受けてコードを書き、テストし、プルリクエストまで自律的に進めます。IDE型（Grok Build（旧 Cursor）・GitHub Copilot・Google Antigravity）はエディタの中で補完やチャットを使い、エージェント機能も組み込まれています。Lovable のようなブラウザ完結型は、環境構築なしでアプリを作って公開できます。"
     },
     {
       "q": "書いたコードはAIの学習に使われますか？",
-      "a": "製品とプランで違います。GitHub Copilot の Free・Pro・Pro+ は2026年4月24日から、オプトアウトしない限り学習に使われます（Business・Enterprise は対象外）。Cursor はプライバシーモードをオンにすれば学習に使われません（Teams は既定でオン）。Claude Code は Pro・Max なら設定でオフにでき、Team・Enterprise は学習に使いません。"
+      "a": "製品とプランで違います。GitHub Copilot の Free・Pro・Pro+ は2026年4月24日から、オプトアウトしない限り学習に使われます（Business・Enterprise は対象外）。Grok Build（旧 Cursor）はプライバシーモードをオンにすれば学習に使われません（Teams は既定でオン）。Claude Code は Pro・Max なら設定でオフにでき、Team・Enterprise は学習に使いません。"
     },
     {
       "q": "無料で使えるコーディングAIは？",
-      "a": "Google Antigravity（Gemini 4 Hydrogen を週ごとの基本枠内で利用）、GitHub Copilot Free（月2,000回の補完、チャットとエージェントは制限付き）、Cursor の Free（エージェントとチャットは回数制限付き）、Codex の無料版（GPT-6 Luna、順次提供）、Lovable の無料版があります。Claude Code は有料プランのみです。"
+      "a": "Google Antigravity（Gemini 4 Hydrogen を週ごとの基本枠内で利用）、GitHub Copilot Free（月2,000回の補完、チャットとエージェントは制限付き）、Grok Build（旧 Cursor）の Free（チャットとエージェントは回数制限付き）、Codex の無料版（GPT-6 Luna、順次提供）、Lovable の無料版があります。Claude Code は有料プランのみです。"
     },
     {
       "q": "Claude Code と Codex はどちらが性能が高いですか？",
-      "a": "第三者の Terminal-Bench 4.1 では Opus 5.5・Fable 5.2＋Claude Code が65.8%、GPT-6.2 Astra＋Codex が62.1%です。Code Arena の WebDev 部門では Claude Fable 5.2 が1位、Opus 5.5 が2位、GPT-6.2 Astra が7位です（2026年11月26日時点）。順位は短期間で入れ替わるので、自分のリポジトリで両方を試すのが確実です。"
+      "a": "第三者の Terminal-Bench 4.1 では GPT-6.3 Astra＋Codex が68.2%で2位、Opus 5.5・Fable 5.2＋Claude Code が65.8%で3位です。Code Arena の WebDev 部門では GPT-6.3 Astra が1位、Claude Opus 5.5 が2位、Fable 5.2 が3位です（2026年12月14日時点）。順位は短期間で入れ替わるので、自分のリポジトリで両方を試すのが確実です。"
     },
     {
       "q": "Gemini CLI はもう使えませんか？",
@@ -1429,6 +1440,31 @@
     {
       "date": "2026-11-26",
       "text": "GitHub Copilot に Copilot Fusion（全プラン）を追記。Lovable Enterprise の料金表記、DeepSeek Harness の最新版（v0.2.3-alpha.2）を更新",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Cursor が2026年11月30日に Grok Build へ名前を変えたため、Cursor の行を「Grok Build（旧 Cursor）」に改め、料金を Grok の料金ページ（Plus 月$8〜Ultra 月$200）に合わせて更新。旧 Grok Build の行はこの行にまとめた。日本語の料金ページが英語の料金ページに転送されるため、日本での提供は「記載なし」に変更",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Codex の最新モデルを GPT-6.3 Astra（Plus 以上）に更新。Terminal-Bench 4.1 で GPT-6.3 Astra＋Codex が2位（68.2%）、Code Arena の WebDev 部門で1位になったことを「最高品質で選ぶなら」の根拠に反映（1位の GitHub Copilot は変わらず）",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "GitHub Copilot の Copilot Fusion は Free・Pro が Standard のみ、Pro+・Max で High・Max も使えることを追記",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Claude Pro の Fable の利用が利用クレジット払いになったこと、Team の API クレジット（月$500分まで）を反映",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Google Antigravity の無料版で選べるモデルを Gemini 4 Hydrogen に更新（Gemini 3.8 Flash・Claude 4.6 などは一覧から削除）。DeepSeek Harness の最新版（v0.3.0-rc.2）を更新",
       "by": "reviewer"
     }
   ],
