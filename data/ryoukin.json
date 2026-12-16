@@ -60,7 +60,7 @@
   {"as_shown": "$60 per month（Yearly: $48/month, $576 billed annually）", "m": 60, "ym": 48, "y": 576},
   {"as_shown": "$125 per month（Yearly: $99/month, $1,188 billed annually）", "m": 125, "ym": 99, "y": 1188},
   {"as_shown": "$30 per user per month（Yearly: $24/user/month, $288 per user）", "m": 30, "ym": 24, "y": 288, "kind": "seat", "evidence": ["per user"]},
-  {"as_shown": "$20 / mo. or $200/yr billed annually", "m": 20, "y": 200},
+  {"as_shown": "$20/month（yearly: $16.67/month、$200 billed annually）", "m": 20, "ym": 16.67, "y": 200},
   {"as_shown": "$500 / mo.", "kind": "team", "who": "チームで共有するクレジット", "evidence": ["チームで共有するクレジット"]},
   {"as_shown": "¥11,800 /年間、1人あたり", "y": 11800},
   {"as_shown": "¥18,800 /年間、1人あたり", "y": 18800, "kind": "seat", "evidence": ["1人あたり"]},
