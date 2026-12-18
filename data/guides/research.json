@@ -3,8 +3,8 @@
   "status": "published",
   "priority": 1,
   "created": "2026-09-30",
-  "updated": "2026-11-30",
-  "last_reviewed": "2026-11-30",
+  "updated": "2026-12-18",
+  "last_reviewed": "2026-12-18",
   "title": "調べもの・リサーチに強いAIのおすすめ：検索AIと情報の正確さの比較",
   "short_name": "調べもの",
   "seo": {
@@ -50,7 +50,7 @@
       "runner_up": [
         "claude"
       ],
-      "answer": "検索を使った事実性の評価 FACTS Search で GPT-6 Astra が89.9%で首位、Claude Opus 5.5 は86.5%で3位です（2026年10月1日確認）。GPT-6 Astra は ChatGPT の Plus 以上で使えます。知識問題の評価 AA-Omniscience では Claude Fable 5.2（Max）が67で首位です（2026年11月30日確認）。いずれもモデル単位の評価で、各製品の検索機能そのものを比べたものではありません。",
+      "answer": "検索を使った事実性の評価 FACTS Search で GPT-6 Astra が89.9%で首位、Claude Opus 5.5 は86.5%で3位です（2026年10月1日確認）。ChatGPT の Plus 以上では、2026年12月11日に公開された後継の GPT-6.3 Astra も使えます。知識問題の評価 AA-Omniscience では Claude Fable 5.2（Max）が67で首位です（2026年11月30日確認）。いずれもモデル単位の評価で、各製品の検索機能そのものを比べたものではありません。",
       "evidence": [
         {
           "kind": "third_party",
@@ -70,15 +70,15 @@
           "kind": "third_party",
           "name": "AA-Omniscience（Artificial Analysis）",
           "url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "date": "2026-11-30",
-          "note": "v1.1 の指数は Claude Fable 5.2（Max）67が1位、正答率も同モデルが79%で最高。GPT-6 Astra の数値はページで読めず（2026-11-30時点）"
+          "date": "2026-12-18",
+          "note": "v1.1 の指数は Claude Fable 5.2（Max）67が1位、正答率も同モデルが79%で最高。GPT-6.x の数値はページで読めず（2026-12-18時点）"
         },
         {
           "kind": "official",
           "name": "ChatGPT 料金ページ",
           "url": "https://chatgpt.com/ja-JP/pricing/",
-          "date": "2026-11-30",
-          "note": "GPT-6 Astra・GPT-6.1 Sol は Plus で「上限あり」、Pro で「拡張」。無料版・Go では使えない"
+          "date": "2026-12-18",
+          "note": "Plus は「GPT-6.3 を含む高度な推論モデル」（$20/月）"
         }
       ]
     },
@@ -96,28 +96,28 @@
           "kind": "official",
           "name": "Claude 料金ページ",
           "url": "https://claude.com/pricing",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "Pro は年払いで $17/月（$200前払い）、月払い $20。Research は Pro 以上"
         },
         {
           "kind": "official",
           "name": "What is ChatGPT Plus?（OpenAI ヘルプ）",
           "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "Price: $20/month (billed monthly)"
         },
         {
           "kind": "official",
           "name": "Google AI プラン",
           "url": "https://gemini.google/jp/subscriptions/?hl=ja",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "Google AI Pro ￥2,900 JPY / 月"
         },
         {
           "kind": "official",
           "name": "Gemini アプリの Deep Research（ヘルプ）",
           "url": "https://support.google.com/gemini/answer/15719111?hl=en",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "Google AI Pro と Ultra はレポートの作成上限が高く、Pro モデルでレポートを作れる"
         },
         {
@@ -137,55 +137,55 @@
         "perplexity",
         "chatgpt"
       ],
-      "answer": "Gemini の無料版は Deep Research と、資料を読み込ませる Gemini Notebook を使えます（無料版は既定の Auto が Gemini 4 Hydrogen か軽量モデルを選ぶ）。Perplexity の無料版はすべての回答に引用が付き（Deep Research は月1回）、ChatGPT の無料版も検索と Deep Research（上限あり）を使えます。",
+      "answer": "Gemini の無料版は Deep Research と、資料を読み込ませる Gemini Notebook を使えます（無料版は既定の Auto が Gemini 4 Hydrogen か軽量モデルを選ぶ）。Perplexity の無料版はすべての回答に引用が付き（Deep Research は月1回）、ChatGPT の無料版も Deep Research（利用制限あり）を使えます。",
       "evidence": [
         {
           "kind": "official",
           "name": "Google AI プラン",
           "url": "https://gemini.google/jp/subscriptions/?hl=ja",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "無料：Deep Research を利用可、Auto でモデルを自動選択"
         },
         {
           "kind": "official",
           "name": "About Gemini models（Gemini ヘルプ）",
           "url": "https://support.google.com/gemini/answer/18648722?hl=en",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "プランなしは Auto（Gemini 4 Hydrogen か高速な軽量モデルを選ぶ）"
         },
         {
           "kind": "official",
           "name": "Gemini アプリの Deep Research（ヘルプ）",
           "url": "https://support.google.com/gemini/answer/15719111?hl=en",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "1日のリサーチ件数と同時実行数に上限がある"
         },
         {
           "kind": "official",
           "name": "Perplexity 料金ページ",
           "url": "https://www.perplexity.ai/hub/pricing",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "Free $0/month：Citations in every answer"
         },
         {
           "kind": "official",
           "name": "ChatGPT 料金ページ",
           "url": "https://chatgpt.com/ja-JP/pricing/",
-          "date": "2026-11-30",
-          "note": "無料版：検索「はい」、Deep Research「上限あり」"
+          "date": "2026-12-18",
+          "note": "無料版：「deep research（利用制限あり）」"
         },
         {
           "kind": "official",
           "name": "Which Perplexity Subscription Plan is right for you?（Perplexity ヘルプ）",
           "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "Research Queries：Free は月1回"
         },
         {
           "kind": "official",
           "name": "Learn about Gemini Notebook's plans（ヘルプ）",
           "url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "AI プランなし（無料）でノートブックあたり50ソース、ノートブック100冊"
         }
       ]
@@ -197,35 +197,35 @@
       "runner_up": [
         "google-ai-mode"
       ],
-      "answer": "Gemini は料金が円建てで対応言語に日本語があり、Deep Research は既定で Google 検索を調べ先に使います。Google 検索の AI モードも日本語と日本に対応しています（最上位の Gemini 4 Carbon を使うには AI Ultra）。日本語での調べものの正確さを比べた公開評価は見つかっていません。",
+      "answer": "Gemini は料金が円建てで対応言語に日本語があり、Deep Research は既定で Google 検索を調べ先に使います。Google 検索の AI モードも日本語と日本に対応しています（最上位の Gemini 4 Carbon を使うには Google AI Pro 以上）。日本語での調べものの正確さを比べた公開評価は見つかっていません。",
       "evidence": [
         {
           "kind": "official",
           "name": "Google AI プラン",
           "url": "https://gemini.google/jp/subscriptions/?hl=ja",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "円建て表示（Google AI Pro ￥2,900 JPY / 月）"
         },
         {
           "kind": "official",
           "name": "Gemini の対応言語と国（ヘルプ）",
           "url": "https://support.google.com/gemini/answer/13575153?hl=en",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "対応言語に Japanese、対応国に Japan"
         },
         {
           "kind": "official",
           "name": "Gemini アプリの Deep Research（ヘルプ）",
           "url": "https://support.google.com/gemini/answer/15719111?hl=en",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "既定で Google Search を情報源に含む"
         },
         {
           "kind": "official",
           "name": "AI モード（Google 検索ヘルプ）",
           "url": "https://support.google.com/websearch/answer/16011537?hl=en",
-          "date": "2026-11-30",
-          "note": "提供国に Japan、対応言語に Japanese。Gemini 4 Carbon は Google AI Ultra（18歳以上）で、提供国に Japan"
+          "date": "2026-12-18",
+          "note": "提供国に Japan、対応言語に Japanese。Gemini 4 Neon・Carbon は Google AI Pro・Ultra（18歳以上）"
         }
       ]
     },
@@ -243,28 +243,28 @@
           "kind": "official",
           "name": "Enterprise Pricing and Billing FAQ（Perplexity ヘルプ）",
           "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "Enterprise Pro：Each seat is $40 per month or $400 per year"
         },
         {
           "kind": "official",
           "name": "Data Collection at Perplexity（ヘルプ）",
           "url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "Enterprise のデータは学習に使わない。アップロードファイルの保持は7日間"
         },
         {
           "kind": "official",
           "name": "What is Enterprise Pro?（Perplexity ヘルプ）",
           "url": "https://www.perplexity.ai/help-center/en/articles/10352973-what-is-enterprise-pro",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "SOC 2 Type II 認証、SSO。組織のデータは学習に使わない。日本で検討する場合はパートナーのソフトバンクへ"
         },
         {
           "kind": "official",
           "name": "ChatGPT Business Pricing",
           "url": "https://openai.com/business/chatgpt-pricing/",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "標準シート $20/month（年払い）・$25（月払い）。No training on your business data by default"
         }
       ]
@@ -280,14 +280,14 @@
           "kind": "official",
           "name": "Learn about Gemini Notebook's plans（ヘルプ）",
           "url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "AI プランなし（無料）はノートブックあたり50ソース、Pro は300ソース"
         },
         {
           "kind": "official",
           "name": "Learn about Gemini Notebook（ヘルプ）",
           "url": "https://support.google.com/gemininotebook/answer/16164461?hl=en&co=GENIE.Platform%3DDesktop",
-          "date": "2026-11-30",
+          "date": "2026-12-18",
           "note": "ソースに基づく回答と明確なインライン引用。フィードバックを送らない限り学習に使わない"
         },
         {
@@ -322,10 +322,10 @@
         "gpt-6-2-sol"
       ],
       "latest": {
-        "name": "GPT-6.2 Astra・GPT-6.2 Sol",
-        "released": "2026-11-17",
+        "name": "GPT-6.3 Astra",
+        "released": "2026-12-11",
         "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "access": [
         "web",
@@ -345,9 +345,9 @@
       "pricing": {
         "free": {
           "available": true,
-          "detail": "検索は利用可。Deep Research は上限あり",
+          "detail": "GPT-6 とのテキストチャットは無制限（不正利用防止の制限あり）。Deep Research は利用制限あり",
           "source_url": "https://chatgpt.com/ja-JP/pricing/",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [
           {
@@ -356,9 +356,9 @@
             "currency": "USD",
             "per": "month",
             "as_shown": "$20/month (billed monthly)",
-            "detail": "Deep Research、GPT-6 Astra・GPT-6.1 Sol（上限あり）",
+            "detail": "Deep Research（利用枠拡大）、GPT-6.3 を含む高度な推論モデル",
             "source_url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Pro",
@@ -366,9 +366,9 @@
             "currency": "USD",
             "per": "month",
             "as_shown": "Pro 100 $100 / Pro 200 $200 / Pro 500 $500（Monthly price, USD）",
-            "detail": "3段階の利用枠。GPT-6 Astra を拡張枠で利用",
+            "detail": "3段階の利用枠。既定のスライダーは GPT-6.2 Sol と GPT-6.3 Astra",
             "source_url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Business（標準シート）",
@@ -378,38 +378,38 @@
             "as_shown": "$20/month if billed annually. $25/month if billed monthly.",
             "detail": "Deep Research と Deep Research 用アプリを利用可。既定で学習に使わない",
             "source_url": "https://openai.com/business/chatgpt-pricing/",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": false,
-        "note": "料金ページの円表示は今回の確認で取得できなかったため、OpenAI ヘルプと法人向け料金ページの米ドル表記を載せた。2026年11月17日に GPT-6.2 Astra・Sol を Plus・Pro の Work と Codex に、11月23日から Plus・Pro・Business の Chat タブに GPT-6.2 を順次提供（リリースノート。無料版は対象外）。"
+        "note": "料金ページ（日本語版）も米ドル表示。Plus は OpenAI ヘルプ、Business は法人向け料金ページの表記を載せた。2026年12月11日に GPT-6.3 Astra を Plus・Pro・Business・Enterprise・Edu に順次提供、12月14日から Chat と Work のタブを統合し ChatGPT と Codex の利用枠を共通化（リリースノート）。"
       },
       "japanese": {
         "ui": "yes",
         "output": "yes",
         "note": "ヘルプの対応言語一覧に日本語",
         "source_url": "https://help.openai.com/en/articles/8357869-how-to-change-your-language-setting-in-chatgpt",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "commercial_use": {
         "value": "yes",
         "note": "利用規約で出力の権利は利用者に帰属（OpenAI が権利を譲渡）。出力を人が作ったと偽ること、競合モデルの開発に使うことは禁止",
         "source_url": "https://openai.com/policies/terms-of-use/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "個人プラン（Free・Plus・Pro）は既定で学習に使う設定。「すべての人のためにモデルを改善する」をオフにすると学習に使われない。オフでも 👍👎 のフィードバックを送ると、その会話は学習の対象になりうる",
         "source_url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "availability_japan": {
         "value": "yes",
         "note": "公式の提供国一覧に日本",
         "source_url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -427,7 +427,7 @@
       "latest": {
         "name": "Deep Research in Computer",
         "source_url": "https://www.perplexity.ai/hub/blog/deep-research-now-in-computer",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "access": [
         "web",
@@ -449,7 +449,7 @@
           "available": true,
           "detail": "検索のみ。すべての回答に引用。基本的なAIモデル。Deep Research は月1回まで（ヘルプ）",
           "source_url": "https://www.perplexity.ai/hub/pricing",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [
           {
@@ -460,7 +460,7 @@
             "as_shown": "$17/month（when billed annually）",
             "detail": "Deep research、トップAIモデルの選択、Computer の利用枠拡大と4,000ボーナスクレジット",
             "source_url": "https://www.perplexity.ai/hub/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Max",
@@ -470,7 +470,7 @@
             "as_shown": "$167/month（when billed annually）",
             "detail": "専門家レベルのリサーチ、最先端モデル、月10,000クレジットと35,000ボーナスクレジット",
             "source_url": "https://www.perplexity.ai/hub/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Enterprise Pro",
@@ -480,7 +480,7 @@
             "as_shown": "Each seat is $40 per month or $400 per year",
             "detail": "学習に使わない、SSO、SOC 2 Type II。Deep Research 月50回",
             "source_url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Enterprise Max",
@@ -490,7 +490,7 @@
             "as_shown": "Each seat is $325 per month or $3,250 per year",
             "detail": "最上位モデルと最も高い利用上限。Deep Research 月500回",
             "source_url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": false,
@@ -501,27 +501,27 @@
         "output": "unknown",
         "note": "アカウント設定で表示言語と回答言語を選べる。料金ページに日本語版あり。対応言語の一覧は見つからず",
         "source_url": "https://www.perplexity.ai/help-center/en/articles/10352990-account-settings",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "commercial_use": {
         "value": "conditional",
         "note": "現行の利用規約（2026年1月23日版）は「個人的・非商用の利用に限る」（5.1）、出力を公開するときは Perplexity を明示する必要がある（1.1.2）。2027年1月1日発効の新規約ではこの2つの文言がなくなり、出力の出所やAIが生成したことを偽ることを禁止（1.2(b)）。法人向けは Enterprise",
         "source_url": "https://www.perplexity.ai/hub/legal/terms-of-service-prior-2026-01-23",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "Free・Pro・Max は「AI Data Retention」が既定でオン。設定でオフにできる（それ以降のデータが対象）。Enterprise のデータは学習に使わない",
         "source_url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "availability_japan": {
         "value": "yes",
         "note": "日本で Enterprise Pro を導入する場合はパートナーのソフトバンクが窓口（ヘルプ）",
         "source_url": "https://www.perplexity.ai/help-center/en/articles/10352973-what-is-enterprise-pro",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -542,7 +542,7 @@
         "name": "Gemini 4 Neon",
         "released": "2026-11-18",
         "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "access": [
         "web",
@@ -563,7 +563,7 @@
           "available": true,
           "detail": "既定の「Auto」が質問ごとに Gemini 4 Hydrogen か高速な軽量モデルを選ぶ（ヘルプ）。Deep Research も無料で使える（1日の上限あり）",
           "source_url": "https://support.google.com/gemini/answer/18648722?hl=en",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [
           {
@@ -574,7 +574,7 @@
             "as_shown": "￥725 JPY / 月",
             "detail": "Gemini 4 Hydrogen を利用可（Neon・Carbon は不可）。400GB のストレージ",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Google AI Pro",
@@ -582,9 +582,9 @@
             "currency": "JPY",
             "per": "month",
             "as_shown": "￥2,900 JPY / 月",
-            "detail": "Gemini 4 Neon・Gemini 4 Hydrogen。Gemini Notebook の利用上限5倍、5TB のストレージ",
+            "detail": "Gemini 4 Neon・Gemini 4 Hydrogen（Google 検索では Gemini 4 Carbon も）。Gemini Notebook の利用上限5倍、5TB のストレージ",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Google AI Ultra",
@@ -594,7 +594,7 @@
             "as_shown": "￥14,500 JPY/月（AI Pro の 5 倍）／￥32,000 JPY /月（AI Pro の 20 倍）",
             "detail": "最上位の Gemini 4 Carbon、Gemini 4 Neon への最上位アクセス。20TB からのストレージ",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": true,
@@ -605,27 +605,27 @@
         "output": "yes",
         "note": "Gemini ウェブアプリの対応言語一覧に日本語",
         "source_url": "https://support.google.com/gemini/answer/13575153?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "commercial_use": {
         "value": "yes",
         "note": "Google 利用規約で、生成されたオリジナルのコンテンツの所有権を Google は主張しない。出力を機械学習モデルの開発に使うことは禁止",
         "source_url": "https://policies.google.com/terms?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "チャットの履歴はサービスの開発・改善に使われ、人が確認することがある。履歴の設定をオフにすると、フィードバックを送らない限り今後の会話は生成AIモデルの学習に使われない（約2か月は保存）",
         "source_url": "https://support.google.com/gemini/answer/13594961?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "availability_japan": {
         "value": "yes",
         "note": "Gemini ウェブアプリの対応国一覧に日本",
         "source_url": "https://support.google.com/gemini/answer/13575153?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -648,7 +648,7 @@
         "name": "Claude Fable 5.2",
         "released": "2026-11-09",
         "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "access": [
         "web",
@@ -669,7 +669,7 @@
           "available": true,
           "detail": "Web 検索は利用可。Research は使えない。モデルは Sonnet と Haiku",
           "source_url": "https://claude.com/pricing",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [
           {
@@ -680,7 +680,7 @@
             "as_shown": "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.",
             "detail": "Research、Opus・Sonnet・Haiku。Fable は利用クレジットで使える",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Max",
@@ -690,7 +690,7 @@
             "as_shown": "$100 Per month",
             "detail": "Pro の5倍の利用量、月$100分の API クレジット。Fable は週の利用上限の半分まで。月払いのみ",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Ultra",
@@ -700,7 +700,7 @@
             "as_shown": "$200 Per month",
             "detail": "週の利用量は Pro の10倍、5時間ごとの上限なし（認証済みアカウント）、月$200分の API クレジット。Fable は週の利用上限の半分まで。月払いのみ",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Team（標準シート）",
@@ -708,9 +708,9 @@
             "currency": "USD",
             "per": "seat_month",
             "as_shown": "$20 Per seat / month if billed annually. $25 if billed monthly.",
-            "detail": "2〜150人。既定で学習に使わない。社内データの横断検索（Enterprise search）",
+            "detail": "2〜150人。既定で学習に使わない。社内データの横断検索（Enterprise search）。月最大$500分の API クレジットを組織で共有",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": false,
@@ -721,27 +721,27 @@
         "output": "yes",
         "note": "ヘルプの対応言語に日本語",
         "source_url": "https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "commercial_use": {
         "value": "yes",
         "note": "消費者向け規約で出力の権利を利用者に譲渡（4条）。出力は不正確な場合があり、独自に確認するよう求めている",
         "source_url": "https://www.anthropic.com/legal/consumer-terms",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "Free・Pro・Max は学習利用を設定でオフにできる（Opt-out）。Team・Enterprise は既定で学習に使わない",
         "source_url": "https://claude.com/pricing",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "availability_japan": {
         "value": "yes",
         "note": "公式の提供国・地域一覧に日本",
         "source_url": "https://www.anthropic.com/supported-countries",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -776,7 +776,7 @@
           "available": true,
           "detail": "ノートブックあたり最大50ソース、ノートブックは100冊まで（Gemini Notebook Standard）",
           "source_url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [
           {
@@ -785,7 +785,7 @@
             "as_shown": "Google AI Plus に含まれる",
             "detail": "ノートブックあたり最大100ソース、ノートブックは200冊まで",
             "source_url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Gemini Notebook in Pro",
@@ -793,7 +793,7 @@
             "as_shown": "Google AI Pro に含まれる",
             "detail": "ノートブックあたり最大300ソース、ノートブックは500冊まで",
             "source_url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           },
           {
             "name": "Gemini Notebook in Ultra",
@@ -801,7 +801,7 @@
             "as_shown": "Google AI Ultra に含まれる",
             "detail": "ノートブックあたり最大500ソース（20TBプラン）・600ソース（30TBプラン）、ノートブックは500冊まで",
             "source_url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": false,
@@ -812,27 +812,27 @@
         "output": "yes",
         "note": "対応言語（80以上）に日本語。出力言語は設定で選べる",
         "source_url": "https://support.google.com/gemininotebook/answer/16261963?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "commercial_use": {
         "value": "yes",
         "note": "Google 利用規約で、生成されたオリジナルのコンテンツの所有権を Google は主張しない",
         "source_url": "https://policies.google.com/terms?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "個人ユーザーのデータも、フィードバックを送らない限り学習に使わない。Workspace ユーザーは人による確認もない",
         "source_url": "https://support.google.com/gemininotebook/answer/16164461?hl=en&co=GENIE.Platform%3DDesktop",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "availability_japan": {
         "value": "yes",
         "note": "ブラウザ版の対応国・地域に日本",
         "source_url": "https://support.google.com/gemininotebook/answer/16164461?hl=en&co=GENIE.Platform%3DDesktop",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -865,9 +865,9 @@
       "pricing": {
         "free": {
           "available": true,
-          "detail": "Google 検索から使え、多くの質問は Gemini 4 Hydrogen が答える。最上位の Gemini 4 Carbon は Google AI Ultra（18歳以上）が対象で、1日の利用上限がある",
+          "detail": "Google 検索から使え、多くの質問は Gemini 4 Hydrogen が答える。難しい質問向けの Gemini 4 Neon・Carbon は Google AI Pro・Ultra（18歳以上）が対象で、1日の利用上限がある場合がある",
           "source_url": "https://support.google.com/websearch/answer/16011537?hl=en",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [],
         "jpy_official": false,
@@ -876,23 +876,23 @@
       "japanese": {
         "ui": "yes",
         "output": "yes",
-        "note": "AI モードの対応言語に日本語。Gemini 4 Carbon の提供国にも日本",
+        "note": "AI モードの対応言語に日本語",
         "source_url": "https://support.google.com/websearch/answer/16011537?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "data_policy": {
-        "training_default": "unknown",
-        "note": "検索と AI 機能でのやりとりを生成AIの改善に使うとヘルプに記載。学習利用を拒否する設定の記載は見つからず",
+        "training_default": "opt_out_available",
+        "note": "検索サービスの履歴を人による確認を交えて生成AIモデルの学習に使う。マイアクティビティで「Search Services History」のモデル学習の設定をオフにすると、それ以降の履歴は学習に使われない",
         "source_url": "https://support.google.com/websearch/answer/16011537?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "availability_japan": {
         "value": "yes",
         "note": "AI モードの提供国に日本",
         "source_url": "https://support.google.com/websearch/answer/16011537?hl=en",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -917,7 +917,7 @@
           "available": true,
           "detail": "Free $0：利用量は限定（Limited）",
           "source_url": "https://docs.x.ai/x-subscription/pricing",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [
           {
@@ -928,13 +928,13 @@
             "as_shown": "$8/mo（$80/yr）",
             "detail": "X Subscription の最安プラン。上位に Premium $30/mo・Super $100/mo・Ultra $200/mo（利用量はそれぞれ Plus の4倍・15倍・50倍）",
             "source_url": "https://docs.x.ai/x-subscription/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": false,
         "note": "Grok の有料機能は X・Cursor と共通の X Subscription に一本化された。"
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -965,13 +965,13 @@
             "as_shown": "¥3,200 /月（¥32,000 /年）",
             "detail": "高度なリサーチや分析などをユーザーに代わって行うエージェント型 AI 機能",
             "source_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": true,
         "note": ""
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -1037,7 +1037,7 @@
           "available": true,
           "detail": "論文検索と要約は無制限。Research Agent・Research Reports は上限あり",
           "source_url": "https://elicit.com/pricing",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [
           {
@@ -1048,13 +1048,13 @@
             "as_shown": "$49 Per user/month, billed as $588 annually",
             "detail": "系統的レビューで5,000本をスクリーニング、API",
             "source_url": "https://elicit.com/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -1078,7 +1078,7 @@
           "available": true,
           "detail": "お試しは100検索・アシスタント100回まで",
           "source_url": "https://kagi.com/pricing",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [
           {
@@ -1089,13 +1089,13 @@
             "as_shown": "$25 /mo (+ Sales Tax)",
             "detail": "無制限の検索、Kagi Assistant の Research モード",
             "source_url": "https://kagi.com/pricing",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -1119,7 +1119,7 @@
           "available": true,
           "detail": "MCP サーバー経由のライブ検索は API キー不要で1日100クエリまで",
           "source_url": "https://you.com/pricing",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "usage": {
           "unit": "1,000回",
@@ -1128,13 +1128,13 @@
           "as_shown": "$5.00 /1k calls",
           "detail": "Web Search API",
           "source_url": "https://you.com/pricing",
-          "checked": "2026-11-30"
+          "checked": "2026-12-18"
         },
         "plans": [],
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     },
     {
@@ -1146,7 +1146,7 @@
       "latest": {
         "name": "Claude Science（ベータ）",
         "source_url": "https://claude.com/product/claude-science",
-        "checked": "2026-11-30"
+        "checked": "2026-12-18"
       },
       "tags": [
         "Claude Science"
@@ -1163,16 +1163,16 @@
           {
             "name": "Claude の Pro・Max・Ultra・Team・Enterprise",
             "per": "month",
-            "as_shown": "in beta for macOS, Windows, and Linux on Pro, Max, Ultra, Team, and Enterprise plans",
-            "detail": "プランに含まれる Claude のモデルを使う。Team・Enterprise は管理者が有効化。学術・非営利の研究者向けに割引の Team plan for Scientists あり",
+            "as_shown": "Claude Science is in beta on Pro, Max, Ultra, Team, and Enterprise plans",
+            "detail": "Claude の中から使い、プランに含まれる Claude のモデルを使う。Team・Enterprise は管理者が有効化。単体のデスクトップアプリは12月16日で終了（Enterprise は1月8日）。学術・非営利の研究者向けに割引の Team plan for scientists あり",
             "source_url": "https://claude.com/product/claude-science",
-            "checked": "2026-11-30"
+            "checked": "2026-12-18"
           }
         ],
         "jpy_official": false,
         "note": "料金は Claude の行を参照。"
       },
-      "checked": "2026-11-30",
+      "checked": "2026-12-18",
       "retired_note": ""
     }
   ],
@@ -1242,8 +1242,8 @@
       "operator": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/evaluations/omniscience",
       "what": "6分野の知識問題（v1.1 は3,000問）。正答を加点し、誤答を減点する指数（Net Score）。幻覚率は正答以外の回答のうち誤答した割合（低いほど、知らないときに答えを控える）",
-      "snapshot": "v1.1 で指数1位 Claude Fable 5.2（Max）67、2位 同（Xhigh）65、3位 同（High）64。正答率の上位も Claude Fable 5.2（Max）79%。幻覚率の低さは Gemini 4 Carbon（Medium）と Gemini 4 Argon（High）が4%。GPT-6 Astra・GPT-6.2・Claude Opus 5.5 の指数はページで読めず（2026-11-30確認）",
-      "checked": "2026-11-30"
+      "snapshot": "v1.1 で指数1位 Claude Fable 5.2（Max）67、2位 同（Xhigh）65、3位 同（High）64。正答率の上位も Claude Fable 5.2（Max）79%。幻覚率の低さは Gemini 4 Carbon（Medium）と Gemini 4 Argon（High）が4%。GPT-6.x・Claude Opus 5.5 の指数はページで読めず（2026-12-18確認）",
+      "checked": "2026-12-18"
     },
     {
       "id": "vectara-hhem",
@@ -1251,8 +1251,8 @@
       "operator": "Vectara",
       "url": "https://github.com/vectara/hallucination-leaderboard",
       "what": "文書を要約させたとき、元の文書にない内容を加える割合（HHEM モデルで判定）",
-      "snapshot": "GPT-6 Sol 6.5%、GPT-6 Astra 8.7%、Claude Opus 5.5 9.9%、Gemini 3.1 Pro Preview 10.4%、Claude Opus 4.7 12.0%、Gemini 4 Argon 12.1%。GPT-6.1 Sol・GPT-6.2・Claude Fable 5.2・Gemini 4 Neon/Hydrogen/Carbon は未掲載（2026-11-24更新・2026-11-30確認）",
-      "checked": "2026-11-30"
+      "snapshot": "GPT-6 Sol 6.5%、GPT-6 Astra 8.7%、Claude Opus 5.5 9.9%、Gemini 3.1 Pro Preview 10.4%、Claude Opus 4.7 12.0%、Gemini 4 Argon 12.1%。GPT-6.1 Sol・GPT-6.2・GPT-6.3 Astra・Claude Fable 5.2・Gemini 4 Neon/Hydrogen/Carbon は未掲載（2026-11-30更新・2026-12-18確認）",
+      "checked": "2026-12-18"
     },
     {
       "id": "lmarena-search",
@@ -1260,8 +1260,8 @@
       "operator": "LMArena",
       "url": "https://arena.ai/leaderboard/search",
       "what": "検索付きの回答を利用者が見比べて投票する一対比較。正確さではなく好みの評価",
-      "snapshot": "1位 Amazon-Web-Search-Agent 1266、2位 Qwen3.8-Max 1261、3位 GPT-5.6 Sol（xHigh）1256、4位 Claude Opus 4.6（Search）1252、8位 GPT-6 Astra（Max）1231、10位 GPT-6.1 Sol（Max）1230、14位 Grok 4.5 1216、15位 Claude Opus 5.5（Medium）1214、40位 Sonar Reasoning Pro（High）（2026-11-30確認）",
-      "checked": "2026-11-30"
+      "snapshot": "1位 Amazon-Web-Search-Agent 1266、2位 Qwen3.8-Max 1261、3位 GPT-5.6 Sol（xHigh）1256、4位 Claude Opus 4.6（Search）1252、8位 GPT-6 Astra（Max）1231、10位 GPT-6.1 Sol（Max）1230、14位 Grok 4.5 1216、15位 Claude Opus 5.5（Medium）1214。Claude Fable 5.2・Gemini 4 は掲載なし、Sonar の順位は今回読めず（2026-11-20時点・2026-12-18確認）",
+      "checked": "2026-12-18"
     },
     {
       "id": "openai-gpt-6-1-sol-factuality",
@@ -1270,7 +1270,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
       "what": "利用者が以前のモデルの誤りを指摘した会話で、事実の誤りを1つ以上含む回答の割合",
       "snapshot": "GPT-6.1 Sol は低い推論設定で誤りを含む回答を11.4%から7.7%に減らし、各設定で GPT-6 Astra との差は1.9ポイント以内（2026-09-29発表）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-18"
     },
     {
       "id": "anthropic-opus-5-5-research",
@@ -1279,7 +1279,7 @@
       "url": "https://www.anthropic.com/claude-opus-5-5",
       "what": "見つけにくい決算資料を探して報告書を書かせ、すべての数値と引用を出典と自動照合（捏造が1つでもあれば不合格）",
       "snapshot": "Opus 5.5 は18回中16回で合格基準を満たし、Fable 5.1 と Opus 5 は合格0回（2026-09-22発表）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-18"
     },
     {
       "id": "perplexity-deep-research",
@@ -1288,7 +1288,7 @@
       "url": "https://www.perplexity.ai/hub/products/deep-research",
       "what": "BrowseComp（OpenAI）・DeepSearchQA（Google DeepMind）・Humanity's Last Exam での自社測定",
       "snapshot": "Computer の Deep Research は BrowseComp 83.8%（旧版40.7%）、DeepSearchQA 85.0%（同81.9%）、HLE 50.5%（同36.4%）（評価の日付の記載なし。紹介ブログは2026-06-11・2026-11-30確認）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-18"
     }
   ],
   "faq": [
@@ -1417,6 +1417,21 @@
     {
       "date": "2026-11-30",
       "text": "AA-Omniscience の評価を更新（首位は Claude Fable 5.2）し、「最高品質で選ぶなら」の説明に反映",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "ChatGPT の最新モデルを GPT-6.3 Astra（12月11日公開、Plus 以上）に更新",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Google 検索の AI モードで Gemini 4 Carbon が Google AI Pro でも使えるようになったことと、検索履歴の学習利用をオフにできることを反映",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Claude Science の提供形態を更新（単体のデスクトップアプリを終了し Claude の中から利用）、Claude Team に共有の API クレジットが付くことを反映",
       "by": "reviewer"
     }
   ],
