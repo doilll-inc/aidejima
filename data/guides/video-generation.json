@@ -3,12 +3,12 @@
   "status": "published",
   "priority": 1,
   "created": "2026-09-30",
-  "updated": "2026-12-08",
-  "last_reviewed": "2026-12-08",
+  "updated": "2026-12-23",
+  "last_reviewed": "2026-12-23",
   "title": "動画生成AIのおすすめと料金比較",
   "short_name": "動画生成",
   "seo": {
-    "description": "動画生成AIを公式情報だけで比較。GoogleのGemini Omni、Kling AI、Seedance 2.5、MiniMax H3、HeyGenなどの料金・商用利用・日本語のセリフ対応と、第三者評価にもとづく目的別のおすすめ。",
+    "description": "動画生成AIを公式情報だけで比較。Kling AI、GoogleのGemini Omni、Seedance 2.6、MiniMax H3、HeyGenなどの料金・商用利用・日本語のセリフ対応と、第三者評価にもとづく目的別のおすすめ。",
     "keywords": [
       "動画生成AI",
       "おすすめ",
@@ -17,7 +17,7 @@
       "リップシンク"
     ]
   },
-  "intro": "動画生成AIの第三者評価は割れていて、Arenaでは**Gemini Omni**（Google）が1位、Artificial Analysisでは**Wan 3.0**がAPI未提供のUtopai Xと同点の首位（1172）。単価を抑えるなら**MiniMax H3**、日本語のセリフを喋らせるなら日本語を公式に対応言語とする**Kling AI**、広告素材の権利面を重視するなら**Adobe Firefly**が候補になる。OpenAIのSoraは2026年9月にAPIも終了した。料金・規約・日本語対応はすべて各社の公式ページで確認した値で、確認日を併記している。",
+  "intro": "動画生成AIの第三者評価は割れていて、Artificial Analysisでは12月14日に先行公開された**Kling 4.5 Preview**が1位、ArenaではMetaのMuse Video 2に次いで**Seedance 2.6**が2位、**Gemini Omni**（Google）が3位。単価を抑えるなら**MiniMax H3**、日本語のセリフを喋らせるなら日本語を公式に対応言語とする**Kling AI**、広告素材の権利面を重視するなら**Adobe Firefly**が候補になる。OpenAIのSoraは2026年9月にAPIも終了した。料金・規約・日本語対応はすべて各社の公式ページで確認した値で、確認日を併記している。",
   "scope": "テキストや画像から動画を作るサービス、人物のリップシンク・アバター動画、生成した動画の編集・拡張を比べる。静止画は「画像生成AI」ガイド、ナレーション音声は「音声合成」ガイドで扱う。",
   "audience": [
     "マーケター",
@@ -41,26 +41,33 @@
     {
       "id": "best-quality",
       "question": "最高品質で選ぶなら",
-      "pick": "gemini-omni",
+      "pick": "kling",
       "runner_up": [
-        "wan",
-        "dreamina-seedance"
+        "dreamina-seedance",
+        "gemini-omni"
       ],
-      "answer": "GoogleのGemini OmniがArenaの動画生成で1位（1516）・2位（1513）を占める。Artificial Analysisでは1.2 Flashが7位で、首位はWan 3.0（API未提供のUtopai Xと同点の1172）、5位にSeedance 2.5と評価が割れているため、両方の上位を試して選びたい。",
+      "answer": "Kling 4.5 Preview（12月14日に有料会員向けに先行公開）がArtificial Analysisで1位（1269）。Arenaでは表に載せていないMetaのMuse Video 2が1位で、2位がSeedance 2.6（1583）、3位がGemini Omni 1.2 Flash（1539）と評価が割れているため、上位を試して選びたい。",
       "evidence": [
-        {
-          "kind": "third_party",
-          "name": "Arena Text-to-Video Leaderboard",
-          "url": "https://arena.ai/leaderboard/text-to-video",
-          "date": "2026-10-01",
-          "note": "1位 gemini-omni-1.1-flash（1516）、6位 wan3.0、7位 dreamina-seedance-2.5（2026-09-21更新分）"
-        },
         {
           "kind": "third_party",
           "name": "Artificial Analysis Text-to-Video Leaderboard",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-          "date": "2026-12-08",
-          "note": "1位 Utopai X（1172）、2位 Wan 3.0（1172）、5位 Dreamina Seedance 2.5（1151）、7位 Gemini Omni Flash 1.2（1150）（2026-12-08時点）"
+          "date": "2026-12-23",
+          "note": "1位 Kling 4.5 Preview（1269）、10位 Dreamina Seedance 2.5（1152）、12位 Gemini Omni Flash 1.2（1149）（2026-12-23時点）"
+        },
+        {
+          "kind": "third_party",
+          "name": "Arena Text-to-Video Leaderboard",
+          "url": "https://arena.ai/leaderboard/text-to-video",
+          "date": "2026-12-23",
+          "note": "1位 Muse Video 2（1612）、2位 Dreamina Seedance 2.6（720p）（1583）、3位 Gemini Omni 1.2 Flash（1539）、6位 kling-4.0（1507）（2026-12-21更新分）"
+        },
+        {
+          "kind": "official",
+          "name": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access",
+          "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+          "date": "2026-12-23",
+          "note": "2026-12-14公開。有料会員向けの先行版、APIは一部の企業・開発者のみ"
         }
       ]
     },
@@ -72,13 +79,13 @@
         "kling",
         "heygen"
       ],
-      "answer": "MiniMax H3はArtificial Analysisで3位の品質で、APIは768Pで1秒$0.08、AA換算の1分$4.80は上位3モデルで最も安い。月額ならHailuoのStandard（$14.99/月）から。次点のKling 3.0もAPIは720P・音声なしで1秒$0.084。AA 10位のHeyGen Video 1はAA換算で1分$2.40とさらに安い。",
+      "answer": "MiniMax H3はArtificial Analysisで8位の品質で、APIは768Pで1秒$0.08、AA換算の1分$4.80は上位10モデルで最も安い水準（同額は2モデル）。月額ならHailuoのStandard（$14.99/月）から。次点のKling 3.0もAPIは720P・音声なしで1秒$0.084。AA 15位のHeyGen Video 1はAA換算で1分$2.40とさらに安い。",
       "evidence": [
         {
           "kind": "official",
           "name": "MiniMax API Pay as You Go",
           "url": "https://platform.minimax.io/docs/guides/pricing-paygo",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "MiniMax-H3 768P $0.08 / second"
         },
         {
@@ -92,14 +99,14 @@
           "kind": "third_party",
           "name": "Artificial Analysis Text-to-Video Leaderboard",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-          "date": "2026-12-08",
-          "note": "MiniMax H3（768p）3位・$4.80/分、MiniMax H3 Max 9位・$9.60/分、HeyGen Video 1 10位・$2.40/分（2026-12-08時点）"
+          "date": "2026-12-23",
+          "note": "MiniMax H3（768p）8位・$4.80/分、MiniMax H3 Max 14位・$9.60/分、HeyGen Video 1 15位・$2.40/分（2026-12-23時点）"
         },
         {
           "kind": "official",
           "name": "Kling API Pricing",
           "url": "https://kling.ai/dev/pricing",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "Kling 3.0 720P $0.084 /s（No Native Audio）"
         }
       ]
@@ -117,30 +124,30 @@
       "evidence": [
         {
           "kind": "official",
-          "name": "Kling Plans",
-          "url": "https://kling.ai/explore/kling_plans",
-          "date": "2026-10-14",
-          "note": "無料の毎日クレジットで生成可、無料の生成物は透かし入り"
+          "name": "KlingAI Daily Free Credits",
+          "url": "https://kling.ai/app/explore/kling_ai_daily_free_credits",
+          "date": "2026-12-23",
+          "note": "毎日の無料クレジットを受け取れる。Free tier includes watermark"
         },
         {
           "kind": "official",
           "name": "HeyGen Pricing",
           "url": "https://www.heygen.com/pricing",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "Free: 3 videos per month, up to 1 min"
         },
         {
           "kind": "official",
           "name": "Synthesia Pricing",
           "url": "https://www.synthesia.io/pricing",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "Basic $0 per month, 500 credits / month, 10 minutes of video creation or dubbing"
         },
         {
           "kind": "official",
           "name": "Generate longer AI videos with Omni 1.2 Flash in Google Vids at no cost",
           "url": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "up to three 15-second videos per month in Vids at no cost"
         }
       ]
@@ -159,21 +166,21 @@
           "kind": "official",
           "name": "Kling VIDEO 3.0 Model User Guide",
           "url": "https://kling.ai/quickstart/klingai-video-3-model-user-guide",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "Chinese, English, Japanese, Korean, Spanish のセリフ生成"
         },
         {
           "kind": "official",
           "name": "HeyGen Voice: Languages We Support",
           "url": "https://help.heygen.com/en/articles/11391932-voice-languages-we-support",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "Japanese (Japan)"
         },
         {
           "kind": "official",
           "name": "Synthesia Supported Languages",
           "url": "https://docs.synthesia.io/docs/supported-languages",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "Japanese (Plain)・Japanese (Polite)"
         }
       ]
@@ -189,14 +196,14 @@
           "kind": "official",
           "name": "Adobe Firefly AI Video Generator",
           "url": "https://www.adobe.com/products/firefly/features/ai-video-generator.html",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "Videos generated with the Adobe Firefly model are safe for commercial use"
         },
         {
           "kind": "official",
           "name": "Approach to generative AI with Adobe Firefly",
           "url": "https://www.adobe.com/ai/overview/firefly/gen-ai-approach.html",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "顧客のコンテンツで学習しない"
         }
       ]
@@ -215,28 +222,28 @@
           "kind": "official",
           "name": "Gemini Developer API pricing",
           "url": "https://aistudio.google.com/docs/pricing",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "gemini-omni-1.2-flash 720p about $0.07 per second"
         },
         {
           "kind": "official",
           "name": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "最長15秒（1.1は10秒）、720pで$0.07/秒（1.1から30%値下げ）"
         },
         {
           "kind": "official",
           "name": "MiniMax API Pay as You Go",
           "url": "https://platform.minimax.io/docs/guides/pricing-paygo",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "MiniMax-H3 768P $0.08 / second"
         },
         {
           "kind": "official",
           "name": "Kling API Pricing",
           "url": "https://kling.ai/dev/pricing",
-          "date": "2026-12-08",
+          "date": "2026-12-23",
           "note": "Kling 3.0 720P $0.084 /s（音声なし）"
         }
       ]
@@ -262,7 +269,7 @@
         "name": "Gemini Omni 1.2 Flash",
         "released": "2026-11-05",
         "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "access": [
         "web",
@@ -270,7 +277,7 @@
         "api"
       ],
       "strengths": [
-        "Arenaの動画生成で1・2位（9月21日時点）",
+        "Arenaの動画生成で3位（1.2 Flash、12月21日更新分）",
         "会話で動画の一部を直しながら編集できる",
         "シーン延長で最長40秒・4Kアップスケール（API）"
       ],
@@ -278,13 +285,13 @@
         "1回の生成は最長15秒（1.2 Flash）",
         "アプリでの動画生成は有料プランが対象"
       ],
-      "editorial_take": "文章・画像・動画・音声を組み合わせた指示で生成し、会話で修正を重ねられる。Artificial Analysisでは1.2 Flashが7位（12月8日時点）で、Arenaとは評価が割れている。",
+      "editorial_take": "文章・画像・動画・音声を組み合わせた指示で生成し、会話で修正を重ねられる。Artificial Analysisでは1.2 Flashが12位（12月23日時点）、Arenaでは3位。",
       "pricing": {
         "free": {
           "available": true,
           "detail": "Google Vidsで月3本（15秒）まで無料（Googleアカウントがあれば利用可）。GeminiアプリとGoogle FlowのOmniはGoogle AI Plus・Pro・Ultraの加入者が対象",
           "source_url": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "plans": [
           {
@@ -295,7 +302,7 @@
             "as_shown": "￥725 JPY / 月",
             "detail": "Google Flowクレジット200",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Google AI Pro",
@@ -305,7 +312,7 @@
             "as_shown": "￥2,900 JPY / 月",
             "detail": "Google Flowクレジット1,000",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Google AI Ultra",
@@ -315,7 +322,7 @@
             "as_shown": "最小構成価格: ￥14,500 JPY/月",
             "detail": "Google Flowクレジット10,000（￥32,000で25,000）",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           }
         ],
         "usage": {
@@ -323,9 +330,9 @@
           "amount": 0.07,
           "currency": "USD",
           "as_shown": "about $0.07 per second（720p、video output $12.00 / 1M tokens）",
-          "detail": "Gemini API・gemini-omni-1.2-flash。720pの動画1秒を5,792トークンとして課金。360pは$0.023/秒、1080p（アップサンプリング）は$0.104/秒、4Kは$0.209/秒。1.1 Flashへのリクエストは2026年12月3日から1.2 Flashに自動で切り替わり、1.2 Flashの単価で課金される",
+          "detail": "Gemini API・gemini-omni-1.2-flash。720pの動画1秒を5,792トークンとして課金。360pは$0.023/秒、1080p（アップサンプリング）は$0.104/秒、4Kは$0.209/秒。無料枠では使えない",
           "source_url": "https://aistudio.google.com/docs/pricing",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "jpy_official": true,
         "note": "アプリのプランは円建て、APIは米ドル（公式表記）"
@@ -335,27 +342,27 @@
         "output": "unknown",
         "note": "Geminiの画面は日本語に対応。日本語のセリフ生成・口の動きへの対応の記載は公式に見つけられず",
         "source_url": "https://support.google.com/gemini/answer/13575153?hl=en",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "commercial_use": {
         "value": "yes",
         "note": "Google利用規約で、生成されたオリジナルのコンテンツの所有権をGoogleは主張しないと明記。Omniで作った動画には見えない電子透かしSynthIDが入る",
         "source_url": "https://policies.google.com/terms?hl=en",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "Geminiアプリは履歴（Gemini History）の設定がオンだと、設定に応じて会話が生成AIモデルの学習に使われる。オフにすると以降の会話は学習に使われない（フィードバックを送った場合を除く。約2か月は保存）。Gemini APIの有料枠は改善に使わない",
         "source_url": "https://support.google.com/gemini/answer/13594961?hl=en",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "availability_japan": {
         "value": "yes",
         "note": "日本向けにGoogle AIプランを円建てで提供。Omni FlashはAI Plus・Pro・Ultraの加入者にグローバルで提供と発表",
         "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -371,10 +378,10 @@
       ],
       "model_slugs": [],
       "latest": {
-        "name": "Kling 4.0",
-        "released": "2026-10-15",
-        "source_url": "https://kling.ai/blog/ai-video-generation-news",
-        "checked": "2026-12-08"
+        "name": "Kling 4.5 Preview（有料会員向けの先行版）",
+        "released": "2026-12-14",
+        "source_url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "checked": "2026-12-23"
       },
       "access": [
         "web",
@@ -382,21 +389,21 @@
         "api"
       ],
       "strengths": [
-        "セリフ生成が日本語を含む5言語に対応（3.0）",
+        "4.5 Previewはセリフ生成が日本語を含む26言語に対応",
         "ネイティブ4Kの動画生成に対応",
         "有料プランは生成物の商用利用可"
       ],
       "weaknesses": [
         "無料（Basic）は透かし入り・商用不可",
-        "4.0はAPIの前払いパッケージ未対応（10月1日時点）"
+        "4.5は先行版で、APIは一部の企業・開発者のみ（12月14日時点）"
       ],
-      "editorial_take": "Kling 4.0は10月15日に一般公開され、Artificial Analysisでは11位（12月8日時点）。日本語のセリフを公式に対応言語として明記している。",
+      "editorial_take": "12月14日に有料会員向けに先行公開したKling 4.5 PreviewがArtificial Analysisで1位（12月23日時点）。日本語のセリフを公式に対応言語として明記している。",
       "pricing": {
         "free": {
           "available": true,
-          "detail": "毎日の無料クレジットで生成できる。無料の生成物には透かしが入る",
-          "source_url": "https://kling.ai/explore/kling_plans",
-          "checked": "2026-10-14"
+          "detail": "毎日の無料クレジットを受け取って生成できる。無料の書き出しには透かしが入る（透かし除去は有料会員の特典）",
+          "source_url": "https://kling.ai/app/explore/kling_ai_daily_free_credits",
+          "checked": "2026-12-23"
         },
         "plans": [
           {
@@ -447,7 +454,7 @@
           "as_shown": "0.6 Units ($0.084) /s（Kling 3.0・No Native Audio・720P）",
           "detail": "音声ありは$0.126/秒、1080P・音声なしは$0.112/秒。1 Unit = $0.14（定価）",
           "source_url": "https://kling.ai/dev/pricing",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "jpy_official": false,
         "note": "初月は割引価格（初回のみ）。年払いの割引あり"
@@ -457,7 +464,7 @@
         "output": "yes",
         "note": "公式サイトは日本語表示に対応。Video 3.0は中国語・英語・日本語・韓国語・スペイン語の5言語でセリフを生成できると公式ガイドに記載",
         "source_url": "https://kling.ai/quickstart/klingai-video-3-model-user-guide",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "commercial_use": {
         "value": "conditional",
@@ -469,20 +476,20 @@
         "training_default": "opt_out_available",
         "note": "利用規約で入力・出力をAIモデルの学習・改善に使えると明記。support@kling.aiへのメールで利用の許諾を取り消せる",
         "source_url": "https://kling.ai/docs/user-policy",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "availability_japan": {
         "value": "unknown",
         "note": "公式サイトは日本語表示に対応するが、提供国の一覧は見つけられず",
         "source_url": "https://kling.ai/docs/user-policy",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
       "id": "dreamina-seedance",
-      "name": "Dreamina（Seedance 2.5）",
+      "name": "Dreamina（Seedance 2.6）",
       "vendor": "ByteDance（CapCut）",
       "url": "https://dreamina.capcut.com/",
       "status": "featured",
@@ -496,22 +503,22 @@
       ],
       "model_slugs": [],
       "latest": {
-        "name": "Dreamina Seedance 2.5",
-        "released": "2026-07-31",
-        "source_url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
-        "checked": "2026-12-08"
+        "name": "Dreamina Seedance 2.6",
+        "released": "2026-12-16",
+        "source_url": "https://dreamina.capcut.com/seedance/seedance-2-6",
+        "checked": "2026-12-23"
       },
       "access": [
         "web",
         "api"
       ],
       "strengths": [
-        "1回で最長30秒の音声付き動画を生成（2.5）",
-        "参照素材を画像30・動画10・音声10まで指定",
-        "AAで5位（12月8日時点）"
+        "1回で最長30秒の音声付き動画を生成（2.6）",
+        "参照素材を画像30・動画10・音声10まで指定（2.6）",
+        "Arenaで2位（2.6、12月21日更新分）"
       ],
       "weaknesses": [
-        "AAの上位8モデルで1分あたりの単価が最も高い",
+        "AAの上位10モデルで1分あたりの単価が最も高い（2.5）",
         "日本向けの利用規約・プライバシー方針を確認できず"
       ],
       "editorial_take": "ByteDanceの動画モデルSeedanceを使えるCapCut系のサービス。APIはBytePlusで提供されている。",
@@ -520,7 +527,7 @@
           "available": true,
           "detail": "無料で一部の生成ツールを試せる（無料の枠と使えるモデルは地域で異なる）",
           "source_url": "https://dreamina.capcut.com/pricing/dreamina-price",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "plans": [
           {
@@ -531,7 +538,7 @@
             "as_shown": "USD 15（Monthly renewal）。対象アカウント・支払い方法は初月$0.29",
             "detail": "1,575クレジット/月",
             "source_url": "https://dreamina.capcut.com/pricing/dreamina-price",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Standard",
@@ -541,7 +548,7 @@
             "as_shown": "USD 36（Monthly renewal）",
             "detail": "3,885クレジット/月",
             "source_url": "https://dreamina.capcut.com/pricing/dreamina-price",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Advanced",
@@ -551,7 +558,7 @@
             "as_shown": "USD 79（Monthly renewal）",
             "detail": "8,645クレジット/月。クレジットを増やした段はUSD 159で17,600クレジット/月",
             "source_url": "https://dreamina.capcut.com/pricing/dreamina-price",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Ultra",
@@ -561,7 +568,7 @@
             "as_shown": "USD 520（Monthly renewal）",
             "detail": "59,000クレジット/月",
             "source_url": "https://dreamina.capcut.com/pricing/dreamina-price",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           }
         ],
         "jpy_official": false,
@@ -572,27 +579,27 @@
         "output": "unknown",
         "note": "日本語の画面・日本語のセリフ生成への対応の記載は見つけられず（同じ発表で「日本語を含む10以上の言語」での文字描画を強化したのは画像モデルDola Seedream 5.0 Pro）",
         "source_url": "https://www.capcut.com/newsroom/giving-creators-more-control-with-dreamina-seedance-2-5-and-dola-seedream-5-0-pro",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "commercial_use": {
         "value": "unknown",
-        "note": "日本向けの利用規約を確認できなかった（閲覧時に表示された米国向け規約では、規約順守を条件に入力と出力は利用者のものとしている）",
+        "note": "日本向けの利用規約を確認できなかった（閲覧時に表示された米国向け規約では、規約順守を条件に入力と出力は利用者のものとする一方、第7条でサービスやそのコンテンツの商用目的の利用を禁じ、商用利用は別の条件によるとしている）",
         "source_url": "https://dreamina.capcut.com/clause/dreamina-terms-of-service",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "data_policy": {
         "training_default": "unknown",
         "note": "日本向けのプライバシーポリシーを確認できなかった（閲覧時に表示された米国向けポリシーでは、利用者のコンテンツを機械学習モデルの学習・改善に使うと記載し、拒否設定の記載はない）",
         "source_url": "https://www.capcut.com/clause/dreamina-privacy-policy?region=JP&lang=ja-JP",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "availability_japan": {
         "value": "unknown",
         "note": "Seedance 2.5は欧州・アジア・中東・南米の有料会員に順次提供と発表。国別の一覧は見つけられず",
         "source_url": "https://www.capcut.com/newsroom/giving-creators-more-control-with-dreamina-seedance-2-5-and-dola-seedream-5-0-pro",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -612,20 +619,20 @@
         "name": "MiniMax H3",
         "released": "2026-07-31",
         "source_url": "https://www.minimax.io/blog/minimax-h3",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "access": [
         "web",
         "api"
       ],
       "strengths": [
-        "AAで3位・1分$4.80は上位3モデルで最安",
+        "AAで8位・1分$4.80は上位10モデルで最安水準",
         "最長15秒・2K・ステレオ音声付きで生成",
         "モデルの重みを公開（2026-08-03）"
       ],
       "weaknesses": [
         "無料は一度きりのお試しクレジットのみ",
-        "商用利用の条件が規約から明確に読めない"
+        "規約とFAQで商用利用の書き方が一致しない"
       ],
       "editorial_take": "上位モデルの中で単価が低く、APIは768Pで1秒$0.08。H3の重みも公開されており、自社環境での運用も選べる。",
       "pricing": {
@@ -674,7 +681,7 @@
           "as_shown": "$0.08 / second（MiniMax-H3・768P）",
           "detail": "2Kは$0.13/秒。MiniMax-H3-Maxは480P $0.05/秒・768P $0.08/秒、H3-Highspeedは768P $0.06/秒・480P $0.04/秒、H3-Liteは768P $0.04/秒・480P $0.025/秒、H3-Max-Turbo（テキスト・画像から）は768P $0.04/秒",
           "source_url": "https://platform.minimax.io/docs/guides/pricing-paygo",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "jpy_official": false,
         "note": ""
@@ -684,27 +691,27 @@
         "output": "unknown",
         "note": "日本語の画面・セリフ生成への対応の記載は公式に見つけられず",
         "source_url": "https://www.minimax.io/blog/minimax-h3",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "commercial_use": {
-        "value": "unknown",
-        "note": "利用規約は生成物の所有権を主張しない一方、サービスは個人・非商用の利用に限ると記載。有料会員の商用権についてのFAQは回答を読み取れなかった",
-        "source_url": "https://hailuoai.video/doc/terms-of-service.html",
-        "checked": "2026-12-08"
+        "value": "conditional",
+        "note": "料金ページのFAQで、有料会員が透かしなしでダウンロードできる動画は商用利用でき権利も利用者に残ると回答（透かし除去は有料会員の特典）。一方、利用規約はサービスの利用を個人・非商用に限ると記載しており、両者は一致していない",
+        "source_url": "https://hailuoai.video/subscribe",
+        "checked": "2026-12-23"
       },
       "data_policy": {
         "training_default": "unknown",
         "note": "利用規約で入力・生成物に広い利用許諾を運営会社に与える。学習利用の明記と拒否設定の記載は見つけられず",
         "source_url": "https://hailuoai.video/doc/terms-of-service.html",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "availability_japan": {
         "value": "unknown",
         "note": "提供国の一覧は公式に見つけられず",
         "source_url": "https://hailuoai.video/doc/terms-of-service.html",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -723,7 +730,7 @@
       "latest": {
         "name": "Firefly Video Model",
         "source_url": "https://www.adobe.com/products/firefly/features/ai-video-generator.html",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "access": [
         "web",
@@ -745,7 +752,7 @@
           "available": true,
           "detail": "1日あたりの生成回数に制限がある無料プラン",
           "source_url": "https://www.adobe.com/jp/products/firefly/plans.html",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "plans": [
           {
@@ -756,7 +763,7 @@
             "as_shown": "1,580 円/月（税込）",
             "detail": "生成クレジット2,000/月（5秒動画最大20本）",
             "source_url": "https://www.adobe.com/jp/products/firefly/plans.html",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Firefly Pro",
@@ -766,7 +773,7 @@
             "as_shown": "3,180 円/月（税込）",
             "detail": "生成クレジット4,000/月（5秒動画最大40本）。初年度は対象モデルで画像を無制限に生成",
             "source_url": "https://www.adobe.com/jp/products/firefly/plans.html",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Firefly Pro Plus",
@@ -776,7 +783,7 @@
             "as_shown": "6,600 円/月（税込）",
             "detail": "生成クレジット10,000/月（5秒動画最大100本）。初年度は対象モデルで動画を無制限に生成",
             "source_url": "https://www.adobe.com/jp/products/firefly/plans.html",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Firefly Premium",
@@ -786,7 +793,7 @@
             "as_shown": "31,680 円/月（税込）",
             "detail": "生成クレジット50,000/月＋Firefly Video Model無制限",
             "source_url": "https://www.adobe.com/jp/products/firefly/plans.html",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           }
         ],
         "jpy_official": true,
@@ -801,21 +808,21 @@
       },
       "commercial_use": {
         "value": "yes",
-        "note": "Adobe Firefly Video Modelで作った動画は商用利用に安全と明記。パートナーモデル（Veo 3.1・Ray3・Kling 3.0・Gen-4.5など）は利用条件が異なり、商用利用の可否はモデルによる",
+        "note": "Adobeの動画モデル（Firefly Video）で作った動画は商用利用に安全と明記。パートナーモデル（Veo 3.1 Fast・Ray3.14・Kling 3.0・Gen-4.5など）は利用条件が異なり、商用利用の可否はモデルによる",
         "source_url": "https://www.adobe.com/products/firefly/features/ai-video-generator.html",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "顧客のコンテンツでFireflyを学習させたことはないと明記",
         "source_url": "https://www.adobe.com/ai/overview/firefly/gen-ai-approach.html",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "availability_japan": {
         "value": "yes",
         "note": "日本向けの料金ページで円建て販売",
         "source_url": "https://www.adobe.com/jp/products/firefly/plans.html",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "checked": "2026-12-08",
       "retired_note": ""
@@ -836,7 +843,7 @@
       "latest": {
         "name": "HeyGen Avatar 6（アバターモデル）",
         "source_url": "https://www.heygen.com/models/heygen-avatar-6",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "access": [
         "web",
@@ -845,7 +852,7 @@
       "strengths": [
         "175以上の言語・方言の音声に対応（日本語含む）",
         "自分の分身アバターを作って台本を読ませられる",
-        "動画生成モデルHeyGen Video 1はAAで10位（12月8日時点）"
+        "動画生成モデルHeyGen Video 1はAAで15位（12月23日時点）"
       ],
       "weaknesses": [
         "無料プランは透かし入り（除去は有料）",
@@ -855,9 +862,9 @@
       "pricing": {
         "free": {
           "available": true,
-          "detail": "月3本・1本1分まで",
+          "detail": "月3本・1本1分まで（透かし入り）",
           "source_url": "https://www.heygen.com/pricing",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "plans": [
           {
@@ -868,7 +875,7 @@
             "as_shown": "$29 / mo（年払いは$24/mo）",
             "detail": "600クレジット/月・透かし除去・175以上の言語",
             "source_url": "https://www.heygen.com/pricing",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Pro",
@@ -878,7 +885,7 @@
             "as_shown": "$49 / mo",
             "detail": "1,000クレジット/月・4K書き出し（上位の階層あり）",
             "source_url": "https://www.heygen.com/pricing",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Business",
@@ -888,7 +895,7 @@
             "as_shown": "$149 / mo（追加1席$20/月）",
             "detail": "1,500クレジット/月・チーム管理",
             "source_url": "https://www.heygen.com/pricing",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           }
         ],
         "jpy_official": false,
@@ -899,27 +906,27 @@
         "output": "yes",
         "note": "音声の対応言語に「Japanese (Japan)」（公式ヘルプ）。日本語の画面の記載は見つけられず",
         "source_url": "https://help.heygen.com/en/articles/11391932-voice-languages-we-support",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "commercial_use": {
         "value": "conditional",
-        "note": "有料（Creator・Pro・Business）で作った動画は権利が利用者にあり商用可。無料プランの動画は個人・非商用・社内の試用に限られ、販売・広告・クライアントワークには使えない（利用規約 第3条・第4条、2026年10月16日更新）",
+        "note": "有料（Creator・Pro・Business）で作った動画は権利が利用者にあり商用可。無料プランの動画は権利がHeyGenに残り、個人・非商用・社内の試用に限られ、広告・クライアントワークには使えない（利用規約 第3条、2026年12月22日更新）",
         "source_url": "https://www.heygen.com/terms",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "プライバシーポリシーで入力をモデルの学習・改善に使うと記載。privacy@heygen.comへの連絡で拒否できる",
         "source_url": "https://www.heygen.com/privacy",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "availability_japan": {
         "value": "unknown",
         "note": "提供国の一覧は公式に見つけられず",
         "source_url": "https://www.heygen.com/terms",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -937,7 +944,7 @@
       "latest": {
         "name": "Express-3（アバターモデル）",
         "source_url": "https://www.synthesia.io/assistant-express-3",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "access": [
         "web",
@@ -958,7 +965,7 @@
           "available": true,
           "detail": "Basic：月500クレジット（動画作成または吹き替え10分）。動画は透かし入り",
           "source_url": "https://www.synthesia.io/pricing",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "plans": [
           {
@@ -969,7 +976,7 @@
             "as_shown": "$9 first month, then $19 per month（1,250 credits / month）",
             "detail": "月1,250クレジット（約12分）・ロゴ透かしなし",
             "source_url": "https://www.synthesia.io/pricing",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Pro",
@@ -979,7 +986,7 @@
             "as_shown": "$49 first month, then $89 per month（6,000 credits / month）",
             "detail": "月6,000クレジット（約60分）・パーソナルアバター5体",
             "source_url": "https://www.synthesia.io/pricing",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           }
         ],
         "jpy_official": false,
@@ -990,27 +997,27 @@
         "output": "yes",
         "note": "対応言語の一覧にJapanese（Plain・Politeの2種）（公式ドキュメント）。日本語の画面の記載は見つけられず",
         "source_url": "https://docs.synthesia.io/docs/supported-languages",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "commercial_use": {
         "value": "yes",
         "note": "作成した動画はマーケティング・顧客向け研修などに商用利用できると公式FAQに明記。Basic（無料）はロゴ透かし入り",
         "source_url": "https://www.synthesia.io/features/text-to-video",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "data_policy": {
         "training_default": "unknown",
-        "note": "規約で顧客データはサービスの提供・維持・改善に必要な範囲で利用し、サービスと切り離したAIモデルの開発には使わないと記載。学習利用を拒否する設定の記載は見つけられず",
+        "note": "規約で顧客データの利用をサービスの提供・維持・改善の範囲とし、利用状況のデータをサービスと切り離したAIモデルの開発に使わないと記載。入力・出力の学習利用の明記と、拒否する設定の記載は見つけられず",
         "source_url": "https://www.synthesia.io/legal/customer-terms-of-service",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "availability_japan": {
         "value": "unknown",
         "note": "提供国の一覧は公式に見つけられず",
         "source_url": "https://www.synthesia.io/legal/customer-terms-of-service",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -1030,21 +1037,21 @@
         "name": "Wan3.0",
         "released": "2026-08-24",
         "source_url": "https://www.alibabacloud.com/en/news/product/video-generation-model-wan30-officially-launched-nsb",
-        "checked": "2026-11-14"
+        "checked": "2026-12-23"
       },
       "access": [],
       "strengths": [
-        "AAで2位（首位と同点、12月8日時点）",
+        "AAで7位（12月23日時点）",
         "最長30秒・1080Pの音声付き動画"
       ],
       "weaknesses": [],
       "editorial_take": "",
-      "checked": "2026-11-14",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
       "id": "flux-3-video",
-      "name": "FLUX 3 Video",
+      "name": "FLUX Video",
       "vendor": "Black Forest Labs",
       "url": "https://bfl.ai/models/flux-3",
       "status": "listed",
@@ -1056,18 +1063,17 @@
       ],
       "model_slugs": [],
       "latest": {
-        "name": "FLUX 3 Video",
-        "released": "2026-08-04",
-        "source_url": "https://bfl.ai/blog/flux-3-video",
-        "checked": "2026-11-14"
+        "name": "FLUX 3.1 Video",
+        "source_url": "https://bfl.ai/blog/flux-3-1-video",
+        "checked": "2026-12-23"
       },
       "access": [],
       "strengths": [
-        "Arenaで3位。最長20秒の音声付き動画"
+        "画像・動画・音声を参照にして音声付き動画を生成（3.1）"
       ],
       "weaknesses": [],
       "editorial_take": "",
-      "checked": "2026-11-14",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -1086,8 +1092,8 @@
       "latest": {
         "name": "Grok Imagine Video 1.5",
         "released": "2026-06-16",
-        "source_url": "https://x.ai/news/grok-imagine-video-1-5",
-        "checked": "2026-11-14"
+        "source_url": "https://grok.com/news/grok-imagine-video-1-5",
+        "checked": "2026-12-23"
       },
       "access": [],
       "strengths": [
@@ -1095,7 +1101,7 @@
       ],
       "weaknesses": [],
       "editorial_take": "",
-      "checked": "2026-11-14",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -1113,7 +1119,7 @@
       "latest": {
         "name": "Gen-4.5",
         "source_url": "https://runway.com/pricing",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "access": [],
       "strengths": [
@@ -1121,14 +1127,14 @@
       ],
       "weaknesses": [],
       "editorial_take": "",
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": "",
       "pricing": {
         "free": {
           "available": true,
           "detail": "1回きりの125クレジット（期限なし）。一部のモデルだけ試せる",
           "source_url": "https://runway.com/pricing",
-          "checked": "2026-12-08"
+          "checked": "2026-12-23"
         },
         "plans": [
           {
@@ -1139,7 +1145,7 @@
             "as_shown": "$15/month（Billed annually: $12/month）",
             "detail": "625クレジット/月（Gen-4.5で約52秒）・透かしなし",
             "source_url": "https://runway.com/pricing",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Pro",
@@ -1149,7 +1155,7 @@
             "as_shown": "$35/month（Billed annually: $28/month）",
             "detail": "2,250クレジット/月（Gen-4.5で約187秒）",
             "source_url": "https://runway.com/pricing",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           },
           {
             "name": "Max",
@@ -1159,7 +1165,7 @@
             "as_shown": "$95/month（Billed annually: $76/month）",
             "detail": "9,500クレジット/月（Gen-4.5で約791秒）・1か月繰り越し",
             "source_url": "https://runway.com/pricing",
-            "checked": "2026-12-08"
+            "checked": "2026-12-23"
           }
         ],
         "jpy_official": false,
@@ -1169,7 +1175,7 @@
         "value": "yes",
         "note": "利用規約4.4で、規約を守る限り生成物の商用利用を制限しないと明記。入力と生成物はRunwayのAI学習に使われうる",
         "source_url": "https://runway.com/terms-of-use",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       }
     },
     {
@@ -1188,7 +1194,7 @@
         "name": "Ray3.2",
         "released": "2026-06-09",
         "source_url": "https://lumalabs.ai/news/introducing-ray-3-2",
-        "checked": "2026-11-14"
+        "checked": "2026-12-23"
       },
       "access": [],
       "strengths": [
@@ -1196,7 +1202,7 @@
       ],
       "weaknesses": [],
       "editorial_take": "",
-      "checked": "2026-11-14",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -1238,18 +1244,19 @@
       ],
       "model_slugs": [],
       "latest": {
-        "name": "PixVerse V6",
-        "released": "2026-03-30",
-        "source_url": "https://pixverse.ai/en/blog/pixverse-launches-v6-advancing-ai-video-generation",
-        "checked": "2026-12-08"
+        "name": "PixVerse V7",
+        "released": "2026-12-15",
+        "source_url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+        "checked": "2026-12-23"
       },
       "access": [],
       "strengths": [
-        "15秒・1080pの動画を音声付きで生成"
+        "V7は最長60秒の音声付き動画を1回で生成（ベータ）",
+        "AAの動画生成で3位（V7、12月23日時点）"
       ],
       "weaknesses": [],
       "editorial_take": "",
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -1267,7 +1274,7 @@
       "latest": {
         "name": "Vidu Q4",
         "source_url": "https://www.vidu.com/vidu-q4",
-        "checked": "2026-12-08"
+        "checked": "2026-12-23"
       },
       "access": [],
       "strengths": [
@@ -1275,7 +1282,7 @@
       ],
       "weaknesses": [],
       "editorial_take": "",
-      "checked": "2026-12-08",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -1295,7 +1302,7 @@
         "name": "LTX-2.5",
         "released": "2026-08-11",
         "source_url": "https://ltx.io/llm-info",
-        "checked": "2026-10-01"
+        "checked": "2026-12-23"
       },
       "access": [],
       "strengths": [
@@ -1303,7 +1310,7 @@
       ],
       "weaknesses": [],
       "editorial_take": "",
-      "checked": "2026-10-01",
+      "checked": "2026-12-23",
       "retired_note": ""
     },
     {
@@ -1361,6 +1368,36 @@
       "retired_note": ""
     },
     {
+      "id": "happywan",
+      "name": "HappyWan",
+      "vendor": "Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/happywan",
+      "status": "listed",
+      "rank": 32,
+      "segment": "t2v",
+      "tags": [
+        "Alibaba",
+        "Wan"
+      ],
+      "model_slugs": [],
+      "latest": {
+        "name": "HappyWan",
+        "source_url": "https://www.alibabacloud.com/help/en/model-studio/happywan",
+        "checked": "2026-12-23"
+      },
+      "access": [
+        "api"
+      ],
+      "strengths": [
+        "1回で最長45秒の動画を生成（API）",
+        "AAの動画生成で4位（12月23日時点）"
+      ],
+      "weaknesses": [],
+      "editorial_take": "",
+      "checked": "2026-12-23",
+      "retired_note": ""
+    },
+    {
       "id": "sora",
       "name": "Sora",
       "vendor": "OpenAI",
@@ -1394,7 +1431,7 @@
       "tags": [
         "Meta"
       ],
-      "note": "Meta系の公式ドメインは社内ルールで開かないため未調査（Arenaの動画生成リーダーボードに掲載あり）"
+      "note": "Meta系の公式ドメインは社内ルールで開かないため未調査（Arenaの動画生成で Muse Video 2 が1位・12月21日更新分、Artificial Analysisで2位・12月23日時点）"
     }
   ],
   "criteria": [
@@ -1436,17 +1473,17 @@
       "operator": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
       "what": "採用した評価者パネルの盲検一対比較によるElo",
-      "snapshot": "1位 Utopai X（1172、API未提供）、2位 Wan 3.0（1172）、3位 MiniMax H3（768p）（1163）、4位 Hyperflow H3（1156）、5位 Dreamina Seedance 2.5（1151）、6位 FLUX 3 Max（1151）、7位 Gemini Omni Flash 1.2（1150）、8位 MAGI-2（1149）、9位 MiniMax H3 Max（1147）、10位 HeyGen Video 1（1147）、11位 Kling 4.0（1143）。Veo 3.1 30位（2026-12-08時点）",
-      "checked": "2026-12-08"
+      "snapshot": "1位 Kling 4.5 Preview（1269）、2位 Muse Video 2（720p）（1262）、3位 PixVerse V7（1208）、4位 HappyWan（1197）、5位 Agnes Video 3.0 Preview（1174）、6位 Utopai X（1172、API未提供）、7位 Wan 3.0（1168）、8位 MiniMax H3（768p）（1162）、9位 Hyperflow H3（1157）、10位 Dreamina Seedance 2.5（1152）、12位 Gemini Omni Flash 1.2（1149）、15位 HeyGen Video 1（1146）、16位 Kling 4.0（1143）。Veo 3.1 35位（2026-12-23時点）",
+      "checked": "2026-12-23"
     },
     {
       "id": "arena-t2v",
       "name": "Arena（旧LMArena）Text-to-Video Leaderboard",
       "operator": "Arena",
       "url": "https://arena.ai/leaderboard/text-to-video",
-      "what": "利用者の匿名一対比較による投票スコア（約72万票・48モデル）",
-      "snapshot": "1位 gemini-omni-1.1-flash（1516）、2位 gemini-omni-flash（1513）、3位 flux-3-video（1493）、4位 grok-imagine-video-1.5-agent（1492）、5位 dreamina-seedance-2.0-720p（1479）、6位 wan3.0（1476）、7位 dreamina-seedance-2.5-720p（1474）、8位 minimax-h3（1460）。Kling 2.6 Pro 29位（2026-09-21更新分、10-01確認）",
-      "checked": "2026-10-01"
+      "what": "利用者の匿名一対比較による投票スコア（約107万票・53モデル）",
+      "snapshot": "1位 Muse Video 2（Meta、1612）、2位 Dreamina Seedance 2.6（720p）（1583）、3位 Gemini Omni 1.2 Flash（1539）、4位 Gemini Omni 1.1 Flash（1513）、5位 Gemini Omni Flash（1511）、6位 kling-4.0-20261103（1507）、7位 Grok Imagine Video 1.5（1487）、8位 Dreamina Seedance 2.5（720p）（1487）、9位 Dreamina Seedance 2.0（720p）（1479）、10位 Wan 3.0（1476）（2026-12-21更新分、12-23確認）",
+      "checked": "2026-12-23"
     }
   ],
   "faq": [
@@ -1456,15 +1493,15 @@
     },
     {
       "q": "日本語のセリフを喋らせられる？",
-      "a": "Kling AIはVideo 3.0で日本語を含む5言語のセリフ生成を公式に明記している。アバター型ではHeyGen・Synthesiaが日本語音声に対応。Gemini Omni・Seedance・MiniMax H3は日本語のセリフ対応の記載を公式に見つけられなかった。発音やイントネーションは生成後に必ず確認したい。"
+      "a": "Kling AIはVideo 3.0で日本語を含む5言語、4.5 Previewで26言語のセリフ生成を公式に明記している。アバター型ではHeyGen・Synthesiaが日本語音声に対応。Gemini Omni・Seedance・MiniMax H3は日本語のセリフ対応の記載を公式に見つけられなかった。発音やイントネーションは生成後に必ず確認したい。"
     },
     {
       "q": "生成した動画を広告に使ってよい？",
-      "a": "多くの製品は有料プランでの商用利用を認めているが、無料プランは透かし入りや商用不可のことが多い（Kling AIの無料プランは商用不可、HeyGen・Synthesiaの無料プランは透かし入り）。Adobe FireflyはFirefly Video Modelの生成物を商用利用に安全と明記している。Dreamina・Hailuoは日本向けの条件を公式に確認できなかった。"
+      "a": "多くの製品は有料プランでの商用利用を認めているが、無料プランは透かし入りや商用不可のことが多い（Kling AIの無料プランは商用不可、HeyGen・Synthesiaの無料プランは透かし入り）。Adobe FireflyはFirefly Video Modelの生成物を商用利用に安全と明記している。Dreaminaは日本向けの条件を公式に確認できず、Hailuoは料金ページのFAQ（有料なら商用可）と利用規約（個人・非商用に限る）の書き方が一致していない。"
     },
     {
       "q": "いちばん品質が高い動画生成AIは？",
-      "a": "ArenaではGoogleのGemini Omniが1・2位（2026年10月1日確認）、Artificial AnalysisではUtopai X（API未提供）とWan 3.0が同点で首位（2026年12月8日確認）と、評価が分かれている。MiniMax H3（AA 3位・Arena 8位）とSeedance 2.5（AA 5位・Arena 7位）は両方で上位。10月15日に一般公開されたKling 4.0はAAで11位。"
+      "a": "Artificial Analysisでは12月14日に有料会員向けに先行公開されたKling 4.5 Previewが1位（2026年12月23日確認）。ArenaではMetaのMuse Video 2が1位、Seedance 2.6が2位、GoogleのGemini Omni 1.2 Flashが3位（12月21日更新分）と、評価が分かれている。単価の安いMiniMax H3はAAで8位。"
     },
     {
       "q": "Soraは使える？",
@@ -1536,6 +1573,11 @@
     {
       "date": "2026-12-08",
       "text": "Adobe FireflyのPro・Pro Plusの期間限定価格が終わり通常価格（月3,180円・6,600円）に。Dreaminaの料金表を更新（Advancedは月$79・8,645クレジットから）。HeyGenの最新モデルをAvatar 6、Viduの最新モデルをVidu Q4に更新し、Artificial Analysisの順位を更新",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Kling 4.5 Preview（12月14日、有料会員向け先行版）がArtificial Analysisで1位になったため「最高品質」の答えをKling AIに変更。DreaminaをSeedance 2.6、PixVerseをV7、FLUXを3.1 Videoに更新し、HappyWanを追加。Hailuoの商用利用を料金ページのFAQにもとづき「有料のみ」に、HeyGenの規約更新（12月22日）を反映",
       "by": "reviewer"
     }
   ],
