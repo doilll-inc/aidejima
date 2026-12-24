@@ -3,8 +3,8 @@
   "status": "published",
   "priority": 2,
   "created": "2026-09-30",
-  "updated": "2026-12-09",
-  "last_reviewed": "2026-12-09",
+  "updated": "2026-12-24",
+  "last_reviewed": "2026-12-24",
   "title": "文章作成AIのおすすめと料金比較（ビジネス文書・記事・メール）",
   "short_name": "文章作成",
   "seo": {
@@ -19,7 +19,7 @@
       "Gemini"
     ]
   },
-  "intro": "日本語の文章の質で選ぶなら **Claude**、Gmail や Google ドキュメントの中で手軽に使うなら **Gemini**、日本語の校正なら朝日新聞社の **Typoless** が出発点です。LMArena の創作部門では Claude Fable 5.2 が1位、日本語部門では Claude Fable 5.1 が1位・Claude Opus 5.5 が2位です（2026年11月22日更新）。会社の Word・Outlook で使うなら、入力を学習に使わない **Microsoft 365 Copilot** も候補になります。",
+  "intro": "日本語の文章の評価で選ぶなら **Gemini**（Google AI Pro の Gemini 4 Neon）、LMArena 創作部門の評価なら **ChatGPT**、日本語の校正なら朝日新聞社の **Typoless** が出発点です。LMArena の日本語部門では Gemini 4 Neon が1位・Claude Fable 5.1 が2位、創作部門では GPT-6.3 Astra が1位・Gemini 4 Carbon が2位です（2026年12月23日更新）。会社の Word・Outlook で使うなら、入力を学習に使わない **Microsoft 365 Copilot** も候補になります。",
   "scope": "メール・提案書・記事・要約など日本語の文章を作る・直すためのAIを比べる。翻訳は「AI翻訳」ガイド、調べものは「調べもの」ガイドで扱う。",
   "audience": [
     "ビジネスパーソン全般",
@@ -47,25 +47,33 @@
     {
       "id": "best-quality",
       "question": "最高品質で選ぶなら",
-      "pick": "claude",
+      "pick": "chatgpt",
       "runner_up": [
-        "gemini"
+        "gemini",
+        "claude"
       ],
-      "answer": "LMArena の創作部門で Claude Fable 5.2 (Max) が1525で1位、Claude Opus 5.5 も3位。日本語部門でも Claude Fable 5.1 が1位、Opus 5.5 が2位です（2026年11月22日更新）。",
+      "answer": "LMArena の創作部門で GPT-6.3 Astra (Max) が1547で1位、Gemini 4 Carbon (High) が1545で2位、Claude Fable 5.2 (Max) が1527で3位です。日本語部門では Gemini 4 Neon (xHigh) が1588で1位、Claude Fable 5.1 が2位（2026年12月23日更新）。GPT-6.3 Astra は ChatGPT の Plus 以上で順次提供されています。",
       "evidence": [
         {
           "kind": "third_party",
           "name": "LMArena Text Arena（Creative Writing）",
           "url": "https://arena.ai/leaderboard/text/creative-writing",
-          "date": "2026-12-09",
-          "note": "1位 Claude Fable 5.2 (Max) 1525、2位 Gemini 4 Argon (High) 1521、3位 Claude Opus 5.5 (High) 1518、4位 Gemini 4 Carbon (High) 1518（2026-11-22更新）"
+          "date": "2026-12-24",
+          "note": "1位 GPT-6.3 Astra (Max) 1547、2位 Gemini 4 Carbon (High) 1545、3位 Claude Fable 5.2 (Max) 1527、4位 Gemini 4 Argon (High) 1526（2026-12-23更新）"
         },
         {
           "kind": "third_party",
           "name": "LMArena Text Arena（日本語）",
           "url": "https://arena.ai/leaderboard/text/japanese",
-          "date": "2026-12-09",
-          "note": "1位 Claude Fable 5.1 (Max) 1551、2位 Claude Opus 5.5 (High) 1530、3位 Gemini 4 Argon (High) 1523（2026-11-22更新）"
+          "date": "2026-12-24",
+          "note": "1位 Gemini 4 Neon (xHigh) 1588、2位 Claude Fable 5.1 (Max) 1558、3位 Gemini 4 Carbon (High) 1534。GPT の最上位は GPT-5.5 (High) で10位（2026-12-23更新）"
+        },
+        {
+          "kind": "official",
+          "name": "ChatGPT リリースノート",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "date": "2026-12-24",
+          "note": "2026-12-11 GPT-6.3 Astra を Work と Codex で公開。Plus・Pro・Business・Enterprise・Edu に段階的に提供"
         }
       ]
     },
@@ -77,21 +85,28 @@
         "claude",
         "chatgpt"
       ],
-      "answer": "Google AI Pro（月2,900円）なら Gemini 4 Neon に加え、Gmail と Google ドキュメントの中でも Gemini を使え、5TB のストレージも付きます。LMArena の創作部門では10位以内に Gemini のモデルが5つ入り、Gemini 4 Neon は5位です。",
+      "answer": "Google AI Pro（月2,900円）なら Gemini Neon に加え、Gmail と Google ドキュメントの中でも Gemini を使え、5TB のストレージも付きます。LMArena の日本語部門では Gemini 4 Neon が1位、創作部門でも5位です。",
       "evidence": [
         {
           "kind": "official",
           "name": "Google AI プラン",
           "url": "https://gemini.google/jp/subscriptions/?hl=ja",
-          "date": "2026-12-09",
-          "note": "Google AI Pro ￥2,900 JPY / 月、Gemini 4 Neon へのアクセス、Gemini in Gmail・Gemini in Google ドキュメント、5TB"
+          "date": "2026-12-24",
+          "note": "Google AI Pro ￥2,900 JPY / 月、Gemini Neon・Gemini Helium、Gemini in Gmail・Gemini in Google ドキュメント、5TB"
+        },
+        {
+          "kind": "third_party",
+          "name": "LMArena Text Arena（日本語）",
+          "url": "https://arena.ai/leaderboard/text/japanese",
+          "date": "2026-12-24",
+          "note": "1位 Gemini 4 Neon (xHigh) 1588（2026-12-23更新）"
         },
         {
           "kind": "third_party",
           "name": "LMArena Text Arena（Creative Writing）",
           "url": "https://arena.ai/leaderboard/text/creative-writing",
-          "date": "2026-12-09",
-          "note": "Gemini 4 Argon (High) 2位、Gemini 4 Carbon (High) 4位、Gemini 4 Neon (xHigh) 5位、Gemini 4 Hydrogen (xHigh) 8位、Gemini 3.8 Flash (High) 10位（2026-11-22更新）"
+          "date": "2026-12-24",
+          "note": "Gemini 4 Carbon (High) 2位、Gemini 4 Argon (High) 4位、Gemini 4 Neon (xHigh) 5位、Gemini Helium (xHigh) 7位、Gemini 4 Hydrogen (xHigh) 9位（2026-12-23更新）"
         }
       ]
     },
@@ -103,28 +118,35 @@
         "gemini",
         "shodo"
       ],
-      "answer": "Claude の無料版は Sonnet と Haiku で、文書やスライドを作る Claude Docs・Slides も使えます。Gemini の無料版は Gemini 4 Hydrogen に Canvas と Deep Research。校正だけなら Shodo の無料プランで1回1万文字まで直せます。",
+      "answer": "Claude の無料版は Sonnet 5.6 が既定で、文書やスライドを作る Claude Docs・Slides・Sheets も使えます。Gemini の無料版はモデルの自動選択で Canvas と Deep Research も使えます。校正だけなら Shodo の無料プランで1回1万文字まで直せます。",
       "evidence": [
         {
           "kind": "official",
           "name": "Claude 料金ページ",
           "url": "https://claude.com/pricing",
-          "date": "2026-12-09",
-          "note": "Free：Chat on web, desktop, and mobile、Claude Design, Slides, Docs。モデルは Sonnet と Haiku"
+          "date": "2026-12-24",
+          "note": "Free：Chat on web, desktop, and mobile、Claude Design, Slides, Docs, Sheets, and Whiteboards。モデルは Sonnet と Haiku"
         },
         {
           "kind": "official",
           "name": "Google AI プラン",
           "url": "https://gemini.google/jp/subscriptions/?hl=ja",
-          "date": "2026-12-09",
-          "note": "無料：Gemini 4 Hydrogen を利用可能、画像の生成と編集、Deep Research、Gemini Live、Canvas"
+          "date": "2026-12-24",
+          "note": "無料：モデルの自動選択、画像の生成と編集、Deep Research、Gemini Live、Canvas、Skills"
         },
         {
           "kind": "official",
           "name": "Shodo 料金",
           "url": "https://shodo.ink/pricing/",
-          "date": "2026-12-09",
+          "date": "2026-12-24",
           "note": "ベーシック（永年無料）：文章校正 1万文字まで/回、生成AI校正（週間制限あり）"
+        },
+        {
+          "kind": "official",
+          "name": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "date": "2026-12-24",
+          "note": "Sonnet 5.6 が Free プランの新しい既定モデル（2026-12-21）"
         }
       ]
     },
@@ -134,9 +156,9 @@
       "pick": "typoless",
       "runner_up": [
         "shodo",
-        "claude"
+        "gemini"
       ],
-      "answer": "日本語の校正なら Typoless。朝日新聞社の記事校正の履歴で学習した AI と21万件超の校正ルール辞書で、誤りやすい日本語や同音異義語の修正候補を示し、入力した文章は AI の学習に使いません。一から書く文章の評価では、LMArena の日本語部門で Claude Fable 5.1 が1位、Claude Opus 5.5 が2位です。",
+      "answer": "日本語の校正なら Typoless。朝日新聞社の記事校正の履歴で学習した AI と21万件超の校正ルール辞書で、誤りやすい日本語や同音異義語の修正候補を示し、入力した文章は AI の学習に使いません。一から書く文章の評価では、LMArena の日本語部門で Gemini 4 Neon が1位、Claude Fable 5.1 が2位です。",
       "evidence": [
         {
           "kind": "official",
@@ -156,8 +178,8 @@
           "kind": "third_party",
           "name": "LMArena Text Arena（日本語）",
           "url": "https://arena.ai/leaderboard/text/japanese",
-          "date": "2026-12-09",
-          "note": "1位 Claude Fable 5.1 (Max) 1551、2位 Claude Opus 5.5 (High) 1530（2026-11-22更新）"
+          "date": "2026-12-24",
+          "note": "1位 Gemini 4 Neon (xHigh) 1588、2位 Claude Fable 5.1 (Max) 1558（2026-12-23更新）"
         }
       ]
     },
@@ -175,14 +197,14 @@
           "kind": "official",
           "name": "Microsoft 365 Copilot のプランと価格",
           "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing",
-          "date": "2026-12-09",
+          "date": "2026-12-24",
           "note": "Microsoft 365 Business Standard と Microsoft 365 Copilot Business ¥3,523 ユーザー/月相当、年払い（税抜）"
         },
         {
           "kind": "official",
           "name": "Microsoft Copilot のデータ、プライバシー、セキュリティ",
           "url": "https://learn.microsoft.com/ja-jp/copilot/microsoft-365/microsoft-365-copilot-privacy",
-          "date": "2026-12-09",
+          "date": "2026-12-24",
           "note": "Microsoft Graph 経由でアクセスされるプロンプト、応答、データは基礎 LLM のトレーニングには使用されない"
         },
         {
@@ -222,10 +244,10 @@
         "gpt-6-luna"
       ],
       "latest": {
-        "name": "GPT-6.2 Sol",
-        "released": "2026-11-17",
+        "name": "GPT-6.3 Astra",
+        "released": "2026-12-11",
         "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "access": [
         "web",
@@ -234,21 +256,21 @@
         "extension"
       ],
       "strengths": [
+        "LMArena 創作部門で GPT-6.3 Astra が1位",
         "Word・Excel 向けの拡張機能（Plus 以上）",
-        "無料版でもテキストチャットは無制限",
-        "円建て。Go（月1,400円）から選べる"
+        "無料版でもテキストチャットは無制限"
       ],
       "weaknesses": [
-        "無料版と Go では GPT-6 系モデルを使えない",
-        "LMArena 日本語で GPT-6 Astra は66位"
+        "LMArena 日本語の GPT 最上位は GPT-5.5（10位）",
+        "GPT-6.3 Astra は Plus 以上で順次提供"
       ],
-      "editorial_take": "無料で始めやすく、Plus なら Word 向けの拡張機能も使える。日本語の文章の評価（LMArena）では Claude・Gemini が上位。",
+      "editorial_take": "Plus 以上で GPT-6.3 Astra（LMArena 創作部門1位）と Word 向けの拡張機能が使える。日本語部門では Gemini・Claude が上位。",
       "pricing": {
         "free": {
           "available": true,
           "detail": "GPT-6 でのテキストチャットは無制限（GPT-6 Luna）。アップロード・画像作成・Deep Research などは上限あり",
           "source_url": "https://chatgpt.com/ja-JP/pricing/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-24"
         },
         "plans": [
           {
@@ -267,7 +289,7 @@
             "currency": "JPY",
             "per": "month",
             "as_shown": "￥3,000 / 月",
-            "detail": "GPT-6 Astra・GPT-6.1 Sol（上限あり）、Excel・Word・PowerPoint 向けの拡張機能、プロジェクト",
+            "detail": "GPT-6.3 を含む高度な推論モデル、Codex などの上限拡大、ライブビデオ付きの音声モード、Excel・Word・PowerPoint 向けの拡張機能",
             "source_url": "https://chatgpt.com/ja-JP/pricing/",
             "checked": "2026-10-01"
           },
@@ -293,34 +315,34 @@
           }
         ],
         "jpy_official": true,
-        "note": "日本からの表示は円建て（チャットAIガイドと同じ料金ページ）。"
+        "note": "日本からの表示は円建て（チャットAIガイドと同じ料金ページ）。米国から開くとドル表示（Go $8、Plus $20、Pro $100 から）で、2026-12-24 は円建ての表示を確認できなかった。"
       },
       "japanese": {
         "ui": "yes",
         "output": "yes",
         "note": "ヘルプの対応言語一覧に日本語。料金ページも日本語・円で表示",
         "source_url": "https://help.openai.com/en/articles/8357869-how-to-change-your-language-setting-in-chatgpt",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "commercial_use": {
         "value": "yes",
         "note": "利用規約で出力の権利は利用者に帰属（OpenAI が権利を譲渡）。出力を人が作ったと偽ることは禁止",
         "source_url": "https://openai.com/policies/terms-of-use/",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "個人プランは設定「すべての人のためにモデルを改善する」をオフにすると、新しい会話は学習に使われない。Business・Enterprise は既定で学習に使わない",
         "source_url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "availability_japan": {
         "value": "yes",
         "note": "公式の提供国一覧に日本",
         "source_url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
-      "checked": "2026-10-01",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -341,10 +363,10 @@
         "claude-fable-5-1"
       ],
       "latest": {
-        "name": "Claude Fable 5.2",
-        "released": "2026-11-09",
-        "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "checked": "2026-12-09"
+        "name": "Claude Opus 5.6・Claude Sonnet 5.6",
+        "released": "2026-12-21",
+        "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "checked": "2026-12-24"
       },
       "access": [
         "web",
@@ -352,21 +374,21 @@
         "desktop"
       ],
       "strengths": [
-        "LMArena 創作部門で Fable 5.2 が1位",
-        "日本語部門の1・2位は Fable 5.1・Opus 5.5",
+        "LMArena 日本語部門で Fable 5.1 が2位",
+        "創作部門で Fable 5.2 が3位",
         "指定した文章ルールに従う（公式発表）"
       ],
       "weaknesses": [
         "無料版では Opus を使えない（Sonnet・Haiku）",
         "Fable は Pro では追加クレジットで利用"
       ],
-      "editorial_take": "文章の質で選ぶなら最有力。Pro で Opus 5.5 と Word・Outlook 連携（Claude for Microsoft 365）が使える。",
+      "editorial_take": "LMArena の日本語部門で Fable 5.1 が2位、創作部門で Fable 5.2 が3位。Pro で Opus と Word・Outlook 連携（Claude for Microsoft 365）が使える。",
       "pricing": {
         "free": {
           "available": true,
-          "detail": "Web・デスクトップ・モバイルでチャット、ファイル作成、メモリ、Claude Design・Slides・Docs。モデルは Sonnet と Haiku",
+          "detail": "Web・デスクトップ・モバイルでチャット、ファイル作成、メモリ、Claude Design・Slides・Docs・Sheets・Whiteboards。モデルは Sonnet と Haiku（既定は Sonnet 5.6）",
           "source_url": "https://claude.com/pricing",
-          "checked": "2026-12-09"
+          "checked": "2026-12-24"
         },
         "plans": [
           {
@@ -375,9 +397,9 @@
             "currency": "USD",
             "per": "month",
             "as_shown": "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.",
-            "detail": "Opus・Sonnet・Haiku、Claude in Chrome・Microsoft 365、Claude Code、Projects、Claude Data（Sheets・Whiteboards、ベータ）。Fable は利用クレジットで",
+            "detail": "Opus・Sonnet・Haiku、Claude in Chrome・Microsoft 365、Claude Code・Claude Duet・Claude Science、Projects。Fable は利用クレジットで",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Max",
@@ -387,7 +409,7 @@
             "as_shown": "$100 Per month",
             "detail": "Pro の5倍の利用量。Fable は週の利用上限の50%まで。Claude Platform の API クレジット月$100。月払いのみ",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Ultra",
@@ -397,7 +419,7 @@
             "as_shown": "$200 Per month",
             "detail": "Pro の10倍の週間利用量、5時間ごとの上限なし（本人確認済みのアカウント）。Fable は週の利用上限の50%まで。API クレジット月$200。月払いのみ",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Team（標準シート）",
@@ -407,7 +429,7 @@
             "as_shown": "$20 Per seat / month if billed annually. $25 if billed monthly.",
             "detail": "2〜150人。既定でコンテンツを学習に使わない。プレミアムシートは $100（年払い）・$125（月払い）",
             "source_url": "https://claude.com/pricing",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           }
         ],
         "jpy_official": false,
@@ -418,27 +440,27 @@
         "output": "yes",
         "note": "ヘルプの対応言語に日本語。表示言語を変えても、会話は使った言語で返す",
         "source_url": "https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "commercial_use": {
         "value": "yes",
         "note": "消費者向け規約で出力の権利を利用者に譲渡（4条）",
         "source_url": "https://www.anthropic.com/legal/consumer-terms",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "Free・Pro・Max は設定で学習利用をオフにできる（Opt-out）。Team・Enterprise は既定で学習に使わない",
         "source_url": "https://claude.com/pricing",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "availability_japan": {
         "value": "yes",
         "note": "公式の提供国・地域一覧に日本",
         "source_url": "https://www.anthropic.com/supported-countries",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -458,10 +480,10 @@
         "gemini-3-8-flash"
       ],
       "latest": {
-        "name": "Gemini 4 Carbon",
-        "released": "2026-11-10",
-        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-        "checked": "2026-12-09"
+        "name": "Gemini Helium",
+        "released": "2026-12-18",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "checked": "2026-12-24"
       },
       "access": [
         "web",
@@ -469,8 +491,8 @@
         "desktop"
       ],
       "strengths": [
+        "LMArena 日本語部門で 4 Neon が1位",
         "AI Pro で Gmail・ドキュメント内でも使える",
-        "LMArena 創作部門の10位内に Gemini が5つ",
         "無料版でも Canvas と Deep Research"
       ],
       "weaknesses": [
@@ -481,9 +503,9 @@
       "pricing": {
         "free": {
           "available": true,
-          "detail": "Gemini 4 Hydrogen モデル（自動モデル選択）、画像の生成と編集、Deep Research、Gemini Live、Canvas、Skills",
+          "detail": "モデルの自動選択（必要に応じて Gemini Helium）、画像の生成と編集、Deep Research、Gemini Live、Canvas、Skills、Gemini Notebook",
           "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-          "checked": "2026-12-09"
+          "checked": "2026-12-24"
         },
         "plans": [
           {
@@ -492,9 +514,9 @@
             "currency": "JPY",
             "per": "month",
             "as_shown": "￥725 JPY / 月",
-            "detail": "Gemini 4 Hydrogen モデル、無料版の2倍の使用量上限、Gemini in Gmail、400GB",
+            "detail": "Gemini Helium・Gemini Omni Flash（制限付き）、無料版の2倍の使用量上限、Gemini in Gmail、400GB",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Google AI Pro",
@@ -502,9 +524,9 @@
             "currency": "JPY",
             "per": "month",
             "as_shown": "￥2,900 JPY / 月",
-            "detail": "Gemini 4 Neon・Gemini 4 Hydrogen モデル、無料版の4倍の使用量上限、Gemini in Gmail・Google ドキュメント、5TB",
+            "detail": "Gemini Neon・Gemini Helium・Gemini Omni Flash、AI モードの Gemini Carbon、無料版の4倍の使用量上限、Gemini in Gmail・Google ドキュメント、5TB",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Google AI Ultra",
@@ -512,9 +534,9 @@
             "currency": "JPY",
             "per": "month",
             "as_shown": "最小構成価格: ￥14,500 JPY/月",
-            "detail": "最小構成価格。Gemini 4 Carbon・Gemini 4 Neon、AI Pro の5倍の使用量上限、20TB から。20倍プランは ￥32,000 JPY /月",
+            "detail": "最小構成価格。Gemini Carbon・Gemini Neon・Gemini Helium、AI Pro の5倍の使用量上限、20TB から。20倍プランは ￥32,000 JPY /月",
             "source_url": "https://gemini.google/jp/subscriptions/?hl=ja",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Google Workspace Business Standard",
@@ -535,27 +557,27 @@
         "output": "yes",
         "note": "Gemini ウェブアプリの対応言語一覧に日本語",
         "source_url": "https://support.google.com/gemini/answer/13575153?hl=en",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "commercial_use": {
         "value": "yes",
         "note": "Google 利用規約で、生成されたオリジナルのコンテンツの所有権を Google は主張しない。生成AI禁止使用ポリシーの遵守が条件",
         "source_url": "https://policies.google.com/terms?hl=en",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "個人の Google アカウントでは「履歴（History）」がオンのとき、会話がサービス改善に使われ、設定によっては生成AIモデルの学習にも使われる（一部は人が確認）。オフにすると、フィードバックを送らない限り今後の会話は学習に使われない（約2か月は保持）。仕事用・学校用アカウントは別のデータ取扱い条件（Google Workspace は許可なく学習に使わない）",
         "source_url": "https://support.google.com/gemini/answer/13594961?hl=en",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "availability_japan": {
         "value": "yes",
         "note": "Gemini ウェブアプリの対応国一覧に日本",
         "source_url": "https://support.google.com/gemini/answer/13575153?hl=en",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
-      "checked": "2026-10-01",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -591,7 +613,7 @@
           "available": true,
           "detail": "機能と使用量が限定された Copilot を無料で提供",
           "source_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals",
-          "checked": "2026-12-09"
+          "checked": "2026-12-24"
         },
         "plans": [
           {
@@ -602,7 +624,7 @@
             "as_shown": "¥2,130 /月",
             "detail": "1人用。Copilot 搭載の Word・Excel・PowerPoint・Outlook。年払いは ¥21,300/年",
             "source_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Microsoft 365 Premium",
@@ -612,7 +634,7 @@
             "as_shown": "¥3,200 /月",
             "detail": "より高い AI 使用上限、リサーチや分析を代行するエージェント機能",
             "source_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Microsoft 365 Pro",
@@ -622,7 +644,7 @@
             "as_shown": "¥16,000/月",
             "detail": "最も高い利用上限。月額請求のみ",
             "source_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Microsoft 365 Business Standard と Microsoft 365 Copilot Business",
@@ -632,7 +654,7 @@
             "as_shown": "¥3,523 ユーザー/月相当、年払い（価格には消費税は含まれていません）",
             "detail": "Word・Excel・PowerPoint・Outlook・Teams のアプリ内の Copilot。月払いは ¥4,228",
             "source_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Microsoft 365 Copilot Business（アドオン）",
@@ -642,7 +664,7 @@
             "as_shown": "¥3,148 ユーザー/月相当、年払い（2026年12月31日まで初年度 ¥2,698。税抜）",
             "detail": "既存の Microsoft 365 法人プランに追加。月払いは ¥3,778",
             "source_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           }
         ],
         "jpy_official": true,
@@ -653,27 +675,27 @@
         "output": "yes",
         "note": "プロンプトと応答の対応言語一覧に日本語。アプリ画面の言語の記載はこのページになし",
         "source_url": "https://support.microsoft.com/en-au/microsoft-365-copilot/supported-languages-for-microsoft-365-copilot",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "commercial_use": {
         "value": "conditional",
         "note": "個人向け Copilot 利用規約は「自分の個人的な利用に限る」。業務では一般法人向けプラン（Microsoft は出力の所有権を主張しないと Microsoft Learn に記載）を使う",
         "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "法人向け：Microsoft Graph 経由でアクセスされるプロンプト・応答・データは基礎 LLM のトレーニングに使用しない（個人向けアプリはチャットAIガイド参照）",
         "source_url": "https://learn.microsoft.com/ja-jp/copilot/microsoft-365/microsoft-365-copilot-privacy",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "availability_japan": {
         "value": "yes",
         "note": "日本向けに円建ての個人・法人プランを表示",
         "source_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -707,8 +729,8 @@
         "free": {
           "available": true,
           "detail": "Notion AI の体験版（限られた数の無料のAI回答）",
-          "source_url": "https://www.notion.com/ja/pricing",
-          "checked": "2026-12-09"
+          "source_url": "https://www.notion.com/ja/help/notion-ai-faqs",
+          "checked": "2026-12-24"
         },
         "plans": [
           {
@@ -738,7 +760,7 @@
             "as_shown": "カスタム料金（要問い合わせ）",
             "detail": "LLM プロバイダーによるゼロデータ保持、SCIM、監査ログ",
             "source_url": "https://www.notion.com/ja/pricing",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           }
         ],
         "jpy_official": true,
@@ -750,7 +772,7 @@
           "as_shown": "$10 per 1,000 credits.",
           "detail": "ビジネス・エンタープライズのアドオン（カスタムエージェント・Workers、消費の多いモデルなどに使う）。年次購入は $13",
           "source_url": "https://www.notion.com/help/what-are-notion-credits",
-          "checked": "2026-12-09"
+          "checked": "2026-12-24"
         }
       },
       "japanese": {
@@ -758,19 +780,19 @@
         "output": "unknown",
         "note": "料金ページとヘルプは日本語。Notion AI が対応する言語の一覧は見つからず",
         "source_url": "https://www.notion.com/ja/help/notion-ai-faqs",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "commercial_use": {
         "value": "yes",
         "note": "Notion は入力と生成された出力の所有権を主張しない。Notion AI 補足規約で入力と出力は利用者の顧客データ。コンテンツ利用ポリシーが AI の生成物にも適用される",
-        "source_url": "https://www.notion.com/help/notion-ai-security-practices",
-        "checked": "2026-12-09"
+        "source_url": "https://www.notion.com/ja/help/notion-ai-security-practices",
+        "checked": "2026-12-24"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "Notion と AI サブプロセッサーは既定でユーザーデータをモデルの学習に使わない。エンタープライズ以外は LLM プロバイダーが最大30日保持",
         "source_url": "https://www.notion.com/ja/help/notion-ai-security-practices",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "availability_japan": {
         "value": "yes",
@@ -778,7 +800,7 @@
         "source_url": "https://www.notion.com/ja/pricing",
         "checked": "2026-10-01"
       },
-      "checked": "2026-10-01",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -868,7 +890,7 @@
         "source_url": "https://typoless.asahi.com/price/",
         "checked": "2026-10-15"
       },
-      "checked": "2026-10-01",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -902,7 +924,7 @@
           "available": true,
           "detail": "文章校正（1万文字まで/回）、生成AI校正（週間制限あり）、記事の執筆・共有",
           "source_url": "https://shodo.ink/pricing/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-24"
         },
         "plans": [
           {
@@ -913,7 +935,7 @@
             "as_shown": "税込 1,000 円 / 月",
             "detail": "1回4万文字、Word アドイン、Docs アドオン、ブラウザ拡張、表記ゆれ・二重敬語の検知",
             "source_url": "https://shodo.ink/pricing/",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "マックス",
@@ -923,7 +945,7 @@
             "as_shown": "税込 5,000 円 / 月",
             "detail": "1回10万文字、生成AI校正の制限を5倍に緩和、AI校閲、PDF校正",
             "source_url": "https://shodo.ink/pricing/",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "ビジネス",
@@ -933,7 +955,7 @@
             "as_shown": "税込 2,000 円 / 名様 / 月",
             "detail": "3名から。AI校閲、PDF校正、My辞書、Slack への通知、優先サポート",
             "source_url": "https://shodo.ink/pricing/",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           }
         ],
         "jpy_official": true,
@@ -944,21 +966,21 @@
         "output": "yes",
         "note": "日本語の校正専用サービス",
         "source_url": "https://shodo.ink/pricing/",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "無料・有料プランに関係なく、投稿した文章を AI の学習に使わない（料金ページのよくある質問）",
         "source_url": "https://shodo.ink/pricing/",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
       "availability_japan": {
         "value": "yes",
         "note": "国内向けに円建て・税込で提供",
         "source_url": "https://shodo.ink/pricing/",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -998,7 +1020,7 @@
         "source_url": "https://support.deepl.com/hc/articles/6318834492700",
         "checked": "2026-10-01"
       },
-      "checked": "2026-10-01",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -1025,7 +1047,7 @@
           "available": true,
           "detail": "スペル・文法の修正、トーンの確認、AIプロンプト月100回",
           "source_url": "https://www.grammarly.com/plans",
-          "checked": "2026-12-09"
+          "checked": "2026-12-24"
         },
         "plans": [
           {
@@ -1036,7 +1058,7 @@
             "as_shown": "$12 USD",
             "detail": "文の書き直し、トーン調整、盗用・AI生成文の検出、AIプロンプト月2,000回",
             "source_url": "https://www.grammarly.com/plans",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           }
         ],
         "jpy_official": false,
@@ -1047,9 +1069,9 @@
         "output": "partial",
         "note": "提案の対応言語に Japanese。段落単位の書き直しはスペイン語・フランス語など6言語のみ",
         "source_url": "https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English",
-        "checked": "2026-12-09"
+        "checked": "2026-12-24"
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -1073,7 +1095,7 @@
           "available": true,
           "detail": "毎月10クレジット",
           "source_url": "https://lp.ai-copywriter.jp/",
-          "checked": "2026-12-09"
+          "checked": "2026-12-24"
         },
         "plans": [
           {
@@ -1084,7 +1106,7 @@
             "as_shown": "¥3,000〜/月",
             "detail": "100クレジット。クレジットの追加購入可",
             "source_url": "https://lp.ai-copywriter.jp/",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           },
           {
             "name": "Pro",
@@ -1094,13 +1116,13 @@
             "as_shown": "¥9,800/月",
             "detail": "無制限使い放題",
             "source_url": "https://lp.ai-copywriter.jp/",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           }
         ],
         "jpy_official": true,
         "note": ""
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -1129,13 +1151,13 @@
             "as_shown": "$59/month per seat（年払い。月払いは $69）",
             "detail": "7日間の無料トライアル",
             "source_url": "https://www.jasper.ai/pricing",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           }
         ],
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-24",
       "retired_note": ""
     },
     {
@@ -1164,13 +1186,13 @@
             "as_shown": "$24/month（年払い。月払いは $29）",
             "detail": "5シート、チャットの文字数無制限",
             "source_url": "https://www.copy.ai/prices",
-            "checked": "2026-12-09"
+            "checked": "2026-12-24"
           }
         ],
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-12-09",
+      "checked": "2026-12-24",
       "retired_note": ""
     }
   ],
@@ -1213,8 +1235,8 @@
       "operator": "LMArena",
       "url": "https://arena.ai/leaderboard/text/creative-writing",
       "what": "創作・文章作成の依頼に限った、利用者の一対比較によるスコア",
-      "snapshot": "1位 Claude Fable 5.2 (Max) 1525、2位 Gemini 4 Argon (High) 1521、3位 Claude Opus 5.5 (High) 1518、4位 Gemini 4 Carbon (High) 1518、5位 Gemini 4 Neon (xHigh) 1504、6位 Claude Fable 5 (High) 1501、7位 Claude Opus 4.6 (High) 1498、8位 Gemini 4 Hydrogen (xHigh) 1492、9位 Claude Fable 5.1 (Max) 1492、10位 Gemini 3.8 Flash (High) 1490（2026-11-22更新・2026-12-09確認）",
-      "checked": "2026-12-09"
+      "snapshot": "1位 GPT-6.3 Astra (Max) 1547、2位 Gemini 4 Carbon (High) 1545、3位 Claude Fable 5.2 (Max) 1527、4位 Gemini 4 Argon (High) 1526、5位 Gemini 4 Neon (xHigh) 1519、6位 Claude Opus 5.5 (High) 1515、7位 Gemini Helium (xHigh) 1504、8位 Claude Fable 5 (High) 1502、9位 Gemini 4 Hydrogen (xHigh) 1502、10位 Claude Opus 4.6 (High) 1498（2026-12-23更新・2026-12-24確認）",
+      "checked": "2026-12-24"
     },
     {
       "id": "lmarena-text-japanese",
@@ -1222,18 +1244,18 @@
       "operator": "LMArena",
       "url": "https://arena.ai/leaderboard/text/japanese",
       "what": "日本語の対話に限った一対比較のスコア",
-      "snapshot": "1位 Claude Fable 5.1 (Max) 1551、2位 Claude Opus 5.5 (High) 1530、3位 Gemini 4 Argon (High) 1523、4位 Gemini 3.7 Flash (High) 1519、5位 Claude Fable 5 (High) 1519、6位 Gemini 3.8 Flash (High) 1517。GPT の最上位は GPT-5.5 (High) 1508 で10位（2026-11-22更新・2026-12-09確認）",
-      "checked": "2026-12-09"
+      "snapshot": "1位 Gemini 4 Neon (xHigh) 1588、2位 Claude Fable 5.1 (Max) 1558、3位 Gemini 4 Carbon (High) 1534、4位 Claude Opus 5.5 (High) 1528、5位 Gemini 4 Argon (High) 1528、6位 Gemini 3.7 Flash (High) 1521、7位 Claude Fable 5 (High) 1518、8位 Kimi K3 (Max) 1516。GPT の最上位は GPT-5.5 (High) 1507 で10位（2026-12-23更新・2026-12-24確認）",
+      "checked": "2026-12-24"
     }
   ],
   "faq": [
     {
       "q": "日本語の文章が一番うまいAIはどれですか？",
-      "a": "LMArena の日本語部門では Claude Fable 5.1（Max）が1位、Claude Opus 5.5（High）が2位、Gemini 4 Argon（High）が3位です（2026年11月22日更新）。上位のスコア差は小さいので、社内の定型文（謝罪メール・提案の要約など）を同じ指示で書かせて比べるのが確実です。"
+      "a": "LMArena の日本語部門では Gemini 4 Neon（xHigh）が1位、Claude Fable 5.1（Max）が2位、Gemini 4 Carbon（High）が3位です（2026年12月23日更新）。上位のスコア差は小さいので、社内の定型文（謝罪メール・提案の要約など）を同じ指示で書かせて比べるのが確実です。"
     },
     {
       "q": "無料で使える文章作成AIは？",
-      "a": "Claude の無料版は Sonnet と Haiku に加え、文書やスライドを作る Claude Docs・Slides が使えます。Gemini の無料版は Gemini 4 Hydrogen と Canvas、ChatGPT の無料版は GPT-6 でのテキストチャットが無制限です（2026年12月9日確認）。校正なら Shodo の無料プランで1回1万文字まで、DeepL Write も有料アカウントなしで使えます（文字数の上限あり）。"
+      "a": "Claude の無料版は Sonnet（既定は Sonnet 5.6）と Haiku に加え、文書やスライドを作る Claude Docs・Slides が使えます。Gemini の無料版はモデルの自動選択と Canvas、ChatGPT の無料版は GPT-6 でのテキストチャットが無制限です（2026年12月24日確認）。校正なら Shodo の無料プランで1回1万文字まで、DeepL Write も有料アカウントなしで使えます（文字数の上限あり）。"
     },
     {
       "q": "社内の文書を入れても学習に使われませんか？",
@@ -1309,6 +1331,11 @@
     {
       "date": "2026-12-09",
       "text": "ChatGPT の最新モデルを GPT-6.2 Sol に、Google AI Pro のモデルを Gemini 4 Neon に、Gemini 無料版のモデルを Gemini 4 Hydrogen に更新。LMArena の順位を更新し、「最高品質で選ぶなら」の根拠を Claude Fable 5.2 の創作部門1位に差し替え",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "LMArena の順位を更新し、「最高品質で選ぶなら」を ChatGPT（GPT-6.3 Astra が創作部門1位）に変更。ChatGPT の最新モデルを GPT-6.3 Astra、Claude を Opus 5.6・Sonnet 5.6、Gemini を Gemini Helium に更新し、Claude・Gemini の無料版と各プランの内容も更新",
       "by": "reviewer"
     }
   ],
