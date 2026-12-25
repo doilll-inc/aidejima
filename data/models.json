@@ -2,6 +2,77 @@
   "_comment": "AIモデル図鑑（/models/）の元データ。記事で公式の料金・仕様を確認したときに記者が追加・更新する（公式ページで確認できた値だけ。不明な項目は入れない）。料金は100万トークンあたりの米ドル。context/max_output はトークン数。released は提供開始日（現地）。article は根拠になる当サイトの記事パス。status=current / deprecated / preview",
   "models": [
     {
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "tier": "最上位",
+      "released": "2026-12-11",
+      "input_per_m": 8.0,
+      "cached_input_per_m": 0.4,
+      "output_per_m": 40.0,
+      "context": 1050000,
+      "max_output": 128000,
+      "knowledge_cutoff": "2026-05-18",
+      "api_id": "gpt-6.3-astra",
+      "status": "current",
+      "note": "OpenAIが「最も難しいプロジェクト向けのフラッグシップ」とする最上位。単価はGPT-6.2 Astraと同じ。Batch は半額。Flex 非対応。データ所在地は米国・EUのみ",
+      "official_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "checked": "2026-12-25"
+    },
+    {
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "tier": "上位",
+      "released": "2026-12-21",
+      "input_per_m": 4.0,
+      "cached_input_per_m": 0.2,
+      "output_per_m": 20.0,
+      "context": 1000000,
+      "max_output": 128000,
+      "knowledge_cutoff": "2026-10",
+      "api_id": "claude-opus-5-6",
+      "status": "current",
+      "note": "長時間のエージェント型コーディングと知的作業向けで、Anthropicが大半の用途で最初に勧めるモデル。単価はOpus 5.5と同じ。30日間のデータ保持が必要（ゼロデータ保持は対象組織のみ）",
+      "official_url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "checked": "2026-12-25"
+    },
+    {
+      "slug": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "vendor": "Anthropic",
+      "tier": "中位",
+      "released": "2026-12-21",
+      "input_per_m": 2.0,
+      "cached_input_per_m": 0.1,
+      "output_per_m": 10.0,
+      "context": 1000000,
+      "max_output": 128000,
+      "knowledge_cutoff": "2026-10",
+      "api_id": "claude-sonnet-5-6",
+      "status": "current",
+      "note": "速さと性能の釣り合いを重視したモデル。単価はSonnet 5.5と同じで、キャッシュ読み込みは入力単価の5%",
+      "official_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "checked": "2026-12-25"
+    },
+    {
+      "slug": "gemini-helium",
+      "name": "Gemini Helium",
+      "vendor": "Google",
+      "tier": "中位",
+      "released": "2026-12-18",
+      "input_per_m": 1.5,
+      "cached_input_per_m": 0.075,
+      "output_per_m": 7.5,
+      "context": 1048576,
+      "max_output": 65536,
+      "api_id": "gemini-helium",
+      "status": "current",
+      "note": "大量処理向けの速いモデル。API の無料枠でも使える（無料枠の入出力は製品改善に使われる）。Batch は入力$0.75・出力$3.75",
+      "official_url": "https://aistudio.google.com/docs/models/gemini-helium",
+      "checked": "2026-12-25"
+    },
+    {
       "slug": "gpt-6-2-astra",
       "name": "GPT-6.2 Astra",
       "vendor": "OpenAI",
@@ -17,7 +88,7 @@
       "status": "current",
       "note": "OpenAIが「最も難しいプロジェクト向けの最も高性能なモデル」とする最上位。GPT-6 Astra（入力$10・出力$50）より安い。Batch は入力$4・出力$20。データ所在地は米国・EUのみ",
       "official_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gpt-6-2-sol",
@@ -35,7 +106,7 @@
       "status": "current",
       "note": "コーディングやエージェントなど日常業務向けの標準モデル。単価はGPT-6.1 Solと同じ。入力は最大92.2万トークン。Batch は入力$1・出力$5",
       "official_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "claude-fable-5-2",
@@ -53,7 +124,7 @@
       "status": "current",
       "note": "難しい推論や長時間のエージェント作業向けの最上位で、Claude Fable 5.1（入力$10・出力$50）より安い。キャッシュ読み込みは入力単価の2.5%。30日間のデータ保持が必要で、ゼロデータ保持では原則使えない",
       "official_url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gemini-4-hydrogen",
@@ -69,7 +140,7 @@
       "status": "current",
       "note": "エージェント処理や日常業務向けの高速・低価格モデル。100万トークンまで同じ単価。API の無料枠でも使える（無料枠の入出力は製品改善に使われる）。Batch は入力$0.75・出力$3.75",
       "official_url": "https://aistudio.google.com/docs/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "qwen4-max",
@@ -103,7 +174,7 @@
       "note": "GPT-5.6 Terraの後継。画面の読み取りとパソコン操作が得意な実務向けモデルで、APIの標準料金はGPT-5.6 Terraの半分。入力は最大92.2万トークン。ChatGPTではPlus・Pro・Enterprise・EduのChatGPT WorkとCodexで提供",
       "official_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
       "article": "/news/20261027-openai-gpt-6-1-terra/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gpt-6-1-sol",
@@ -122,7 +193,7 @@
       "note": "GPT-6 Solの改良版。27.2万トークン超の入力は入力2倍・出力1.5倍の単価。ChatGPTではChatGPT WorkとCodexで提供",
       "official_url": "https://openai.com/index/introducing-gpt-6-1-sol/",
       "article": "/news/20260930-openai-gpt-6-1-sol/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gpt-6-astra",
@@ -141,7 +212,7 @@
       "note": "GPT-6世代の最上位で、OpenAIは最も難しい研究用途に推奨。27.2万トークン超の入力は入力2倍・出力1.5倍の単価",
       "official_url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
       "article": "/news/20260930-openai-gpt-6-1-sol/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gpt-6-sol",
@@ -179,7 +250,7 @@
       "note": "GPT-6世代の軽量モデルで、大量処理向け。27.2万トークン超の入力は入力2倍・出力1.5倍の単価",
       "official_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "article": "/news/20260930-openai-gpt-6-1-sol/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "claude-fable-5-1",
@@ -197,7 +268,7 @@
       "status": "current",
       "note": "難しい推論や長時間のエージェント作業向けの最上位。キャッシュ読み込みは入力単価の2.5%で、100万トークンまで同じ単価",
       "official_url": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "claude-opus-5-5",
@@ -216,7 +287,7 @@
       "note": "Anthropicが大半の用途で最初に勧めるモデル。キャッシュ読み込みは入力単価の5%で、100万トークンまで同じ単価",
       "official_url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "article": "/news/20260930-claude-opus-5-5-prompting-guide/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "kimi-k3-1-pro",
@@ -233,7 +304,7 @@
       "note": "Kimi K3を追加訓練した改良版。2〜3倍速いHighspeed版（kimi-k3.1-pro-highspeed）は入力4ドル・出力20ドル。重みは11月4日までに公開予定",
       "official_url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
       "article": "/news/20261024-kimi-k3-1-pro-moonshot/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "claude-sonnet-5-5",
@@ -251,7 +322,7 @@
       "status": "current",
       "note": "速さと性能の釣り合いを重視したモデルで、100万トークンまで同じ単価。10月7日にキャッシュ読み込みを$0.20から$0.10に値下げ",
       "official_url": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "claude-haiku-5-5",
@@ -270,7 +341,7 @@
       "note": "Claudeで最も安く速い軽量モデル。単価は10万トークン以下の依頼のもので、超えると入力$0.50・出力$2.50・キャッシュ読み込み$0.05。Haikuで初めて考える量（effort）を選べる",
       "official_url": "https://www.anthropic.com/claude-haiku-5-5",
       "article": "/news/20261008-anthropic-claude-haiku-5-5/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "claude-haiku-4-5",
@@ -288,7 +359,7 @@
       "status": "current",
       "note": "Claudeで最も速い軽量モデル。別名claude-haiku-4-5は固定版claude-haiku-4-5-20251001を指す",
       "official_url": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gemini-4-carbon",
@@ -303,7 +374,7 @@
       "note": "2026年11月30日までの導入価格（入力$2・出力$10）は終了。Batch は入力$2・出力$10。10月28日の発表時はサイバー防御者のみに提供し、11月10日に Gemini API の有料枠で開発者向けに提供開始（無料枠では使えない）",
       "official_url": "https://aistudio.google.com/docs/pricing",
       "article": "/news/20261029-google-gemini-4-carbon/",
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "context": 1000000,
       "api_id": "gemini-4-carbon"
     },
@@ -321,7 +392,7 @@
       "status": "current",
       "note": "ソフトウェア開発・知識労働・科学向けに速く仕事を終えることを狙ったモデル。Gemini API の有料枠のみ（無料枠では使えない）。Google は Artificial Analysis の総合指数で3位（61、xhigh）と発表",
       "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gemini-4-argon",
@@ -336,10 +407,10 @@
       "max_output": 1000000,
       "api_id": "gemini-4-argon",
       "status": "deprecated",
-      "note": "廃止予定。2026年12月15日から要求は Gemini 4 Carbon に自動で切り替わり（Carbon の単価）、Google AI Studio でも選べなくなる。11月30日までの導入価格（入力$2・出力$10）は終わり、12月1日から入力$4・出力$20・キャッシュ$0.20。10月13日に一般公開",
-      "official_url": "https://aistudio.google.com/docs/pricing",
+      "note": "2026年12月15日に廃止され、要求は Gemini 4 Carbon（Carbon の単価）に自動で切り替わる。10月13日に一般公開",
+      "official_url": "https://aistudio.google.com/docs/changelog",
       "article": "/news/20261014-gemini-4-argon-gemini-app-ai-mode/",
-      "checked": "2026-11-18"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gemini-3-1-pro-preview",
@@ -373,7 +444,7 @@
       "status": "current",
       "note": "最も賢いFlashモデル。単価は2026年12月31日までのもので、2027年1月1日から入力$1.50・出力$7.50に上がる（無料枠あり）",
       "official_url": "https://aistudio.google.com/docs/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "gemini-3-5-flash-lite",
@@ -390,7 +461,7 @@
       "status": "current",
       "note": "大量処理やサブエージェント向けの低価格モデル（無料枠あり）",
       "official_url": "https://aistudio.google.com/docs/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "grok-4-7",
@@ -407,7 +478,7 @@
       "status": "current",
       "note": "xAI APIの旗艦モデル。入力が20万トークン以上のリクエストは全体が入力$4・出力$12の単価",
       "official_url": "https://docs.grok.com/developers/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "grok-build-0-1",
@@ -438,7 +509,7 @@
       "status": "current",
       "note": "道具の呼び出しと指示への追従に強い高速モデル。入力20万トークン以上は単価2倍、Batch APIは20%引き",
       "official_url": "https://docs.grok.com/developers/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "deepseek-v4-1-flash",
@@ -453,10 +524,10 @@
       "max_output": 384000,
       "api_id": "deepseek-flash",
       "status": "current",
-      "note": "10月17日から deepseek-flash は更新版 DeepSeek-V4.1-Flash-1017 を指す（料金は据え置き）。単価はピーク時間帯（日本時間の平日10〜13時・15〜19時、中国の祝日を除く）のもので、それ以外のオフピークは半額",
+      "note": "12月14日から deepseek-flash は更新版 DeepSeek-V4.1-Flash-1214 を指す（料金は据え置き）。単価はピーク時間帯（日本時間の平日10〜13時・15〜19時、中国の祝日を除く）のもので、それ以外のオフピークは半額",
       "official_url": "https://api-docs.deepseek.com/quick_start/pricing",
       "article": "/news/20261019-deepseek-v4-1-flash-1017-update/",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "deepseek-v4-pro",
@@ -472,7 +543,7 @@
       "status": "current",
       "note": "DeepSeek-V4-Pro-0813。単価はピーク時間帯のもので、オフピークは半額。画像入力には対応しない",
       "official_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "mistral-large-4",
@@ -488,7 +559,7 @@
       "status": "current",
       "note": "総パラメータ1兆（アクティブ490億）のマルチモーダルMoE。2026年11月5日に一般提供（GA）。単価は入力$0.7・キャッシュ入力$0.07・出力$2.1（2026年11月18日時点）",
       "official_url": "https://docs.mistral.ai/models/mistral-large-4-0",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "mistral-medium-3-5",
@@ -552,7 +623,7 @@
       "status": "current",
       "note": "2.4兆パラメータのMoEの旗艦。単価はシンガポール（国際）デプロイのもので、デプロイ先の地域により異なる",
       "official_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "qwen3-7-plus",
@@ -568,7 +639,7 @@
       "status": "current",
       "note": "シンガポール（国際）デプロイの定価（期間限定20%引きあり）で、25.6万トークン超の入力は入力$1.2・出力$4.8",
       "official_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     },
     {
       "slug": "qwen3-8-flash",
@@ -584,7 +655,7 @@
       "status": "current",
       "note": "低価格で速いマルチモーダルモデル。単価はシンガポール（国際）デプロイのもので、デプロイ先の地域により異なる",
       "official_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-      "checked": "2026-12-11"
+      "checked": "2026-12-25"
     }
   ]
 }

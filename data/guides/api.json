@@ -3,8 +3,8 @@
   "status": "published",
   "priority": 1,
   "created": "2026-09-30",
-  "updated": "2026-12-11",
-  "last_reviewed": "2026-12-11",
+  "updated": "2026-12-25",
+  "last_reviewed": "2026-12-25",
   "title": "AI API（LLM）の料金比較と選び方",
   "short_name": "AI API",
   "seo": {
@@ -35,28 +35,28 @@
         "openai-api",
         "google-gemini-api"
       ],
-      "answer": "Artificial Analysis の総合指数では Claude Fable 5.2 が65で首位、OpenAI の GPT-6.2 Astra と11月18日公開の Gemini 4 Neon が62で続きます（2026年12月11日時点）。Fable 5.2 は入力 $8・出力 $40 と高く、指数59の Claude Opus 5.5（入力 $4・出力 $20）や、指数62で入力 $3・出力 $15 の Gemini 4 Neon も選択肢です。",
+      "answer": "Artificial Analysis の総合指数では、12月21日公開の Claude Opus 5.6 が65で首位、Claude Fable 5.2 が62、OpenAI の GPT-6.3 Astra が61で続きます（2026年12月25日時点）。Opus 5.6 は入力 $4・出力 $20 で、Fable 5.2（入力 $8・出力 $40）の半額です。Google では Gemini 4 Neon（指数59、入力 $3・出力 $15）が最上位です。",
       "evidence": [
         {
           "kind": "third_party",
           "name": "Artificial Analysis Intelligence Index",
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "date": "2026-12-11",
-          "note": "Claude Fable 5.2（Max, Default Fallback）65、GPT-6.2 Astra（Max）62、Gemini 4 Neon（Xhigh）62、Gemini 4 Carbon（High）60、Claude Opus 5.5（Max, Default Fallback）59、GPT-6.2 Sol（Max）57（2026-12-11時点）"
+          "date": "2026-12-25",
+          "note": "Claude Opus 5.6（Max, Default Fallback）65、Claude Fable 5.2（Max, Default Fallback）62、GPT-6.3 Astra（Max）61、Gemini 4 Neon（Xhigh）59、Claude Sonnet 5.6（Max, Default Fallback）59、Gemini 4 Carbon（High）55（2026-12-25時点）"
         },
         {
           "kind": "official",
           "name": "Claude Platform 料金",
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-          "date": "2026-12-11",
-          "note": "Claude Fable 5.2 は入力 $8・出力 $40、Claude Opus 5.5 は入力 $4・出力 $20（100万トークンあたり）"
+          "date": "2026-12-25",
+          "note": "Claude Opus 5.6 は入力 $4・出力 $20、Claude Fable 5.2 は入力 $8・出力 $40（100万トークンあたり）"
         },
         {
           "kind": "official",
           "name": "Gemini Developer API pricing",
           "url": "https://aistudio.google.com/docs/pricing",
-          "date": "2026-12-11",
-          "note": "Gemini 4 Neon は入力 $3.00・出力 $15.00（有料枠のみ）。Gemini 4 Carbon は入力 $4.00・出力 $20.00"
+          "date": "2026-12-25",
+          "note": "Gemini 4 Neon は入力 $3.00・出力 $15.00（有料枠のみ）"
         }
       ]
     },
@@ -68,27 +68,27 @@
         "deepseek-api",
         "google-gemini-api"
       ],
-      "answer": "GPT-6.2 Sol（max）は総合指数57で、指数の評価にかかった1タスクあたりの費用は$1.01と、首位の Claude Fable 5.2（$26.54）の約26分の1、Opus 5.5（$10.04）の約10分の1です。Batch を使えば単価は半額になります。もっと安く済ませるなら DeepSeek-V4.1-Flash-1017（指数32・$0.60）で、オフピーク時間帯は半額です。",
+      "answer": "GPT-6.2 Sol（max）は総合指数54で、指数の評価にかかった1タスクあたりの費用は$1.14と、首位の Claude Opus 5.6（$11.54）の約10分の1、Claude Fable 5.2（$32.67）の約29分の1です。Batch を使えば単価は半額になります。同じ OpenAI の GPT-6.1 Terra（指数47・$1.08）や、オフピーク時間帯が半額の DeepSeek-V4.1-Flash-1214（指数40・$1.17）も安く使えます。",
       "evidence": [
         {
           "kind": "third_party",
           "name": "Artificial Analysis Intelligence Index",
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "date": "2026-12-11",
-          "note": "Cost per Task：Claude Fable 5.2（Max, Default Fallback）$26.54、Claude Opus 5.5 $10.04、GPT-6.2 Astra（Max）$4.00、GPT-6.2 Sol（Max）$1.01、GPT-6.1 Terra（Max）$0.96、DeepSeek V4.1 Flash 1017（Max）$0.60（2026-12-11時点）"
+          "date": "2026-12-25",
+          "note": "Cost per Task：Claude Fable 5.2（Max, Default Fallback）$32.67、Claude Opus 5.6 $11.54、GPT-6.3 Astra（Max）$8.71、DeepSeek V4.1 Flash 1214（Max）$1.17、GPT-6.2 Sol（Max）$1.14、GPT-6.1 Terra（Max）$1.08（2026-12-25時点）"
         },
         {
           "kind": "official",
           "name": "OpenAI API 料金",
           "url": "https://developers.openai.com/api/docs/pricing",
-          "date": "2026-12-11",
+          "date": "2026-12-25",
           "note": "gpt-6.2-sol は Standard 入力 $2.00・出力 $10.00、Batch は入力 $1.00・出力 $5.00"
         },
         {
           "kind": "official",
           "name": "DeepSeek API 料金",
           "url": "https://api-docs.deepseek.com/quick_start/pricing",
-          "date": "2026-12-11",
+          "date": "2026-12-25",
           "note": "Off-peak rates are half of the peak rates"
         }
       ]
@@ -100,34 +100,34 @@
       "runner_up": [
         "openai-api"
       ],
-      "answer": "Gemini API の無料枠では Gemini 4 Hydrogen や Gemini 3.8 Flash の入出力が無料です（上限あり）。ただし無料枠の内容は製品の改善に使われ、人が読むこともあるので、機密情報は入れないでください。Anthropic は新規アカウントへの無料クレジットをやめ、Claude の Max・Ultra・Team の契約者に毎月 API クレジット（Max は$100）を付けています。",
+      "answer": "Gemini API の無料枠では Gemini 4 Hydrogen、12月18日に一般提供された Gemini Helium、Gemini 3.8 Flash の入出力が無料です（上限あり）。ただし無料枠の内容は製品の改善に使われ、人が読むこともあるので、機密情報は入れないでください。Anthropic は新規アカウントに無料クレジットを付けず、Claude の Max・Ultra・Team の契約者に毎月 API クレジット（Max は$100）を付けています。",
       "evidence": [
         {
           "kind": "official",
           "name": "Gemini API 料金",
           "url": "https://aistudio.google.com/docs/pricing",
-          "date": "2026-12-11",
-          "note": "Gemini 4 Hydrogen と Gemini 3.8 Flash の Free Tier は入力・出力とも Free of charge。無料枠は製品改善への利用が Yes"
+          "date": "2026-12-25",
+          "note": "Gemini 4 Hydrogen・Gemini Helium・Gemini 3.8 Flash の Free Tier は入力・出力とも Free of charge。無料枠は製品改善への利用が Yes"
         },
         {
           "kind": "official",
           "name": "Gemini API 追加利用規約",
           "url": "https://aistudio.google.com/docs/terms",
-          "date": "2026-12-11",
+          "date": "2026-12-25",
           "note": "Unpaid Services の入出力は製品と機械学習技術の改善に使い、人が読む場合がある"
         },
         {
           "kind": "official",
           "name": "Claude Platform 料金",
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-          "date": "2026-12-11",
+          "date": "2026-12-25",
           "note": "The Claude API has no free tier or self-serve trial, and new accounts don't include free credits"
         },
         {
           "kind": "official",
           "name": "OpenAI API のレート制限",
           "url": "https://developers.openai.com/api/docs/guides/rate-limits",
-          "date": "2026-12-11",
+          "date": "2026-12-25",
           "note": "Free：No payment; available to users in an allowed geography、Monthly usage limit $100"
         }
       ]
@@ -186,7 +186,7 @@
           "kind": "official",
           "name": "Foundry モデルのデータ・プライバシー・セキュリティ",
           "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy",
-          "date": "2026-12-11",
+          "date": "2026-12-25",
           "note": "プロンプトと出力は OpenAI などのモデル提供元に提供されず、基盤モデルの学習や製品改善に使われない。保存データは顧客指定の地域"
         },
         {
@@ -222,6 +222,7 @@
         "API"
       ],
       "model_slugs": [
+        "gpt-6-3-astra",
         "gpt-6-2-astra",
         "gpt-6-2-sol",
         "gpt-6-1-sol",
@@ -230,10 +231,10 @@
         "gpt-6-luna"
       ],
       "latest": {
-        "name": "GPT-6.2 Astra／GPT-6.2 Sol",
-        "released": "2026-11-17",
+        "name": "GPT-6.3 Astra",
+        "released": "2026-12-11",
         "source_url": "https://developers.openai.com/api/docs/changelog",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "access": [
         "api"
@@ -255,56 +256,56 @@
             "as_shown": "gpt-6.2-sol Batch：入力 $1.00・出力 $5.00（Standard $2.00・$10.00）",
             "detail": "非同期の一括処理。料金表の Batch 単価は各モデルとも Standard の半額",
             "source_url": "https://developers.openai.com/api/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Flex 処理",
             "as_shown": "gpt-6.1-sol Flex：入力 $1.00・出力 $5.00（Standard の半額）",
-            "detail": "応答が遅くてもよい処理向け。GPT-6.2 Astra・Sol は料金表に Flex の単価がない",
+            "detail": "応答が遅くてもよい処理向け。新しいモデルは Flex に対応しない方針で、GPT-6.3 Astra と GPT-6.2 Astra・Sol は料金表で Not supported",
             "source_url": "https://developers.openai.com/api/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "キャッシュ入力",
             "as_shown": "gpt-6.2-sol Cached input $0.10（Input $2.00）",
             "detail": "繰り返す文脈は入力単価の5%（GPT-6 Astra は10%）。キャッシュの書き込みは30分保持で1.25倍、12時間保持で2.5倍",
             "source_url": "https://developers.openai.com/api/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "バックグラウンド処理（2時間・8時間）",
             "as_shown": "2‑hour completion window: 30% below Standard ／ 8‑hour: 40% below Standard",
-            "detail": "Responses API の公開ベータ（2026年11月17日）。GPT-6.2 Astra・Sol、GPT-6.1 Terra、GPT-6 Luna が対象",
+            "detail": "Responses API の公開ベータ（2026年11月17日）。GPT-6.3 Astra、GPT-6.2 Astra・Sol、GPT-6.1 Terra、GPT-6 Luna が対象",
             "source_url": "https://developers.openai.com/api/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "利用上限の段階",
             "as_shown": "Build（$5 購入）月$500 ／ Launch（$100 購入）月$5,000 ／ Grow（$500 購入）月$200,000",
             "detail": "クレジットの累計購入額に応じて自動で昇格（2026年10月6日に5段階から3段階に整理）。無料の Free は月$100まで",
             "source_url": "https://developers.openai.com/api/docs/guides/rate-limits",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "支払い",
             "as_shown": "前払いクレジット（最低 $5、購入から1年で失効。2026年11月13日以降に日本で購入した分は180日）",
             "detail": "新規の API アカウントは前払い。月次請求の既存アカウントも前払い可。公式ヘルプ：Credits purchased in Japan after November 13, 2026 expire after 180 days",
             "source_url": "https://help.openai.com/en/articles/8264644-how-can-i-set-up-prepaid-billing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "データ所在地（日本）",
             "as_shown": "jp.api.openai.com：保存 Yes・処理は gpt-6-luna のみ Yes",
-            "detail": "2026年3月5日以降のモデルは単価10%増し。GPT-6.2 Astra・Sol と GPT-6.1 Sol・Terra は米国・EU のみ",
+            "detail": "2026年3月5日以降のモデルは単価10%増し。GPT-6.3 Astra、GPT-6.2 Astra・Sol と GPT-6.1 Sol・Terra は米国・EU のみ",
             "source_url": "https://developers.openai.com/api/docs/guides/data-residency",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "ChatGPT 契約者向けの API クレジット",
             "as_shown": "Pro: $100 / $200 / $500 per monthly billing period ／ Business: $20 per Standard seat・$100 per Premium seat（$500 cap）",
-            "detail": "ChatGPT Pro・Business の契約者が毎月受け取れる（契約7日以上、要手続き、繰り越しなし）。1つの API 組織にだけひも付け。Codex の API 利用には使えない",
+            "detail": "ChatGPT Pro・Business の契約者が毎月受け取れる（契約7日以上、要手続き、繰り越しなし）。年払いの Business は年最大$6,000。1つの API 組織にだけひも付け。Codex の API 利用には使えない",
             "source_url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           }
         ],
         "jpy_official": false,
@@ -314,21 +315,21 @@
         "value": "yes",
         "note": "サービス契約で出力は顧客が所有（4.1）。出力を OpenAI と競合するモデルの開発に使うことは禁止（3.3）",
         "source_url": "https://openai.com/policies/services-agreement/",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "2023年3月1日以降、API に送ったデータは学習に使わない（明示的に同意した場合を除く）。不正監視ログは最長30日保持。ゼロデータ保持は審査制",
         "source_url": "https://developers.openai.com/api/docs/guides/your-data",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "availability_japan": {
         "value": "yes",
         "note": "API の提供国一覧に日本",
         "source_url": "https://developers.openai.com/api/docs/supported-countries",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -347,10 +348,10 @@
       ],
       "model_slugs": [],
       "latest": {
-        "name": "Claude Fable 5.2",
-        "released": "2026-11-09",
-        "source_url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
-        "checked": "2026-12-11"
+        "name": "Claude Opus 5.6／Claude Sonnet 5.6",
+        "released": "2026-12-21",
+        "source_url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "checked": "2026-12-25"
       },
       "access": [
         "api"
@@ -370,54 +371,54 @@
           "available": false,
           "detail": "API の無料枠・無料トライアルはなく、新規アカウントに無料クレジットも付かない（料金ページの FAQ）。企業向けのトライアルは営業に相談",
           "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
-          "checked": "2026-12-11"
+          "checked": "2026-12-25"
         },
         "plans": [
           {
             "name": "Batch API",
             "as_shown": "Batch：入力・出力とも50%引き",
-            "detail": "Claude Opus 5.5 は入力 $2・出力 $10（標準 $4・$20）。キャッシュ割引と併用可",
+            "detail": "Claude Opus 5.6・5.5 は入力 $2・出力 $10（標準 $4・$20）。キャッシュ割引と併用可",
             "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "プロンプトキャッシュ",
-            "as_shown": "prompt cache reads cost 10% of the base input price (2.5% on Claude Fable 5.2 and Claude Fable 5.1, 5% on Claude Opus 5.5 and Claude Sonnet 5.5)",
-            "detail": "キャッシュ読み込みは入力単価の0.1倍（Fable 5.2・5.1 は0.025倍、Opus 5.5・Sonnet 5.5 は0.05倍）。5分キャッシュの書き込みは1.25倍、1時間は2倍",
+            "as_shown": "prompt cache reads cost 10% of the base input price (2.5% on Claude Fable 5.2 and Claude Fable 5.1, 5% on Claude Opus 5.6, Claude Opus 5.5, Claude Sonnet 5.6, and Claude Sonnet 5.5)",
+            "detail": "キャッシュ読み込みは入力単価の0.1倍（Fable 5.2・5.1 は0.025倍、Opus 5.6・5.5 と Sonnet 5.6・5.5 は0.05倍）。5分キャッシュの書き込みは1.25倍、1時間は2倍",
             "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "利用上限の段階",
             "as_shown": "Start 月$500 ／ Build 月$1,000 ／ Scale 月$200,000",
             "detail": "利用実績で自動昇格。Custom は上限なし（個別契約）",
             "source_url": "https://platform.claude.com/docs/en/api/rate-limits",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "推論の場所",
             "as_shown": "inference_geo：global（既定）か us（単価1.1倍）",
             "detail": "ワークスペースの所在地は現在 us のみ",
             "source_url": "https://platform.claude.com/docs/en/manage-claude/data-residency",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "消費税・請求書",
             "as_shown": "日本の顧客に消費税10%を別途課税（2026年4月1日から）",
             "detail": "適格請求書発行事業者に登録済み（Claude ヘルプセンター）",
             "source_url": "https://support.claude.com/en/articles/14051822-notice-regarding-consumption-tax-jct-for-japanese-customers",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Claude 契約者向けの API クレジット",
             "as_shown": "Max $100 USD ／ Ultra $200 USD ／ Team：Standard seat $20 USD・Premium seat $100 USD per seat（pooled, capped at $500 USD）",
             "detail": "Claude の Max・Ultra・Team の契約者が毎月受け取れる（契約7日以上、Console の組織とひも付け、繰り越しなし）。Claude API・Managed Agents・Agent SDK に使え、Claude Code や他社クラウド経由には使えない",
             "source_url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           }
         ],
         "jpy_official": false,
-        "note": "Amazon Bedrock・Google Cloud 経由の料金は各クラウドが別に定める（料金ページ）。"
+        "note": "Amazon Bedrock・Google Cloud 経由の料金は各クラウドが別に定める（料金ページ）。Claude Haiku 5.5 は10万トークンを超えるプロンプトだと入力 $0.50・出力 $2.50 に上がる。"
       },
       "japanese": {
         "ui": "yes",
@@ -430,21 +431,21 @@
         "value": "yes",
         "note": "商用規約で出力は顧客が所有し、Anthropic は権利を譲渡。競合製品の開発や競合モデルの学習には使えない",
         "source_url": "https://www.anthropic.com/legal/commercial-terms",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "商用規約で「Anthropic は顧客コンテンツでモデルを学習しない」と規定",
         "source_url": "https://www.anthropic.com/legal/commercial-terms",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "availability_japan": {
         "value": "yes",
         "note": "公式の提供国・地域一覧に日本",
         "source_url": "https://www.anthropic.com/supported-countries",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -465,13 +466,13 @@
         "gemini-4-neon",
         "gemini-4-hydrogen",
         "gemini-3-8-flash",
-        "gemini-4-argon"
+        "gemini-helium"
       ],
       "latest": {
-        "name": "Gemini 4 Neon",
-        "released": "2026-11-18",
-        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-        "checked": "2026-12-11"
+        "name": "Gemini Helium",
+        "released": "2026-12-18",
+        "source_url": "https://aistudio.google.com/docs/changelog",
+        "checked": "2026-12-25"
       },
       "access": [
         "api"
@@ -489,9 +490,9 @@
       "pricing": {
         "free": {
           "available": true,
-          "detail": "Gemini 4 Hydrogen・Gemini 3.8 Flash などの入出力が無料（上限あり）。無料枠の入出力は製品改善に使われる",
+          "detail": "Gemini 4 Hydrogen・Gemini Helium・Gemini 3.8 Flash などの入出力が無料（上限あり）。Gemini 4 Carbon・Neon は無料枠なし。無料枠の入出力は製品改善に使われる",
           "source_url": "https://aistudio.google.com/docs/pricing",
-          "checked": "2026-12-11"
+          "checked": "2026-12-25"
         },
         "plans": [
           {
@@ -499,56 +500,56 @@
             "as_shown": "Batch API (50% cost reduction)",
             "detail": "有料枠で利用可",
             "source_url": "https://aistudio.google.com/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "コンテキストキャッシュ",
             "as_shown": "Gemini 3.8 Flash $0.075（入力 $0.75）",
-            "detail": "保存料は100万トークン1時間あたり$0.50（2026年12月31日まで）",
+            "detail": "保存料は100万トークン1時間あたり$0.50（2026年12月31日まで）。2027年1月12日から Gemini 4 の全モデルでキャッシュ書き込みが入力単価の1.25倍になる",
             "source_url": "https://aistudio.google.com/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Google 検索でのグラウンディング",
             "as_shown": "5,000 free search requests per month（Gemini 3 以降で共通）、以降 $14 / 1,000 requests",
             "detail": "Gemini 3.x・4 共通（有料枠）",
             "source_url": "https://aistudio.google.com/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "日本国内での処理",
             "as_shown": "Japan (asia-northeast1)：Gemini 3.8 Flash、3.5 Flash、2.5 Flash、2.5 Pro",
             "detail": "Agent Platform（旧 Vertex AI）。Gemini 4 Carbon・Neon・Hydrogen は米国・EU のマルチリージョンのみ、Gemini 4 Argon は加えて英国・シンガポール",
             "source_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Gemini 4 Carbon",
             "as_shown": "Input $4.00・Output $20.00・Context caching $0.20（Batch: $2.00・$10.00）",
-            "detail": "2026年11月10日に有料枠で開発者向けに提供開始（無料枠では使えない）。11月30日までの導入価格（入力 $2・出力 $10）は終了",
+            "detail": "2026年11月10日に有料枠で開発者向けに提供開始（無料枠では使えない）。12月15日から廃止した Gemini 4 Argon への要求も Carbon に切り替わる",
             "source_url": "https://aistudio.google.com/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Gemini 4 Neon",
             "as_shown": "Input $3.00・Output $15.00・Context caching $0.15（Gemini 4 Neon is not available on the Free tier）",
             "detail": "2026年11月18日公開。有料枠のみ。入出力合わせて100万トークンの文脈",
             "source_url": "https://aistudio.google.com/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Gemini 4 Hydrogen",
             "as_shown": "Input $1.50・Output $7.50（Free Tier: Free of charge）",
             "detail": "2026年11月12日公開。100万トークンまで同じ単価。Batch は入力 $0.75・出力 $3.75",
             "source_url": "https://aistudio.google.com/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
-            "name": "Gemini 4 Argon",
-            "as_shown": "Gemini 4 Argon is a deprecated Gemini 4 frontier reasoning model（Starting December 15, 2026, requests automatically route to Gemini 4 Carbon）",
-            "detail": "廃止予定。2026年12月15日から Gemini 4 Carbon に自動で切り替わり（Carbon の単価）、Google AI Studio でも選べなくなる",
+            "name": "Gemini Helium",
+            "as_shown": "Input $1.50・Output $7.50（Free Tier: Free of charge）",
+            "detail": "2026年12月18日に一般提供。大量処理向けで、入出力合わせて約105万トークンの文脈。Batch は入力 $0.75・出力 $3.75",
             "source_url": "https://aistudio.google.com/docs/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           }
         ],
         "jpy_official": false,
@@ -565,21 +566,21 @@
         "value": "yes",
         "note": "Gemini API 追加利用規約で、生成されたオリジナルのコンテンツの所有権を Google は主張しない",
         "source_url": "https://aistudio.google.com/docs/terms",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "無料枠（Unpaid Services）の入出力は製品改善に使い、人が読むことがある。請求先アカウントを設定した有料枠（Paid Services）では使わない",
         "source_url": "https://aistudio.google.com/docs/pricing",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "availability_japan": {
         "value": "yes",
         "note": "Gemini API の提供地域一覧に日本",
         "source_url": "https://aistudio.google.com/docs/available-regions",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -616,21 +617,21 @@
             "as_shown": "Batch：on-demand の50%引き（対象モデル）",
             "detail": "Anthropic・Meta・Mistral AI・Amazon などのモデル",
             "source_url": "https://aws.amazon.com/bedrock/pricing/",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Flex ／ Priority",
             "as_shown": "Flex は Standard の50%引き、Priority は75%増し",
             "detail": "サービス階層は Standard・Flex・Priority・Reserved",
             "source_url": "https://aws.amazon.com/bedrock/pricing/",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "円建ての請求",
             "as_shown": "AWS ジャパンの請求書払いは USD か JPY（既定は JPY）",
             "detail": "カード払いは JPY。円の請求書払いは国内送金。料金は米ドルで計算し円に換算",
             "source_url": "https://aws.amazon.com/legal/awsjp/",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           }
         ],
         "jpy_official": false,
@@ -641,27 +642,27 @@
         "output": "unknown",
         "note": "公式ドキュメント（ユーザーガイド）に日本語版。日本語の出力品質はモデルごとに異なる",
         "source_url": "https://docs.aws.amazon.com/ja_jp/bedrock/latest/userguide/what-is-bedrock.html",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "commercial_use": {
         "value": "conditional",
         "note": "第三者のモデルは「サードパーティコンテンツ」として提供され、各社の利用条件に同意して使う（AWS サービス条件 50.12.1）。一部モデルは不正検知のため入出力を最長30日保存（50.12.2）",
         "source_url": "https://aws.amazon.com/service-terms/",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "入出力はモデル提供元と共有されず、AWS と第三者のモデルの学習に使われない。処理した内容は利用リージョンで暗号化して保存",
         "source_url": "https://aws.amazon.com/bedrock/faqs/",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "availability_japan": {
         "value": "yes",
         "note": "Asia Pacific (Tokyo)（ap-northeast-1）と Asia Pacific (Osaka)（ap-northeast-3）にエンドポイント",
         "source_url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -683,9 +684,9 @@
         "gpt-6-luna"
       ],
       "latest": {
-        "name": "GPT-6.2 Astra／GPT-6.2 Sol",
+        "name": "GPT-6.3 Astra",
         "source_url": "https://azure.microsoft.com/ja-jp/pricing/details/cognitive-services/openai-service/",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "access": [
         "api"
@@ -707,7 +708,7 @@
             "as_shown": "Batch：Global Standard の50%引き（24時間以内に返す）",
             "detail": "Global デプロイと3つのリージョンで利用可",
             "source_url": "https://azure.microsoft.com/ja-jp/pricing/details/cognitive-services/openai-service/",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "デプロイの種類",
@@ -721,14 +722,14 @@
             "as_shown": "Provisioned Throughput の月額・年額予約",
             "detail": "処理能力を確保し、予約で総額を抑える",
             "source_url": "https://azure.microsoft.com/ja-jp/pricing/details/cognitive-services/openai-service/",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "円での請求",
             "as_shown": "Azure は利用者の現地通貨で請求（JPY 対応）",
             "detail": "Microsoft 顧客契約の料金は米ドル建てで、請求時に換算",
             "source_url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/microsoft-customer-agreement/microsoft-customer-agreement-faq",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           }
         ],
         "jpy_official": false,
@@ -743,17 +744,17 @@
       },
       "data_policy": {
         "training_default": "not_used",
-        "note": "プロンプトと出力は他の顧客や OpenAI などのモデル提供元に提供されず、基盤モデルの学習や Microsoft・他社の製品改善に使われない。2026年11月1日以降に提供されたモデルでは、不正使用監視の変更（Modified Abuse Monitoring）が今後使えなくなる予定",
+        "note": "プロンプトと出力は他の顧客や OpenAI などのモデル提供元に提供されず、基盤モデルの学習や Microsoft・他社の製品改善に使われない。不正使用監視の変更（Modified Abuse Monitoring）は、2027年1月15日以降に提供されるモデルでは使えなくなる（それより前のモデルは既存の承認のまま）",
         "source_url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "availability_japan": {
         "value": "yes",
         "note": "日本は Microsoft 顧客契約で購入できる国に含まれ、請求は現地通貨",
         "source_url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/microsoft-customer-agreement/microsoft-customer-agreement-faq",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -792,7 +793,7 @@
           "available": true,
           "detail": "Free プランでも Mistral Studio を使える。料金ページに API の無料クレジットの記載はない",
           "source_url": "https://mistral.ai/pricing",
-          "checked": "2026-12-11"
+          "checked": "2026-12-25"
         },
         "plans": [
           {
@@ -800,21 +801,21 @@
             "as_shown": "Batch は50%引き、キャッシュ入力は入力単価の最大90%引き",
             "detail": "例：Mistral Large は入力 $0.5・出力 $1.5（100万トークン）",
             "source_url": "https://mistral.ai/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Pro プラン",
             "as_shown": "Pro：$14.99 /mo（Excluding taxes）",
             "detail": "Vibe（旧 Le Chat）の上位プラン。以前あった API クレジット（月$15）と Education プランの記載は料金ページから無くなった。API の追加利用は従量課金のクレジット（PAYG credits）",
             "source_url": "https://mistral.ai/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "地域指定の推論",
             "as_shown": "api.eu.mistral.ai（EU）・api.us.mistral.ai（US）は単価1.1倍",
             "detail": "指定なしのグローバルエンドポイントは処理場所を約束しない",
             "source_url": "https://docs.mistral.ai/inference/regional-inference",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           }
         ],
         "jpy_official": false,
@@ -824,21 +825,21 @@
         "value": "yes",
         "note": "Vibe と API の入力・出力は利用者が所有し、Mistral は出力の著作権を主張しない",
         "source_url": "https://help.mistral.ai/en/articles/347630-who-owns-input-and-output-in-vibe-and-mistral-s-apis",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "Studio の無料モードは入出力を学習に使うことがある。従量課金でも顧客が学習利用をいつでも拒否できる",
         "source_url": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "availability_japan": {
         "value": "unknown",
         "note": "データは既定で EU に保存し、米国エンドポイントも選べる。日本での提供・日本リージョンの記載は見つからず",
         "source_url": "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -855,10 +856,10 @@
       ],
       "model_slugs": [],
       "latest": {
-        "name": "DeepSeek-V4.1-Flash-1017",
-        "released": "2026-10-17",
-        "source_url": "https://api-docs.deepseek.com/news/news261017",
-        "checked": "2026-12-11"
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "released": "2026-12-14",
+        "source_url": "https://api-docs.deepseek.com/updates",
+        "checked": "2026-12-25"
       },
       "access": [
         "api"
@@ -880,35 +881,35 @@
             "as_shown": "オフピークは半額（Off-peak rates are half of the peak rates）",
             "detail": "ピークは平日 01:00〜04:00 と 06:00〜10:00（UTC）。それ以外と週末・中国の祝日は終日オフピーク",
             "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "キャッシュ命中",
             "as_shown": "deepseek-flash 入力 $0.006（キャッシュ命中）／ $0.3（未命中）・ピーク時",
-            "detail": "出力はピーク時 $1.2、オフピーク $0.6",
+            "detail": "出力はピーク時 $1.2、オフピーク $0.6。deepseek-flash は2026年12月14日から DeepSeek-V4.1-Flash-1214（単価は据え置き）",
             "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "上位モデル deepseek-v4-pro",
             "as_shown": "deepseek-v4-pro 入力 $1.32（未命中）／ $0.044（キャッシュ命中）・出力 $3.96（ピーク時）",
             "detail": "DeepSeek-V4-Pro-0813。オフピークは半額。画像入力は非対応",
             "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "支払い",
             "as_shown": "チャージした残高から従量で差し引き",
             "detail": "付与された残高があれば先に使う",
             "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Search ／ Fetch API",
             "as_shown": "Search・Web fetch：$0.75 / 1,000 requests（それぞれ）",
             "detail": "使った回数ごとに課金。2026年11月18日からは、モデルの呼び出しの中で使われた検索・取得は回数課金せず、結果をトークンとして課金。ファイル解析・OCR は1,000ページ $0.225",
             "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           }
         ],
         "jpy_official": false,
@@ -926,7 +927,7 @@
         "source_url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
         "checked": "2026-12-11"
       },
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -945,7 +946,7 @@
       "latest": {
         "name": "Grok 4.7",
         "source_url": "https://docs.grok.com/docs/models",
-        "checked": "2026-12-11"
+        "checked": "2026-12-25"
       },
       "access": [
         "api"
@@ -967,21 +968,21 @@
             "as_shown": "キャッシュ：grok-4.7 Cached $0.50（Input $2.00）",
             "detail": "20万トークン以上は入力 $4.00・出力 $12.00",
             "source_url": "https://docs.grok.com/developers/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "Batch API",
             "as_shown": "grok-4.7・grok-4.6・grok-4.5・grok-4.3・grok-4.20 は20%引き（Models not listed above have no batch discount）",
             "detail": "多くは24時間以内に処理",
             "source_url": "https://docs.grok.com/developers/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "米国エンドポイント",
-            "as_shown": "us.api.x.ai は単価1.1倍（grok-4.7 と grok-4.6 のみ）",
+            "as_shown": "us.api.grok.com は単価1.1倍（grok-4.7 と grok-4.6 のみ）",
             "detail": "グローバルエンドポイントは処理場所を保証しない",
             "source_url": "https://docs.grok.com/developers/pricing",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           },
           {
             "name": "支払い",
@@ -1006,7 +1007,7 @@
         "source_url": "https://x.ai/legal/enterprise/faq",
         "checked": "2026-10-01"
       },
-      "checked": "2026-12-11",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -1257,13 +1258,13 @@
             "as_shown": "Input（cache miss）$2.00・Input（cache hit）$0.20・Output $10.00 / 1M tokens",
             "detail": "2〜3倍速い kimi-k3.1-pro-highspeed は入力 $4.00・出力 $20.00",
             "source_url": "https://platform.kimi.ai/",
-            "checked": "2026-12-11"
+            "checked": "2026-12-25"
           }
         ],
         "jpy_official": false,
         "note": ""
       },
-      "checked": "2026-11-18",
+      "checked": "2026-12-25",
       "retired_note": ""
     },
     {
@@ -1324,8 +1325,8 @@
       "operator": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "what": "推論・知識・コーディングなど複数の評価をまとめた総合指数（モデル単位）。Cost per Task は指数の評価1タスクあたりにかかった費用",
-      "snapshot": "Claude Fable 5.2（Max, Default Fallback）65・$26.54、GPT-6.2 Astra（Max）62・$4.00、Gemini 4 Neon（Xhigh）62・$6.44、Gemini 4 Carbon（High）60・$7.76、Claude Opus 5.5（Max, Default Fallback）59・$10.04、GPT-6.2 Sol（Max）57・$1.01、Claude Sonnet 5.5（Max, Default Fallback）55・$10.02、Gemini 4 Hydrogen（Xhigh）54・$3.16、GPT-6.1 Terra（Max）51・$0.96、Gemini 4 Argon（High）51・$7.06、Muse Wonder Full（Max）50・費用表示なし、MiniMax-M4（Max）47・$1.74、Kimi K3.1 Pro 47・$3.68、Qwen4 Max 43・$3.27、Claude Haiku 5.5（Max）37・$1.87、Grok 4.7（Xhigh）35・$12.43、DeepSeek V4.1 Flash 1017（Max）32・$0.60、GPT-6 Luna（Max）28・$0.20、Mistral Large 4（High）26・$2.06（2026-12-11時点。指数は整数で表示）",
-      "checked": "2026-12-11"
+      "snapshot": "Claude Opus 5.6（Max, Default Fallback）65・$11.54、Claude Fable 5.2（Max, Default Fallback）62・$32.67、GPT-6.3 Astra（Max）61・$8.71、Gemini 4 Neon（Xhigh）59・$7.54、Claude Sonnet 5.6（Max, Default Fallback）59・$7.96、Gemini 4 Carbon（High）55・$8.75、Gemini Helium（Xhigh）55・$3.80、GPT-6.2 Sol（Max）54・$1.14、Gemini 4 Hydrogen（Xhigh）51・$3.74、GPT-6.1 Terra（Max）47・$1.08、Muse Wonder Full（Max）46・費用表示なし、Kimi K3.2 Flash（Max）44・$1.64、MiniMax-M4（Max）43・$1.80、Kimi K3.1 Pro（Max）43・$4.55、DeepSeek V4.1 Flash 1214（Max）40・$1.17、Qwen4 Max 39・$3.65、Mistral 5 Flash（Max）37・$0.97、Grok 4.7（Xhigh）34・$16.07、Claude Haiku 5.5（Max）34・$2.28、Mistral Large 4（High）24・$2.77、GPT-6 Luna（Max）24・$0.27（2026-12-25時点。指数は整数で表示。前回より各モデルの値が全体に下がっている）",
+      "checked": "2026-12-25"
     }
   ],
   "faq": [
@@ -1549,6 +1550,26 @@
     {
       "date": "2026-12-11",
       "text": "Artificial Analysis の総合指数を12月11日時点に更新。首位は Claude Fable 5.2 のままで、Gemini 4 Neon が GPT-6.2 Astra と並ぶ2位に入ったため「最高品質」の説明を更新",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Anthropic の最新モデルを12月21日公開の Claude Opus 5.6／Sonnet 5.6（Opus 5.6 は入力$4・出力$20）に更新。Artificial Analysis の総合指数で Opus 5.6 が首位になったため「最高品質」と「コスパ」の説明を更新",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "OpenAI の最新モデルを12月11日公開の GPT-6.3 Astra（入力$8・出力$40）に、Microsoft Foundry の最新モデルも GPT-6.3 Astra に更新",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Gemini API に12月18日一般提供の Gemini Helium（入力$1.50・出力$7.50、無料枠あり）を追加し、12月15日に Gemini 4 Carbon へ切り替わった Gemini 4 Argon を表から外した。2027年1月12日から Gemini 4 のキャッシュ書き込みが有料になる予定を追記",
+      "by": "reviewer"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "DeepSeek の最新モデルを DeepSeek-V4.1-Flash-1214（単価据え置き）に、xAI の米国エンドポイントを us.api.grok.com に、Microsoft Foundry の不正使用監視の変更の期日を2027年1月15日に更新",
       "by": "reviewer"
     }
   ],
