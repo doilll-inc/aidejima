@@ -64,6 +64,7 @@
   {"as_shown": "$20/month（yearly: $16.67/month、$200 billed annually）", "m": 20, "ym": 16.67, "y": 200},
   {"as_shown": "$500 / mo.", "kind": "team", "who": "チームで共有するクレジット", "evidence": ["チームで共有するクレジット"]},
   {"as_shown": "¥11,800 /年間、1人あたり", "y": 11800},
+  {"as_shown": "31,680 円/月ライセンスごと（税込）. 年間プラン（月々払い）", "ym": 31680, "only": "y", "kind": "seat", "evidence": ["ライセンスごと", "年間プラン（月々払い）"]},
   {"as_shown": "¥18,800 /年間、1人あたり", "y": 18800, "kind": "seat", "evidence": ["1人あたり"]},
   {"as_shown": "770円/ライセンス/月（税込）、初年度は440円", "unk": true, "min": 2, "evidence": ["2ライセンスから"]},
   {"as_shown": "$15 / month（取り消し線）、年払いの表示は $10 / month（Billed yearly）", "m": 15, "ym": 10, "evidence": ["年払いの表示は $10 / month"]},
