@@ -84,7 +84,7 @@
   {"as_shown": "$24/month（billed $288/year）", "m": 30, "ym": 24, "y": 288, "evidence": ["月払いは $30"]},
   {"as_shown": "$100/month（billed $1,200/year）", "m": 120, "ym": 100, "y": 1200, "evidence": ["月払いは $120"]},
   {"as_shown": "$19 /month（$230 billed yearly）", "m": 32, "ym": 19, "y": 230, "evidence": ["月払いは $32"]},
-  {"as_shown": "$12/mo（$144 annually）", "ym": 12, "y": 144},
+  {"as_shown": "$20/month or $144/year (billed annually, equivalent to $12/month)", "m": 20, "ym": 12, "y": 144},
   {"as_shown": "$49 Per user/month, billed as $588 annually", "ym": 49, "y": 588},
   {"as_shown": "￥1,440 /ユーザー/月（￥17,280/ユーザー 年額請求）", "ym": 1440, "y": 17280},
   {"as_shown": "￥2,500 /ユーザー/月（￥30,000/ユーザー 年額請求）", "ym": 2500, "y": 30000},
