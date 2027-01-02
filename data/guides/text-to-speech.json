@@ -3,8 +3,8 @@
   "status": "published",
   "priority": 2,
   "created": "2026-09-30",
-  "updated": "2026-12-20",
-  "last_reviewed": "2026-12-20",
+  "updated": "2027-01-02",
+  "last_reviewed": "2027-01-02",
   "title": "音声合成・AI読み上げのおすすめと料金比較",
   "short_name": "音声合成",
   "seo": {
@@ -19,7 +19,7 @@
       "料金"
     ]
   },
-  "intro": "音質で選ぶなら **ElevenLabs**（Eleven v4）、APIの単価を抑えるなら Google の **Gemini 3.8 Flash TTS**、無料で日本語を読ませるなら **VOICEVOX** が出発点です。Artificial Analysis の音声合成ランキングでは Alibaba の Qwen-Audio-3.1-TTS-Plus が1位、Eleven v4 Turbo と Eleven v4 が2・4位で、Gemini 3.8 Flash TTS は9位です（2026年12月20日確認）。ただしこの評価は英語の音声によるもので、日本語の読み上げ品質を比べた継続運営の公開評価は見つけられませんでした。日本語は原稿を各サービスで読ませて確かめてください。",
+  "intro": "音質で選ぶなら **ElevenLabs**（Eleven v4）、APIの単価を抑えるなら Google の **Gemini 3.8 Flash TTS**、無料で日本語を読ませるなら **VOICEVOX** が出発点です。Artificial Analysis の音声合成ランキングでは Alibaba の Qwen-Audio-4-TTS が1位、Mistral の Voxtral 3.1 TTS が3位、Eleven v4 Turbo と Eleven v4 が5・6位（3〜6位の差は3点）で、Gemini 3.8 Flash TTS は13位です（2027年1月2日確認）。ただしこの評価は英語の音声によるもので、日本語の読み上げ品質を比べた継続運営の公開評価は見つけられませんでした。日本語は原稿を各サービスで読ませて確かめてください。",
   "scope": "文章を音声にする読み上げ・ナレーション、自分や許諾を得た人の声の複製（音声クローン）、リアルタイムに会話する音声APIを比べる。文字起こしは「AI文字起こし」ガイド、動画の口の動き合わせは「動画生成AI」ガイドで扱う。",
   "audience": [
     "動画制作者",
@@ -51,30 +51,38 @@
       "pick": "elevenlabs",
       "runner_up": [
         "qwen-tts",
+        "mistral-voxtral",
         "fish-audio"
       ],
-      "answer": "Artificial Analysis の音声合成ランキングで ElevenLabs は Eleven v4 Turbo（1346）が2位、Eleven v4（1339）が4位と上位に2つ入っています。1位は Alibaba の Qwen-Audio-3.1-TTS-Plus（1353）、3位は Fish Audio S3 Pro（1340）で、差はわずかです。評価は英語の音声によるもので、日本語の品質は別に確かめる必要があります。",
+      "answer": "Artificial Analysis の音声合成ランキングで ElevenLabs は Eleven v4 Turbo（1344）が5位、Eleven v4（1343）が6位です。1・2位は Alibaba の Qwen-Audio-4-TTS（1370）と Qwen-Audio-3.1-TTS-Plus（1366）、3位は Mistral の Voxtral 3.1 TTS（1346）、4位は Fish Audio S3 Pro（1345）で、3〜6位の差は3点です。評価は英語の音声によるもので、日本語の品質は別に確かめる必要があります。",
       "evidence": [
         {
           "kind": "third_party",
           "name": "Artificial Analysis Text to Speech Leaderboard",
           "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
-          "date": "2026-12-05",
-          "note": "1位 Qwen-Audio-3.1-TTS-Plus 1353、2位 Eleven v4 Turbo 1346、3位 Fish Audio S3 Pro 1340、4位 Eleven v4 1339、7位 Sonic 3.6 1297、8位 Gemini 3.8 Flash TTS 1286（2026-12-05時点）"
+          "date": "2027-01-02",
+          "note": "1位 Qwen-Audio-4-TTS 1370（API提供なしと表示）、2位 Qwen-Audio-3.1-TTS-Plus 1366、3位 Mistral Voxtral 3.1 TTS 1346、4位 Fish Audio S3 Pro 1345、5位 Eleven v4 Turbo 1344、6位 Eleven v4 1343（3〜6位は同じ順位帯、2027-01-02時点）"
         },
         {
           "kind": "official",
           "name": "ElevenLabs Models",
           "url": "https://elevenlabs.io/docs/overview/models",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "Eleven v4・v4 Turbo の対応言語に日本語（ja）を含む90以上の言語"
+        },
+        {
+          "kind": "official",
+          "name": "Voxtral 3.1 audio model family in Public Preview",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "date": "2027-01-02",
+          "note": "Voxtral Mini TTS 3.1 は公開プレビュー。39言語・50以上の方言、$13/M Chars"
         },
         {
           "kind": "editorial",
           "name": "編集部の判断",
           "url": "",
-          "date": "2026-12-05",
-          "note": "1位の Qwen-Audio-3.1-TTS-Plus は公式ページで料金を確認できず、日本語はクローンした声での対応と記載されるのみで既成の声の日本語対応は声ごとに異なるため、上位に2モデルが入り、日本語に対応する声と画面のアプリ・商用ライセンスがそろう ElevenLabs を選んだ"
+          "date": "2027-01-02",
+          "note": "1・2位の Qwen は公式ページで料金を確認できず、Qwen-Audio-4-TTS の対応言語の記載も見つけられなかった。3位の Voxtral 3.1 TTS は公開プレビューで、3.1 の対応言語一覧に日本語があるか確認できなかった。3〜6位は3点差で同じ順位帯のため、日本語に対応する声と画面のアプリ・商用ライセンスがそろう ElevenLabs を選んだ"
         }
       ]
     },
@@ -83,23 +91,38 @@
       "question": "コスパで選ぶなら",
       "pick": "gemini-tts",
       "runner_up": [
+        "mistral-voxtral",
         "azure-speech"
       ],
-      "answer": "Gemini 3.8 Flash TTS は Artificial Analysis で9位（1287）ながら、同サイトの比較価格は100万文字$16.49で Eleven v4（$80）の約5分の1です。ただし2026年12月31日までの価格で、2027年1月から2倍になります。",
+      "answer": "Gemini 3.8 Flash TTS は Artificial Analysis で13位（1287）、同サイトの比較価格は100万文字$16.49で Eleven v4（$80）の約5分の1です。ただし Google の料金は2027年1月1日に2倍（音声出力100万トークン$18）になりました。同サイトで3位（1346）の Mistral Voxtral 3.1 TTS は100万文字$13ですが、公開プレビューです。",
       "evidence": [
         {
           "kind": "third_party",
           "name": "Artificial Analysis Text to Speech Leaderboard",
           "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
-          "date": "2026-12-20",
-          "note": "Gemini 3.8 Flash TTS 9位 1287・$16.49/1M chars、Eleven v4 4位 1342・$80.00/1M chars、Eleven v4 Turbo 2位 1345・$40.00/1M chars、Azure HD 2.5 1158・$22.00/1M chars（2026-12-20時点）"
+          "date": "2027-01-02",
+          "note": "Gemini 3.8 Flash TTS 13位 1287・$16.49/1M chars、Mistral Voxtral 3.1 TTS 3位 1346・$13.00、Eleven v4 6位 1343・$80.00、Eleven v4 Turbo 5位 1344・$40.00、Azure HD 2.5 1159・$22.00（2027-01-02時点）"
         },
         {
           "kind": "official",
           "name": "Gemini Developer API pricing",
           "url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "date": "2026-12-20",
-          "note": "Gemini 3.8 Flash TTS 音声出力 $9.00/100万トークン（2026年12月31日まで）、2027年1月1日から$18.00"
+          "date": "2027-01-02",
+          "note": "Gemini 3.8 Flash TTS 音声出力 $18.00/100万トークン（2027年1月1日から。2026年までは$9.00）、10秒あたり$0.0045"
+        },
+        {
+          "kind": "official",
+          "name": "Voxtral 3.1 audio model family in Public Preview",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "date": "2027-01-02",
+          "note": "Voxtral Mini TTS 3.1 $13/M Chars、公開プレビュー"
+        },
+        {
+          "kind": "editorial",
+          "name": "編集部の判断",
+          "url": "",
+          "date": "2027-01-02",
+          "note": "比較価格と順位では Voxtral 3.1 TTS が上回るが、公開プレビューで3.1の日本語対応を公式の言語一覧で確認できなかったため、正式提供で日本語対応と無料枠を確認できる Gemini 3.8 Flash TTS を据え置いた。Artificial Analysis の比較価格が1月の値上げを反映しているかはページから読み取れない"
         }
       ]
     },
@@ -116,14 +139,14 @@
           "kind": "official",
           "name": "VOICEVOX ソフトウェア利用規約",
           "url": "https://voicevox.hiroshiba.jp/term/",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "商用・非商用問わず利用可。各音声ライブラリの規約に従い、クレジット表記が必要"
         },
         {
           "kind": "official",
           "name": "Gemini API 追加利用規約",
           "url": "https://aistudio.google.com/docs/terms?hl=en",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "無料のサービス（AI Studio・無料枠）の入力と出力は製品改善に使われる"
         }
       ]
@@ -142,14 +165,14 @@
           "kind": "official",
           "name": "CoeFont 料金プランの案内",
           "url": "https://coefont.cloud/cp/narrator",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "Standard 3,300/月(税込)・月約8万文字、Plus 55,000/月(税込)。声優を含む10,000種類以上のAI音声"
         },
         {
           "kind": "official",
           "name": "CoeFont よくある質問",
           "url": "https://coefont.cloud/faq",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "商用利用は Standard・Plus・Enterprise で可能。収益化動画・SNS広告・ラジオ配信を例示"
         },
         {
@@ -174,21 +197,21 @@
           "kind": "official",
           "name": "ElevenLabs: Can I publish the content I generate on the platform?",
           "url": "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "All paid plans include a commercial license（ベータ機能を除く）。無料プランは商用不可"
         },
         {
           "kind": "official",
           "name": "ElevenLabs 料金ページ",
           "url": "https://elevenlabs.io/pricing",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "Starter $6/月に Commercial License"
         },
         {
           "kind": "official",
           "name": "CoeFont よくある質問",
           "url": "https://coefont.cloud/faq",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "Standard 以上で商用可。収益化動画、SNS広告・ラジオ配信を商用利用の例に挙げ、解約後も商用で使い続けられると記載"
         }
       ]
@@ -201,28 +224,28 @@
         "elevenlabs",
         "azure-speech"
       ],
-      "answer": "Gemini 3.8 Flash TTS は130以上の言語（日本語を含む）、声の設計と複製に対応し、音声10秒あたり約$0.00225（2026年12月31日まで）。有料枠の入力は Google の製品改善に使われません。",
+      "answer": "Gemini 3.8 Flash TTS は130以上の言語（日本語を含む）、声の設計と複製に対応し、音声10秒あたり約$0.0045（2027年1月1日からの料金）。有料枠の入力は Google の製品改善に使われません。",
       "evidence": [
         {
           "kind": "official",
           "name": "Gemini API Speech generation",
           "url": "https://aistudio.google.com/docs/speech-generation?hl=en",
-          "date": "2026-12-20",
+          "date": "2027-01-02",
           "note": "Gemini 3.8 Flash TTS は130以上の言語、Voice design・Voice replication に対応"
         },
         {
           "kind": "official",
           "name": "Gemini Developer API pricing",
           "url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "date": "2026-12-20",
-          "note": "Equivalent to $0.00225 per 10s audio（2026年12月31日まで）。有料枠は Used to improve our products: No"
+          "date": "2027-01-02",
+          "note": "Equivalent to $0.0045 per 10s audio（2027年1月1日から）。有料枠は Used to improve our products: No"
         },
         {
           "kind": "third_party",
           "name": "Artificial Analysis Text to Speech Leaderboard",
           "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
-          "date": "2026-12-20",
-          "note": "Gemini 3.8 Flash TTS 1287で9位（2026-12-20時点）"
+          "date": "2027-01-02",
+          "note": "Gemini 3.8 Flash TTS 1287で13位（2027-01-02時点）"
         }
       ]
     },
@@ -235,62 +258,62 @@
         "openai-voice",
         "grok-voice"
       ],
-      "answer": "Artificial Analysis の音声対話指数では Google の Gemini Live Duplex 1（Medium）が91で1位、12月16日に正式公開された Gemini Live 1（High）が90で2位、Phonic 1.1（High）が90で3位、OpenAI の GPT-Live-1.2（Astra, high）が88で5位です。Gemini Live 1 は日本語を含む70以上の言語に対応し、有料枠の入力は Google の製品改善に使われません（音声入力1分約$0.005・出力約$0.018）。",
+      "answer": "Artificial Analysis の音声対話指数では Google の Gemini Live Duplex 1（Medium）が91で1位、12月16日に正式公開された Gemini Live 1（High）が90で2位、Phonic 1.1（High）が90で3位、OpenAI の GPT-Live-1.2（Astra, high）が88で6位です。Gemini Live 1 は日本語を含む70以上の言語に対応し、有料枠の入力は Google の製品改善に使われません（音声入力1分約$0.005・出力約$0.018）。",
       "evidence": [
         {
           "kind": "third_party",
           "name": "Artificial Analysis Speech to Speech Index",
           "url": "https://artificialanalysis.ai/speech-to-speech",
-          "date": "2026-12-20",
-          "note": "Gemini Live Duplex 1（Medium）91、Gemini Live 1（High）90、Phonic 1.1（High）90、Phonic 1（High）89、GPT-Live-1.2（Astra, high）88、Gemini 4 Live（High）87、Grok Voice 3.0 86（2026-12-20時点）"
+          "date": "2027-01-02",
+          "note": "Gemini Live Duplex 1（Medium）91、Gemini Live 1（High）90、Phonic 1.1（High）90、Phonic 1（High）89、Qwen Audio 4 Live（alpha）89、GPT-Live-1.2（Astra, high）88、Gemini 4 Live（High）87、Grok Voice 3.0 86（2027-01-02時点）"
         },
         {
           "kind": "official",
           "name": "Gemini API Changelog",
           "url": "https://aistudio.google.com/docs/changelog?hl=en",
-          "date": "2026-12-20",
+          "date": "2027-01-02",
           "note": "2026-12-16 Gemini Live 1 を無料枠・有料枠で正式公開（70以上の言語、2,000以上の声）。同日、全二重の Gemini Live Duplex 1 も公開"
         },
         {
           "kind": "official",
           "name": "Gemini Developer API pricing",
           "url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "date": "2026-12-20",
+          "date": "2027-01-02",
           "note": "Gemini Live 1・Gemini 4 Live：入力 $0.005/min（音声）、出力 $0.018/min（音声）。Gemini Live Duplex 1 はセッション時間 $0.09/min。有料枠は Used to improve our products: No"
         },
         {
           "kind": "official",
           "name": "Live API の機能（対応言語）",
           "url": "https://aistudio.google.com/docs/live-api/capabilities?hl=ja",
-          "date": "2026-12-20",
+          "date": "2027-01-02",
           "note": "gemini-live-1・gemini-4-live は70以上の言語（地域別を含む99項目）に対応し、日本語（ja）を含む"
         },
         {
           "kind": "official",
           "name": "Phonic 利用規約",
           "url": "https://phonic.ai/legal/terms-of-service",
-          "date": "2026-12-20",
+          "date": "2027-01-02",
           "note": "契約プランで商用利用が明示的に認められない限り非商用。AIの学習に使われたくない場合は support@phonic.ai に連絡"
         },
         {
           "kind": "official",
           "name": "OpenAI API Pricing",
           "url": "https://developers.openai.com/api/docs/pricing",
-          "date": "2026-12-20",
+          "date": "2027-01-02",
           "note": "gpt-live-1.2 $0.05/分（音声＋映像 $0.07/分、待機中 $0.02/分）"
         },
         {
           "kind": "official",
           "name": "xAI Models and Pricing",
           "url": "https://docs.grok.com/docs/models",
-          "date": "2026-12-20",
+          "date": "2027-01-02",
           "note": "grok-voice-3.0 $0.08 / min"
         },
         {
           "kind": "editorial",
           "name": "編集部の判断",
           "url": "",
-          "date": "2026-12-20",
+          "date": "2027-01-02",
           "note": "1位の Gemini Live Duplex 1 は公式に常時接続の用途を想定していないと記載され、料金も1分$0.09の時間課金のため、同じ Live API で2位・日本語対応と有料枠のデータの扱いを公式に確認できる Gemini Live 1 を基準に選んだ。同点3位の Phonic 1.1 は利用規約で商用利用を契約プランの明示に委ね、入力を既定で学習に使う"
         }
       ]
@@ -308,21 +331,21 @@
           "kind": "official",
           "name": "ElevenLabs 料金ページ",
           "url": "https://elevenlabs.io/pricing",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "Starter に Instant Voice Cloning、Creator に Professional Voice Cloning"
         },
         {
           "kind": "official",
           "name": "Introducing Eleven v4",
           "url": "https://elevenlabs.io/blog/eleven-v4",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "Instant Voice Clones can now capture voices with high fidelity using just 10 seconds of audio"
         },
         {
           "kind": "official",
           "name": "CoeFont 料金プラン",
           "url": "https://coefont.cloud/selectPlan",
-          "date": "2026-12-05",
+          "date": "2027-01-02",
           "note": "全プランで Web録音からカスタムAI音声を作成"
         }
       ]
@@ -345,7 +368,7 @@
         "name": "Eleven v4",
         "released": "2026-09-28",
         "source_url": "https://elevenlabs.io/blog/eleven-v4",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "access": [
         "web",
@@ -353,7 +376,7 @@
         "api"
       ],
       "strengths": [
-        "AAの音声合成で2・4位（v4 Turbo・v4）",
+        "AAの音声合成で5・6位（v4 Turbo・v4）",
         "v4は90以上の言語に対応し日本語を含む",
         "有料は月$6のStarterから商用ライセンス付き"
       ],
@@ -361,13 +384,13 @@
         "無料プランは商用利用不可・出典表記が必要",
         "v4のAPI単価は1,000文字$0.08（Turboは$0.04）"
       ],
-      "editorial_take": "ナレーション・吹き替え・声の複製まで1つで揃う。音質の第三者評価で上位（2・4位）だが、評価は英語の音声によるもの。",
+      "editorial_take": "ナレーション・吹き替え・声の複製まで1つで揃う。音質の第三者評価で上位（5・6位、3〜6位は3点差）だが、評価は英語の音声によるもの。",
       "pricing": {
         "free": {
           "available": true,
           "detail": "月10,000クレジット（v4などの読み上げは1文字=1クレジット）。商用ライセンスなし",
           "source_url": "https://elevenlabs.io/pricing",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "plans": [
           {
@@ -378,7 +401,7 @@
             "as_shown": "$1 first month, Then $6 per month",
             "detail": "月30,000クレジット。商用ライセンス、インスタント音声クローン",
             "source_url": "https://elevenlabs.io/pricing",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           },
           {
             "name": "Creator",
@@ -388,7 +411,7 @@
             "as_shown": "$11 first month, Then $22 per month",
             "detail": "月121,000クレジット。プロフェッショナル音声クローン",
             "source_url": "https://elevenlabs.io/pricing",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           },
           {
             "name": "Pro",
@@ -398,7 +421,7 @@
             "as_shown": "$99 per month",
             "detail": "月600,000クレジット。APIで44.1kHz PCM出力",
             "source_url": "https://elevenlabs.io/pricing",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           },
           {
             "name": "Scale",
@@ -408,7 +431,7 @@
             "as_shown": "$299 per month",
             "detail": "月1.8Mクレジット・3席",
             "source_url": "https://elevenlabs.io/pricing",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           },
           {
             "name": "Business",
@@ -418,7 +441,7 @@
             "as_shown": "$990 per month",
             "detail": "月6Mクレジット・10席",
             "source_url": "https://elevenlabs.io/pricing",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           },
           {
             "name": "Enterprise",
@@ -427,7 +450,7 @@
             "as_shown": "Custom pricing（要問い合わせ）",
             "detail": "DPA・SLA、SSOなど",
             "source_url": "https://elevenlabs.io/pricing",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           }
         ],
         "usage": {
@@ -437,7 +460,7 @@
           "as_shown": "v4: $0.08 Price per 1K characters",
           "detail": "API・Eleven v4。低遅延の v4 Turbo は$0.04",
           "source_url": "https://elevenlabs.io/pricing/api",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "jpy_official": false,
         "note": "年払いは月額×10（2か月分無料）。料金は税抜（Prices exclude all taxes）。"
@@ -447,27 +470,27 @@
         "output": "yes",
         "note": "Eleven v4 の対応言語一覧に日本語（ja）。公式サイトは日本語表示あり（elevenlabs.io/ja）、アプリ画面の日本語対応の記載は見つけられず",
         "source_url": "https://elevenlabs.io/docs/overview/models",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "commercial_use": {
         "value": "conditional",
         "note": "有料プランはすべて商用ライセンス付き（ベータ機能を除く）。無料プランは商用利用不可で、公開するならタイトルに elevenlabs.io などの表記が必要",
         "source_url": "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "既定では提供データを音声モデルの改善に使う。設定の「Improve the models for everyone」をオフにすれば以後のデータは使われない。Enterprise は既定で学習に使わない",
         "source_url": "https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "availability_japan": {
         "value": "yes",
         "note": "アクセス制限の対象国（ロシア・イランなど）に日本は含まれない",
         "source_url": "https://elevenlabs.io/docs/help-center/legal/do-you-restrict-access-to-the-service-and-platform-for-any-specific-countries",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "retired_note": ""
     },
     {
@@ -487,19 +510,19 @@
         "name": "Gemini 3.8 Flash TTS",
         "released": "2026-09-22",
         "source_url": "https://aistudio.google.com/docs/changelog?hl=en",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "access": [
         "web",
         "api"
       ],
       "strengths": [
-        "AAの音声合成で8位、価格はEleven v4の約5分の1",
+        "AAの音声合成で13位、比較価格はEleven v4の約5分の1",
         "130以上の言語に対応し日本語を含む",
         "声の設計（Voice design）と声の複製に対応"
       ],
       "weaknesses": [
-        "2027年1月1日から単価が2倍になると告知",
+        "2027年1月1日に単価が2倍になった（出力$18）",
         "無料枠の入力はGoogleの製品改善に使われる"
       ],
       "editorial_take": "APIで大量に読み上げるならまず試したい。Google AI Studio で無料で試せるが、無料枠に機密の原稿は入れないこと。",
@@ -508,47 +531,47 @@
           "available": true,
           "detail": "Standard の無料枠（Free Tier）は入力・出力とも無料。Google AI Studio で試せる",
           "source_url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "plans": [],
         "usage": {
           "unit": "100万トークン（音声出力）",
-          "amount": 9.0,
+          "amount": 18.0,
           "currency": "USD",
-          "as_shown": "Output price $9.00 (audio) through December 31, 2026. $18.00 (audio) starting January 1, 2027. Equivalent to $0.00225 per 10s audio",
-          "detail": "Gemini 3.8 Flash TTS・有料枠。テキスト入力は$0.50/100万トークン。Flash-Lite TTS は出力$6.00",
+          "as_shown": "Output price $18.00 (audio) starting January 1, 2027. Equivalent to $0.0045 per 10s audio",
+          "detail": "Gemini 3.8 Flash TTS・有料枠。テキスト入力は$1.00/100万トークン。Flash-Lite TTS は出力$12.00",
           "source_url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "jpy_official": false,
-        "note": "Batch・Flex は半額（出力$4.50）。2027年1月1日から各単価が2倍。2026年11月4日に声のリミックス（Voice remixing）が加わった。"
+        "note": "Batch・Flex は半額（出力$9.00）。2027年1月1日に各単価が2026年までの2倍になった（出力$9.00→$18.00）。2026年11月4日に声のリミックス（Voice remixing）が加わった。"
       },
       "japanese": {
         "ui": "partial",
         "output": "yes",
         "note": "Gemini 3.8 Flash TTS（130以上の言語）と Flash-Lite TTS（100以上の言語）の対応言語に日本語。入力言語は自動判別",
         "source_url": "https://aistudio.google.com/docs/speech-generation?hl=ja",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "commercial_use": {
         "value": "yes",
         "note": "Gemini API 追加利用規約で、生成されたコンテンツの所有権を Google は主張しないと記載。同じ・似た出力が他の人に生成されることはある",
         "source_url": "https://aistudio.google.com/docs/terms?hl=en",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "無料枠・Google AI Studio の入力と出力は製品改善と機械学習技術の開発に使われ、人が確認することもある。有料枠（Cloud Billing を有効にしたプロジェクト）では改善に使わない",
         "source_url": "https://aistudio.google.com/docs/terms?hl=en",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "availability_japan": {
         "value": "yes",
         "note": "Gemini API の提供地域一覧に日本",
         "source_url": "https://aistudio.google.com/docs/available-regions?hl=en",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "retired_note": ""
     },
     {
@@ -568,7 +591,7 @@
         "name": "MAI-Voice-2.1・MAI-Voice-2.1-Flash（公開プレビュー）",
         "released": "2026-10-01",
         "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "access": [
         "api"
@@ -588,7 +611,7 @@
           "available": true,
           "detail": "Free (F0)：Neural の読み上げは毎月50万文字まで無料",
           "source_url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "plans": [],
         "usage": {
@@ -598,7 +621,7 @@
           "as_shown": "S1 Neural Text To Speech Characters: 15.0 / 1M（Azure Retail Prices API・eastus）",
           "detail": "東部米国リージョン。Neural HD は$22（Neural HD Text to Speech Characters）。料金ページは金額が「$-」表示で読めなかったため、Microsoft 公式の価格APIで確認",
           "source_url": "https://prices.azure.com/api/retail/prices?$filter=armRegionName%20eq%20'eastus'%20and%20serviceName%20eq%20'Foundry%20Tools'%20and%20contains(meterName,'Neural')",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "jpy_official": true,
         "note": "料金ページで通貨に日本円、リージョンに東日本・西日本を選べる。ここでは East US・米ドルの単価を記載（2026年12月20日時点で料金ページの金額は「$-」表示）。"
@@ -608,27 +631,27 @@
         "output": "yes",
         "note": "対応言語の一覧に ja-JP。日本語の Neural HD 音声（ja-JP-Nanami・ja-JP-Masaru）、MAI-Voice-2-Flash の日本語音声（ja-JP-Haruto・ja-JP-Sakura）と標準音声を提供。MAI-Voice-2.1 の23言語に日本語の声はまだない。ドキュメントは日本語版あり",
         "source_url": "https://learn.microsoft.com/ja-jp/azure/ai-services/speech-service/language-support?tabs=tts",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "commercial_use": {
         "value": "conditional",
         "note": "製品規約で、有料プランの利用者に限り既成のニューラル音声の出力を商用目的を含めて使えると規定。合成音声であることの開示などの行動規範に従う",
         "source_url": "https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "リアルタイム合成の入力テキストと出力音声は保存しない。カスタム音声の学習データはその顧客のモデル作成にのみ使い、Microsoft の音声モデルの学習・改善には使わない",
         "source_url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/speech-service/text-to-speech/data-privacy-security",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "availability_japan": {
         "value": "yes",
         "note": "料金ページのリージョンに Japan East・Japan West",
         "source_url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "retired_note": ""
     },
     {
@@ -662,7 +685,7 @@
           "available": true,
           "detail": "非商用利用向け。音声生成は月800文字・1プロジェクト",
           "source_url": "https://coefont.cloud/selectPlan",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "plans": [
           {
@@ -673,7 +696,7 @@
             "as_shown": "3,300/月(税込)",
             "detail": "月約8万文字。クレジット記載なし",
             "source_url": "https://coefont.cloud/cp/narrator",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           },
           {
             "name": "Plus",
@@ -683,7 +706,7 @@
             "as_shown": "55,000/月(税込)",
             "detail": "月100万文字、複数人での利用",
             "source_url": "https://coefont.cloud/cp/narrator",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           },
           {
             "name": "Enterprise",
@@ -692,7 +715,7 @@
             "as_shown": "お問い合わせ",
             "detail": "利用人数無制限、SSO",
             "source_url": "https://coefont.cloud/selectPlan",
-            "checked": "2026-12-20"
+            "checked": "2027-01-02"
           }
         ],
         "jpy_official": true,
@@ -703,27 +726,27 @@
         "output": "yes",
         "note": "日本語の案内ページあり。声優を含む1万種以上のAI音声",
         "source_url": "https://coefont.cloud/cp/narrator",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "commercial_use": {
         "value": "conditional",
         "note": "Standard・Plus・Enterprise で商用可（収益化動画・SNS広告・ラジオ配信など。解約後も商用で使い続けられる）。Free は非商用のみ",
         "source_url": "https://coefont.cloud/faq",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "data_policy": {
         "training_default": "unknown",
         "note": "料金ページ（英語表示）で Plus は「Your data is included in our AI training」、Enterprise は「Your data is excluded from our AI training」と記載。Free・Standard の扱いは記載を見つけられず",
         "source_url": "https://coefont.cloud/selectPlan",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "availability_japan": {
         "value": "yes",
         "note": "円建ての案内ページと特定商取引法に基づく表示あり",
         "source_url": "https://coefont.cloud/selectPlan",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "retired_note": ""
     },
     {
@@ -739,9 +762,9 @@
       ],
       "model_slugs": [],
       "latest": {
-        "name": "VOICEVOX 0.26.3",
+        "name": "VOICEVOX 0.27.0",
         "source_url": "https://voicevox.hiroshiba.jp/update_history/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "access": [
         "desktop"
@@ -761,7 +784,7 @@
           "available": true,
           "detail": "無料のソフトウェア（Windows／Mac／Linux）",
           "source_url": "https://voicevox.hiroshiba.jp/",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "plans": [],
         "jpy_official": false,
@@ -772,27 +795,27 @@
         "output": "yes",
         "note": "日本語のテキスト読み上げ・歌声合成ソフト。読み方とアクセントの辞書登録ができる",
         "source_url": "https://voicevox.hiroshiba.jp/qa/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "commercial_use": {
         "value": "conditional",
         "note": "ソフトウェア利用規約で商用・非商用問わず利用可。作成した音声は各音声ライブラリの規約に従い、VOICEVOX を使ったと分かるクレジット表記が必要",
         "source_url": "https://voicevox.hiroshiba.jp/term/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "PCで動くソフトで、オフラインのパソコンでも使えるとQ&Aに記載",
         "source_url": "https://voicevox.hiroshiba.jp/qa/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "availability_japan": {
         "value": "yes",
         "note": "公式サイトから無料でダウンロードできる",
         "source_url": "https://voicevox.hiroshiba.jp/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "retired_note": ""
     },
     {
@@ -813,7 +836,7 @@
         "name": "Gemini Live 1",
         "released": "2026-12-16",
         "source_url": "https://aistudio.google.com/docs/changelog?hl=en",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "access": [
         "api"
@@ -832,7 +855,7 @@
           "available": true,
           "detail": "Standard の無料枠（Free Tier）は入力・出力とも無料",
           "source_url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "plans": [],
         "usage": {
@@ -842,7 +865,7 @@
           "as_shown": "Input price $3.00 or $0.005/min (audio)／Output price $12.00 or $0.018/min (audio)",
           "detail": "Gemini Live 1・Gemini 4 Live・3.8 Live・3.8 Live Extended Thinking 共通（100万トークンあたり入力$3.00・出力$12.00）",
           "source_url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "jpy_official": false,
         "note": "Google 検索によるグラウンディングは月5,000回まで無料（Gemini 3 以降で共通）、以降1,000回$14。全二重の Gemini Live Duplex 1 はセッション時間1分$0.09（音声）で、常時接続の用途は想定していないと記載。"
@@ -852,27 +875,27 @@
         "output": "yes",
         "note": "Live API（Gemini Live 1・Gemini 4 Live など）の対応言語（70以上・地域別を含む99項目）に日本語（ja）",
         "source_url": "https://aistudio.google.com/docs/live-api/capabilities?hl=ja",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "commercial_use": {
         "value": "yes",
         "note": "Gemini API 追加利用規約で、生成されたコンテンツの所有権を Google は主張しないと記載",
         "source_url": "https://aistudio.google.com/docs/terms?hl=en",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "無料枠の入力と出力は製品改善に使われ、人が確認することもある。有料枠では改善に使わない",
         "source_url": "https://aistudio.google.com/docs/terms?hl=en",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "availability_japan": {
         "value": "yes",
         "note": "Gemini API の提供地域一覧に日本",
         "source_url": "https://aistudio.google.com/docs/available-regions?hl=en",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "retired_note": ""
     },
     {
@@ -892,14 +915,14 @@
         "name": "GPT-Live-1.2",
         "released": "2026-12-18",
         "source_url": "https://developers.openai.com/api/docs/changelog",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "access": [
         "api"
       ],
       "strengths": [
         "GPT-Live-1.2は1分$0.05（待機中は$0.02）",
-        "AAの音声対話指数で5位（GPT-Live-1.2）",
+        "AAの音声対話指数で6位（GPT-Live-1.2）",
         "APIの入力は既定で学習に使わない"
       ],
       "weaknesses": [
@@ -916,7 +939,7 @@
           "as_shown": "gpt-live-1.2 $0.05 / minute（Active audio）、$0.07 / minute（Active audio and video）、$0.02 / minute（Standby）",
           "detail": "秒単位課金。映像の$0.02は映像を共有している間だけ。裏側のモデル・ツールの利用は別料金。GPT-Live-1.1・GPT-Live-1 も音声は同額（GPT-Live-1 は2027年6月1日に終了予定）。GPT-Realtime-2.1 は音声入力$32・出力$64/100万トークン、GPT-4o mini TTS は音声出力$12/100万トークン（tts-1・tts-1-hd とともに2027年1月6日に終了予定）",
           "source_url": "https://developers.openai.com/api/docs/pricing",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "jpy_official": false,
         "note": "GPT-Live-1 は無料の利用枠（Free tier）では使えない（モデルページの記載）。待機（Standby）料金は WebRTC セッションで推論を止めている間に適用。"
@@ -926,27 +949,27 @@
         "output": "yes",
         "note": "2026年10月16日の変更履歴で GPT-Live に日本語の声（Harema・Shida）を含む9種の自然な声を追加。同日、説明文から声を作る Prompt-to-voice も全API利用者に公開",
         "source_url": "https://developers.openai.com/api/docs/changelog",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "commercial_use": {
         "value": "yes",
         "note": "サービス契約（2026年1月1日発効）で出力は顧客が所有（OpenAI が権利を譲渡）。OpenAI と競合するAIモデルの開発に出力を使うことは禁止",
         "source_url": "https://openai.com/policies/services-agreement/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "data_policy": {
         "training_default": "not_used",
         "note": "APIに送ったデータは、明示的にオプトインしない限り学習・改善に使わない",
         "source_url": "https://developers.openai.com/api/docs/guides/your-data",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "availability_japan": {
         "value": "yes",
         "note": "API の提供国一覧に日本",
         "source_url": "https://developers.openai.com/api/docs/supported-countries",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "retired_note": ""
     },
     {
@@ -964,13 +987,13 @@
       "access": [
         "api"
       ],
-      "editorial_take": "AAの音声合成で8位のSonic 3.6。44言語（日本語を含む）。商用ライセンスは月$5のProから。",
-      "checked": "2026-12-20",
+      "editorial_take": "AAの音声合成で12位のSonic 3.6。44言語（日本語を含む）。商用ライセンスは月$5のProから。",
+      "checked": "2027-01-02",
       "retired_note": "",
       "latest": {
         "name": "Sonic 3.6",
         "source_url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       }
     },
     {
@@ -988,13 +1011,13 @@
       "access": [
         "api"
       ],
-      "editorial_take": "推奨モデルの S3 Pro は68言語で、AAの音声合成で3位（1342）。APIは100万UTF-8バイト$15。無料プランは個人の非商用のみ（FAQ）、商用は月$11のPlusから。",
-      "checked": "2026-12-20",
+      "editorial_take": "推奨モデルの S3 Pro は68言語で、AAの音声合成で4位（1345）。APIは100万UTF-8バイト$15。無料プランは個人の非商用のみ（FAQ）、商用は月$11のPlusから。",
+      "checked": "2027-01-02",
       "retired_note": "",
       "latest": {
         "name": "Fish Audio S3 Pro",
         "source_url": "https://docs.fish.audio/developer-guide/models-pricing/models-overview",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       }
     },
     {
@@ -1012,13 +1035,13 @@
       "access": [
         "api"
       ],
-      "editorial_take": "Speech 2.8 は40言語・8種の感情に対応。AAの音声合成で31位前後（2.8 HD）。",
-      "checked": "2026-12-20",
+      "editorial_take": "Speech 2.8 は40言語・8種の感情に対応。AAの音声合成で30〜36位（2.8 HD）。",
+      "checked": "2027-01-02",
       "retired_note": "",
       "latest": {
         "name": "Speech 2.8 HD",
         "source_url": "https://platform.minimax.io/docs/guides/models-intro",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       }
     },
     {
@@ -1036,13 +1059,13 @@
       "access": [
         "api"
       ],
-      "editorial_take": "低遅延の読み上げ。Realtime TTS-2 はAAの音声合成で12位、100万文字$20（従量）。日本語の声もある。",
-      "checked": "2026-12-20",
+      "editorial_take": "低遅延の読み上げ。Realtime TTS-2 はAAの音声合成で15位、100万文字$20（従量）。日本語の声もある。",
+      "checked": "2027-01-02",
       "retired_note": "",
       "latest": {
         "name": "Realtime TTS-2",
         "source_url": "https://inworld.ai/tts",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       }
     },
     {
@@ -1088,10 +1111,10 @@
       "latest": {
         "name": "Grok Voice 3.0（grok-voice-3.0）",
         "source_url": "https://docs.grok.com/docs/models",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "editorial_take": "AAの音声対話指数で10位（86）の grok-voice-3.0。料金は1分$0.08。公式ドキュメントに対応言語の一覧がなく、日本語に対応するかは確認できなかった。",
-      "checked": "2026-12-20",
+      "editorial_take": "AAの音声対話指数で11位（86）の grok-voice-3.0。料金は1分$0.08。公式ドキュメントに対応言語の一覧がなく、日本語に対応するかは確認できなかった。",
+      "checked": "2027-01-02",
       "retired_note": ""
     },
     {
@@ -1123,7 +1146,7 @@
       "latest": {
         "name": "Speech (beta)",
         "source_url": "https://suno.com/blog/introducing-speech-beta",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "tags": [
         "Suno",
@@ -1137,7 +1160,7 @@
       "model_slugs": [],
       "editorial_take": "朗読と伴奏の音楽を1本の音声として作るベータ機能。料金・商用利用・対応言語は公式発表に記載がない。",
       "retired_note": "",
-      "checked": "2026-12-20"
+      "checked": "2027-01-02"
     },
     {
       "id": "phonic",
@@ -1154,7 +1177,7 @@
       "latest": {
         "name": "Phonic-1.1",
         "source_url": "https://phonic.ai/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "access": [
         "api"
@@ -1177,7 +1200,7 @@
           "as_shown": "Starter $0.07/min（Pro $0.065/min・月$200から）",
           "detail": "Starter は毎月$30分の無料クレジット付き。10秒を超える無音は95%引き",
           "source_url": "https://phonic.ai/pricing",
-          "checked": "2026-12-20"
+          "checked": "2027-01-02"
         },
         "jpy_official": false,
         "note": ""
@@ -1187,21 +1210,21 @@
         "output": "yes",
         "note": "公式サイトの対応言語（50以上）に日本語",
         "source_url": "https://phonic.ai/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "retired_note": "",
       "commercial_use": {
         "value": "conditional",
         "note": "利用規約で、出力は利用者が所有するが、利用は契約プランで商用利用が明示的に認められない限り社内・個人の非商用に限ると規定。料金ページに商用可否の記載なし",
         "source_url": "https://phonic.ai/legal/terms-of-service",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
       "data_policy": {
         "training_default": "opt_out_available",
         "note": "利用規約で、送ったコンテンツをサービスの開発・改善に使う権利を Phonic に与え、AIの学習に使われたくない場合は support@phonic.ai への連絡で拒否できると記載",
         "source_url": "https://phonic.ai/legal/terms-of-service",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       }
     },
     {
@@ -1221,12 +1244,66 @@
         "api"
       ],
       "latest": {
-        "name": "Qwen-Audio-3.1-TTS-Plus",
+        "name": "Qwen-Audio-4-TTS（qwen-audio-4-tts）",
         "source_url": "https://www.alibabacloud.com/help/en/model-studio/tts-model/",
-        "checked": "2026-12-20"
+        "checked": "2027-01-02"
       },
-      "editorial_take": "AAの音声合成で1位（1360）の Qwen-Audio-3.1-TTS-Plus。Model Studio のシンガポール・北京リージョンで提供。日本語はクローンした声で対応と記載があり、既成の声は声ごとに対応言語が異なる。料金は公式ページで確認できなかった。",
-      "checked": "2026-12-20",
+      "editorial_take": "AAの音声合成で1位（1370）の Qwen-Audio-4-TTS と2位（1366）の Qwen-Audio-3.1-TTS-Plus を持つ。公式ドキュメントでは Qwen-Audio-4-TTS が推奨モデルで、シンガポールリージョンで提供。3.1系の日本語はクローンした声で対応と記載があり、4 の対応言語は記載を見つけられなかった。料金は公式ページで確認できなかった。",
+      "checked": "2027-01-02",
+      "retired_note": ""
+    },
+    {
+      "id": "mistral-voxtral",
+      "name": "Voxtral TTS（Mistral AI）",
+      "vendor": "Mistral AI",
+      "url": "https://docs.mistral.ai/studio/audio/text_to_speech",
+      "status": "listed",
+      "rank": 30,
+      "segment": "tts",
+      "tags": [
+        "Mistral AI"
+      ],
+      "model_slugs": [],
+      "latest": {
+        "name": "Voxtral Mini TTS 3.1（公開プレビュー）",
+        "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+        "checked": "2027-01-02"
+      },
+      "access": [
+        "api"
+      ],
+      "strengths": [
+        "AAの音声合成で3位（Voxtral 3.1 TTS）",
+        "APIは100万文字$13",
+        "インスタント・プロの音声クローンに対応"
+      ],
+      "weaknesses": [
+        "3.1は公開プレビュー",
+        "3.1の対応言語の一覧は未掲載"
+      ],
+      "editorial_take": "Voxtral Mini TTS 3.1 は39言語・50以上の方言に対応し、AAの音声合成で3位（1346）。日本語は Voxtral TTS 3 の対応言語一覧に載っている（日本語の既成の声は1種）。3.1 は公開プレビュー。",
+      "pricing": {
+        "plans": [],
+        "usage": {
+          "unit": "100万文字",
+          "amount": 13,
+          "currency": "USD",
+          "as_shown": "$13/M Chars",
+          "detail": "Voxtral Mini TTS 3.1（公開プレビュー）・API",
+          "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "checked": "2027-01-02"
+        },
+        "jpy_official": false,
+        "note": ""
+      },
+      "japanese": {
+        "ui": "unknown",
+        "output": "yes",
+        "note": "Voxtral TTS 3 の対応言語（39言語）に日本語（ja）があり、日本語の既成の声は1種。言語は選んだ声で決まる。3.1 の言語一覧は見つけられず",
+        "source_url": "https://docs.mistral.ai/studio/audio/specs-and-limits/languages",
+        "checked": "2027-01-02"
+      },
+      "checked": "2027-01-02",
       "retired_note": ""
     }
   ],
@@ -1269,8 +1346,8 @@
       "operator": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
       "what": "同じ文章の読み上げ2つを聞き比べる盲検投票によるElo。英語（米・英アクセントの8声）で評価",
-      "snapshot": "1位 Qwen-Audio-3.1-TTS-Plus（Alibaba）1360、2位 Eleven v4 Turbo（ElevenLabs）1345、3位 Fish Audio S3 Pro（Fish Audio）1342、4位 Eleven v4（ElevenLabs）1342、5位 StepAudio 3 TTS（StepFun）1310、6位 MOSS-TTS-2.0-Pro-Preview（MOSS AI）1309、7位 Simba 3.5（SpeechifyAI）1299、8位 Sonic 3.6（Cartesia）1296、9位 Gemini 3.8 Flash TTS（Google）1287、12位 Realtime TTS-2（Inworld）1277、13位 Gemini 3.8 Flash-Lite TTS 1270。Azure HD 2.5 は34位前後、OpenAI の TTS-1 HD は49位前後、Amazon Polly Generative は69位前後（2026-12-20時点）",
-      "checked": "2026-12-20"
+      "snapshot": "1位 Qwen-Audio-4-TTS（Alibaba）1370（API提供なしと表示）、2位 Qwen-Audio-3.1-TTS-Plus（Alibaba）1366・$19.31、3位 Mistral Voxtral 3.1 TTS（Mistral）1346・$13.00、4位 Fish Audio S3 Pro（Fish Audio）1345・$15.00、5位 Eleven v4 Turbo（ElevenLabs）1344・$40.00、6位 Eleven v4（ElevenLabs）1343・$80.00（3〜6位は同じ順位帯）、7位 Gradium TTS 1324、12位 Sonic 3.6（Cartesia）1299、13位 Gemini 3.8 Flash TTS（Google）1287・$16.49、15位 Realtime TTS-2（Inworld）1280。Gemini 3.8 Flash-Lite TTS 1270、Azure HD 2.5 は36〜40位（1159・$22.00）、OpenAI の TTS-1 HD は50〜58位、Amazon Polly Generative は68〜78位（2027-01-02時点、価格は100万文字あたり）",
+      "checked": "2027-01-02"
     },
     {
       "id": "tts-arena",
@@ -1287,8 +1364,8 @@
       "operator": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/speech-to-speech",
       "what": "音声で聞いて音声で答えるモデルの総合指数（音声での推論・顧客対応タスクの成功率・利用者の好み・タスク成功率の平均）",
-      "snapshot": "1位 Gemini Live Duplex 1（Medium）（Google）91、2位 Gemini Live 1（High）（Google）90、3位 Phonic 1.1（High）（Phonic）90、4位 Phonic 1（High）89、5位 GPT-Live-1.2（Astra, high）（OpenAI）88、6位 Gemini 4 Live（High）87、10位 Grok Voice 3.0（SpaceXAI）86、12位 GPT-Live-1（Astra, medium）84。Eleven Realtime v1 Max 80、Gemini 3.8 Live 76（2026-12-20時点、指数は整数表示）",
-      "checked": "2026-12-20"
+      "snapshot": "1位 Gemini Live Duplex 1（Medium）（Google）91、2位 Gemini Live 1（High）（Google）90・Phonic 1.1（High）（Phonic）90、4位 Phonic 1（High）89・Qwen Audio 4 Live（alpha）（Alibaba Cloud）89、6位 GPT-Live-1.2（Astra, high）（OpenAI）88、7位 Gemini 4 Live（High）87ほか、11位 Grok Voice 3.0（SpaceX）86、14位 GPT-Live-1（Astra, medium）84。Eleven Realtime v1 Max 80（16位）、Gemini 3.8 Live 76（18位）（2027-01-02時点、指数は整数表示）",
+      "checked": "2027-01-02"
     }
   ],
   "faq": [
@@ -1310,7 +1387,7 @@
     },
     {
       "q": "料金はどう比べればいいですか？",
-      "a": "単位がばらばらなので換算が必要です。ElevenLabs の API は1,000文字単位（Eleven v4 は$0.08）、Azure は100万文字単位（Neural $15）、Gemini TTS は音声出力100万トークン単位（$9.00、10秒あたり約$0.00225）で表示されます。Artificial Analysis は各モデルを100万文字あたりの価格にそろえて載せています。"
+      "a": "単位がばらばらなので換算が必要です。ElevenLabs の API は1,000文字単位（Eleven v4 は$0.08）、Azure は100万文字単位（Neural $15）、Gemini TTS は音声出力100万トークン単位（2027年1月から$18.00、10秒あたり約$0.0045）で表示されます。Artificial Analysis は各モデルを100万文字あたりの価格にそろえて載せています。"
     }
   ],
   "related": {
@@ -1434,6 +1511,16 @@
     {
       "date": "2026-12-20",
       "text": "OpenAI の最新を GPT-Live-1.2（映像を共有中は1分$0.07）に、Inworld の Realtime TTS-2 の従量料金を100万文字$20に更新。Azure Speech の単価（Neural 100万文字$15）を再確認",
+      "by": "reviewer"
+    },
+    {
+      "date": "2027-01-02",
+      "text": "Gemini 3.8 Flash TTS の料金を2027年1月からの単価（音声出力100万トークン$18）に更新。音声合成ランキングの順位を更新（Alibaba の Qwen-Audio-4-TTS が1位、ElevenLabs は5・6位）し、3位に入った Mistral の Voxtral TTS を「その他の選択肢」に追加",
+      "by": "reviewer"
+    },
+    {
+      "date": "2027-01-02",
+      "text": "VOICEVOX の最新版を 0.27.0 に、Qwen-Audio-TTS の最新モデルを Qwen-Audio-4-TTS に、音声対話指数の順位（GPT-Live-1.2 は6位）を更新",
       "by": "reviewer"
     }
   ],
